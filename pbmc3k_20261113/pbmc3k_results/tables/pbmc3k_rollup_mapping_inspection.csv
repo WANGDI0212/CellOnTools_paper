@@ -1,0 +1,145 @@
+"original_id","original_label","rolled_id","rolled_label","was_rolled","min_group_size","max_candidate_ancestor_count"
+"CL:0000236","B cell","CL:0000738","leukocyte",TRUE,1,6
+"CL:0001054","CD14-positive monocyte","CL:0000518","phagocyte (sensu Vertebrata)",TRUE,1,6
+"CL:0000625","CD8-positive, alpha-beta T cell","CL:0000738","leukocyte",TRUE,1,6
+"CL:0000451","dendritic cell","CL:0000145","professional antigen presenting cell",TRUE,1,6
+"CL:0002396","CD14-low, CD16-positive monocyte","CL:0000518","phagocyte (sensu Vertebrata)",TRUE,1,6
+"CL:0000897","CD4-positive, alpha-beta memory T cell","CL:0000738","leukocyte",TRUE,1,6
+"CL:0000895","naive thymus-derived CD4-positive, alpha-beta T cell","CL:0000738","leukocyte",TRUE,1,6
+"CL:0000623","natural killer cell","CL:0000738","leukocyte",TRUE,1,6
+"CL:0000236","B cell","CL:0000738","leukocyte",TRUE,2,6
+"CL:0001054","CD14-positive monocyte","CL:0000518","phagocyte (sensu Vertebrata)",TRUE,2,6
+"CL:0000625","CD8-positive, alpha-beta T cell","CL:0000738","leukocyte",TRUE,2,6
+"CL:0000451","dendritic cell","CL:0000518","phagocyte (sensu Vertebrata)",TRUE,2,6
+"CL:0002396","CD14-low, CD16-positive monocyte","CL:0000518","phagocyte (sensu Vertebrata)",TRUE,2,6
+"CL:0000897","CD4-positive, alpha-beta memory T cell","CL:0000738","leukocyte",TRUE,2,6
+"CL:0000895","naive thymus-derived CD4-positive, alpha-beta T cell","CL:0000738","leukocyte",TRUE,2,6
+"CL:0000623","natural killer cell","CL:0000738","leukocyte",TRUE,2,6
+"CL:0000236","B cell","CL:0000738","leukocyte",TRUE,3,6
+"CL:0001054","CD14-positive monocyte","CL:0000518","phagocyte (sensu Vertebrata)",TRUE,3,6
+"CL:0000625","CD8-positive, alpha-beta T cell","CL:0000738","leukocyte",TRUE,3,6
+"CL:0000451","dendritic cell","CL:0000518","phagocyte (sensu Vertebrata)",TRUE,3,6
+"CL:0002396","CD14-low, CD16-positive monocyte","CL:0000518","phagocyte (sensu Vertebrata)",TRUE,3,6
+"CL:0000897","CD4-positive, alpha-beta memory T cell","CL:0000738","leukocyte",TRUE,3,6
+"CL:0000895","naive thymus-derived CD4-positive, alpha-beta T cell","CL:0000738","leukocyte",TRUE,3,6
+"CL:0000623","natural killer cell","CL:0000738","leukocyte",TRUE,3,6
+"CL:0000236","B cell","CL:0000842","mononuclear leukocyte",TRUE,1,7
+"CL:0001054","CD14-positive monocyte","CL:0000766","myeloid leukocyte",TRUE,1,7
+"CL:0000625","CD8-positive, alpha-beta T cell","CL:0000842","mononuclear leukocyte",TRUE,1,7
+"CL:0000451","dendritic cell","CL:0000842","mononuclear leukocyte",TRUE,1,7
+"CL:0002396","CD14-low, CD16-positive monocyte","CL:0000766","myeloid leukocyte",TRUE,1,7
+"CL:0000897","CD4-positive, alpha-beta memory T cell","CL:0000842","mononuclear leukocyte",TRUE,1,7
+"CL:0000895","naive thymus-derived CD4-positive, alpha-beta T cell","CL:0000842","mononuclear leukocyte",TRUE,1,7
+"CL:0000623","natural killer cell","CL:0000842","mononuclear leukocyte",TRUE,1,7
+"CL:0000236","B cell","CL:0000842","mononuclear leukocyte",TRUE,2,7
+"CL:0001054","CD14-positive monocyte","CL:0000766","myeloid leukocyte",TRUE,2,7
+"CL:0000625","CD8-positive, alpha-beta T cell","CL:0000842","mononuclear leukocyte",TRUE,2,7
+"CL:0000451","dendritic cell","CL:0000842","mononuclear leukocyte",TRUE,2,7
+"CL:0002396","CD14-low, CD16-positive monocyte","CL:0000766","myeloid leukocyte",TRUE,2,7
+"CL:0000897","CD4-positive, alpha-beta memory T cell","CL:0000842","mononuclear leukocyte",TRUE,2,7
+"CL:0000895","naive thymus-derived CD4-positive, alpha-beta T cell","CL:0000842","mononuclear leukocyte",TRUE,2,7
+"CL:0000623","natural killer cell","CL:0000842","mononuclear leukocyte",TRUE,2,7
+"CL:0000236","B cell","CL:0000842","mononuclear leukocyte",TRUE,3,7
+"CL:0001054","CD14-positive monocyte","CL:0000842","mononuclear leukocyte",TRUE,3,7
+"CL:0000625","CD8-positive, alpha-beta T cell","CL:0000842","mononuclear leukocyte",TRUE,3,7
+"CL:0000451","dendritic cell","CL:0000842","mononuclear leukocyte",TRUE,3,7
+"CL:0002396","CD14-low, CD16-positive monocyte","CL:0000842","mononuclear leukocyte",TRUE,3,7
+"CL:0000897","CD4-positive, alpha-beta memory T cell","CL:0000842","mononuclear leukocyte",TRUE,3,7
+"CL:0000895","naive thymus-derived CD4-positive, alpha-beta T cell","CL:0000842","mononuclear leukocyte",TRUE,3,7
+"CL:0000623","natural killer cell","CL:0000842","mononuclear leukocyte",TRUE,3,7
+"CL:0000236","B cell","CL:0000542","lymphocyte",TRUE,1,8
+"CL:0001054","CD14-positive monocyte","CL:0000766","myeloid leukocyte",TRUE,1,8
+"CL:0000625","CD8-positive, alpha-beta T cell","CL:0000542","lymphocyte",TRUE,1,8
+"CL:0000451","dendritic cell","CL:0000842","mononuclear leukocyte",TRUE,1,8
+"CL:0002396","CD14-low, CD16-positive monocyte","CL:0000766","myeloid leukocyte",TRUE,1,8
+"CL:0000897","CD4-positive, alpha-beta memory T cell","CL:0000542","lymphocyte",TRUE,1,8
+"CL:0000895","naive thymus-derived CD4-positive, alpha-beta T cell","CL:0000542","lymphocyte",TRUE,1,8
+"CL:0000623","natural killer cell","CL:0000542","lymphocyte",TRUE,1,8
+"CL:0000236","B cell","CL:0000542","lymphocyte",TRUE,2,8
+"CL:0001054","CD14-positive monocyte","CL:0000766","myeloid leukocyte",TRUE,2,8
+"CL:0000625","CD8-positive, alpha-beta T cell","CL:0000542","lymphocyte",TRUE,2,8
+"CL:0000451","dendritic cell","CL:0000451","dendritic cell",FALSE,2,8
+"CL:0002396","CD14-low, CD16-positive monocyte","CL:0000766","myeloid leukocyte",TRUE,2,8
+"CL:0000897","CD4-positive, alpha-beta memory T cell","CL:0000542","lymphocyte",TRUE,2,8
+"CL:0000895","naive thymus-derived CD4-positive, alpha-beta T cell","CL:0000542","lymphocyte",TRUE,2,8
+"CL:0000623","natural killer cell","CL:0000542","lymphocyte",TRUE,2,8
+"CL:0000236","B cell","CL:0000542","lymphocyte",TRUE,3,8
+"CL:0001054","CD14-positive monocyte","CL:0000842","mononuclear leukocyte",TRUE,3,8
+"CL:0000625","CD8-positive, alpha-beta T cell","CL:0000542","lymphocyte",TRUE,3,8
+"CL:0000451","dendritic cell","CL:0000842","mononuclear leukocyte",TRUE,3,8
+"CL:0002396","CD14-low, CD16-positive monocyte","CL:0000842","mononuclear leukocyte",TRUE,3,8
+"CL:0000897","CD4-positive, alpha-beta memory T cell","CL:0000542","lymphocyte",TRUE,3,8
+"CL:0000895","naive thymus-derived CD4-positive, alpha-beta T cell","CL:0000542","lymphocyte",TRUE,3,8
+"CL:0000623","natural killer cell","CL:0000542","lymphocyte",TRUE,3,8
+"CL:0000236","B cell","CL:0000945","lymphocyte of B lineage",TRUE,1,9
+"CL:0001054","CD14-positive monocyte","CL:0000766","myeloid leukocyte",TRUE,1,9
+"CL:0000625","CD8-positive, alpha-beta T cell","CL:0000084","T cell",TRUE,1,9
+"CL:0000451","dendritic cell","CL:0000842","mononuclear leukocyte",TRUE,1,9
+"CL:0002396","CD14-low, CD16-positive monocyte","CL:0000766","myeloid leukocyte",TRUE,1,9
+"CL:0000897","CD4-positive, alpha-beta memory T cell","CL:0000084","T cell",TRUE,1,9
+"CL:0000895","naive thymus-derived CD4-positive, alpha-beta T cell","CL:0000084","T cell",TRUE,1,9
+"CL:0000623","natural killer cell","CL:0001065","innate lymphoid cell",TRUE,1,9
+"CL:0000236","B cell","CL:0000542","lymphocyte",TRUE,2,9
+"CL:0001054","CD14-positive monocyte","CL:0000766","myeloid leukocyte",TRUE,2,9
+"CL:0000625","CD8-positive, alpha-beta T cell","CL:0000084","T cell",TRUE,2,9
+"CL:0000451","dendritic cell","CL:0000451","dendritic cell",FALSE,2,9
+"CL:0002396","CD14-low, CD16-positive monocyte","CL:0000766","myeloid leukocyte",TRUE,2,9
+"CL:0000897","CD4-positive, alpha-beta memory T cell","CL:0000084","T cell",TRUE,2,9
+"CL:0000895","naive thymus-derived CD4-positive, alpha-beta T cell","CL:0000084","T cell",TRUE,2,9
+"CL:0000623","natural killer cell","CL:0000542","lymphocyte",TRUE,2,9
+"CL:0000236","B cell","CL:0000842","mononuclear leukocyte",TRUE,3,9
+"CL:0001054","CD14-positive monocyte","CL:0000842","mononuclear leukocyte",TRUE,3,9
+"CL:0000625","CD8-positive, alpha-beta T cell","CL:0000084","T cell",TRUE,3,9
+"CL:0000451","dendritic cell","CL:0000842","mononuclear leukocyte",TRUE,3,9
+"CL:0002396","CD14-low, CD16-positive monocyte","CL:0000842","mononuclear leukocyte",TRUE,3,9
+"CL:0000897","CD4-positive, alpha-beta memory T cell","CL:0000084","T cell",TRUE,3,9
+"CL:0000895","naive thymus-derived CD4-positive, alpha-beta T cell","CL:0000084","T cell",TRUE,3,9
+"CL:0000623","natural killer cell","CL:0000842","mononuclear leukocyte",TRUE,3,9
+"CL:0000236","B cell","CL:0000236","B cell",FALSE,1,10
+"CL:0001054","CD14-positive monocyte","CL:0000766","myeloid leukocyte",TRUE,1,10
+"CL:0000625","CD8-positive, alpha-beta T cell","CL:0000789","alpha-beta T cell",TRUE,1,10
+"CL:0000451","dendritic cell","CL:0000842","mononuclear leukocyte",TRUE,1,10
+"CL:0002396","CD14-low, CD16-positive monocyte","CL:0000766","myeloid leukocyte",TRUE,1,10
+"CL:0000897","CD4-positive, alpha-beta memory T cell","CL:0000789","alpha-beta T cell",TRUE,1,10
+"CL:0000895","naive thymus-derived CD4-positive, alpha-beta T cell","CL:0000789","alpha-beta T cell",TRUE,1,10
+"CL:0000623","natural killer cell","CL:0001067","group 1 innate lymphoid cell",TRUE,1,10
+"CL:0000236","B cell","CL:0000542","lymphocyte",TRUE,2,10
+"CL:0001054","CD14-positive monocyte","CL:0000766","myeloid leukocyte",TRUE,2,10
+"CL:0000625","CD8-positive, alpha-beta T cell","CL:0000789","alpha-beta T cell",TRUE,2,10
+"CL:0000451","dendritic cell","CL:0000451","dendritic cell",FALSE,2,10
+"CL:0002396","CD14-low, CD16-positive monocyte","CL:0000766","myeloid leukocyte",TRUE,2,10
+"CL:0000897","CD4-positive, alpha-beta memory T cell","CL:0000789","alpha-beta T cell",TRUE,2,10
+"CL:0000895","naive thymus-derived CD4-positive, alpha-beta T cell","CL:0000789","alpha-beta T cell",TRUE,2,10
+"CL:0000623","natural killer cell","CL:0000542","lymphocyte",TRUE,2,10
+"CL:0000236","B cell","CL:0000842","mononuclear leukocyte",TRUE,3,10
+"CL:0001054","CD14-positive monocyte","CL:0000842","mononuclear leukocyte",TRUE,3,10
+"CL:0000625","CD8-positive, alpha-beta T cell","CL:0000789","alpha-beta T cell",TRUE,3,10
+"CL:0000451","dendritic cell","CL:0000842","mononuclear leukocyte",TRUE,3,10
+"CL:0002396","CD14-low, CD16-positive monocyte","CL:0000842","mononuclear leukocyte",TRUE,3,10
+"CL:0000897","CD4-positive, alpha-beta memory T cell","CL:0000789","alpha-beta T cell",TRUE,3,10
+"CL:0000895","naive thymus-derived CD4-positive, alpha-beta T cell","CL:0000789","alpha-beta T cell",TRUE,3,10
+"CL:0000623","natural killer cell","CL:0000842","mononuclear leukocyte",TRUE,3,10
+"CL:0000236","B cell","CL:0000236","B cell",FALSE,1,11
+"CL:0001054","CD14-positive monocyte","CL:0000113","mononuclear phagocyte",TRUE,1,11
+"CL:0000625","CD8-positive, alpha-beta T cell","CL:0000789","alpha-beta T cell",TRUE,1,11
+"CL:0000451","dendritic cell","CL:0000113","mononuclear phagocyte",TRUE,1,11
+"CL:0002396","CD14-low, CD16-positive monocyte","CL:0000113","mononuclear phagocyte",TRUE,1,11
+"CL:0000897","CD4-positive, alpha-beta memory T cell","CL:0000813","memory T cell",TRUE,1,11
+"CL:0000895","naive thymus-derived CD4-positive, alpha-beta T cell","CL:0000898","naive T cell",TRUE,1,11
+"CL:0000623","natural killer cell","CL:0000623","natural killer cell",FALSE,1,11
+"CL:0000236","B cell","CL:0000542","lymphocyte",TRUE,2,11
+"CL:0001054","CD14-positive monocyte","CL:0000113","mononuclear phagocyte",TRUE,2,11
+"CL:0000625","CD8-positive, alpha-beta T cell","CL:0000789","alpha-beta T cell",TRUE,2,11
+"CL:0000451","dendritic cell","CL:0000113","mononuclear phagocyte",TRUE,2,11
+"CL:0002396","CD14-low, CD16-positive monocyte","CL:0000113","mononuclear phagocyte",TRUE,2,11
+"CL:0000897","CD4-positive, alpha-beta memory T cell","CL:0000789","alpha-beta T cell",TRUE,2,11
+"CL:0000895","naive thymus-derived CD4-positive, alpha-beta T cell","CL:0000789","alpha-beta T cell",TRUE,2,11
+"CL:0000623","natural killer cell","CL:0000542","lymphocyte",TRUE,2,11
+"CL:0000236","B cell","CL:0000236","B cell",FALSE,3,11
+"CL:0001054","CD14-positive monocyte","CL:0000113","mononuclear phagocyte",TRUE,3,11
+"CL:0000625","CD8-positive, alpha-beta T cell","CL:0000789","alpha-beta T cell",TRUE,3,11
+"CL:0000451","dendritic cell","CL:0000113","mononuclear phagocyte",TRUE,3,11
+"CL:0002396","CD14-low, CD16-positive monocyte","CL:0000113","mononuclear phagocyte",TRUE,3,11
+"CL:0000897","CD4-positive, alpha-beta memory T cell","CL:0000789","alpha-beta T cell",TRUE,3,11
+"CL:0000895","naive thymus-derived CD4-positive, alpha-beta T cell","CL:0000789","alpha-beta T cell",TRUE,3,11
+"CL:0000623","natural killer cell","CL:0000623","natural killer cell",FALSE,3,11

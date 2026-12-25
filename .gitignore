@@ -1,0 +1,30 @@
+# R sessions, local settings and project metadata
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.Renviron
+.Rproj.user/
+*.Rproj
+
+# Regenerated Seurat objects and downloaded ontology files
+# Keep the marker background and OLS candidate RDS files.
+*_cellontools_annotated.rds
+cl.obo
+cl-*.obo
+
+# Machine-specific validation records and alternate runs
+**/validation/first_run_hashes.csv
+**/validation/manifest.csv
+**/validation/replication.csv
+**/validation/figure_sources.csv
+**/*_results_*/
+
+# Temporary files and desktop metadata
+*.tmp
+*.log
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini

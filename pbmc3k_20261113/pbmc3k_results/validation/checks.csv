@@ -1,0 +1,48 @@
+"test","passed"
+"Package, target CL snapshot and hash integrity",TRUE
+"Tutorial QC from raw counts and barcodes",TRUE
+"Valid object, all cells, RNA genes, and Seurat groups",TRUE
+"Original metadata, including factor levels and grouping",TRUE
+"Exact RNA count matrix after matching cells and genes",TRUE
+"Published cells match raw RNA counts and final normalized expression is unchanged",TRUE
+"Published UMAP and PCA coordinates preserved, exported UMAP aligned",TRUE
+"Provenance embedded in final RDS",TRUE
+"Detected and complete RNA backgrounds",TRUE
+"Nine source labels, nine active IDs and exact per-cell dictionary",TRUE
+"Direct lookup, subtype flags and archived definitions",TRUE
+"OLS archive, status accounting and candidate-level audit",TRUE
+"Source, historical and expanded ranks recomputed from candidate records",TRUE
+"Hierarchy with direct parent edges and valid figure subset",TRUE
+"All 81 Lin entries, symmetry, bounds, diagonal and monocyte common ancestor",TRUE
+"Eight leukocyte IDs and separately retained platelet, all cells and four counts",TRUE
+"All-term contrast merges dendritic cells and platelets under eukaryotic cell",TRUE
+"Aligned per-ID mappings across 2 scopes, 3 minimum sizes, 6 caps and 22 orders",TRUE
+"All positive Seurat results and the top 25 genes per group",TRUE
+"Independent RNA eligibility and log2 fold changes",TRUE
+"Annotation snapshot, active terms, background intersections and denominators",TRUE
+"All enrichment rows, B-cell single-group analysis and top term",TRUE
+"Top 100 lists, detection, eligibility and effective detected set",TRUE
+"2026-11-13 eligible marker sets and CL term labels",TRUE
+"2026-11-13 thirteen settings, two rules, nine groups",TRUE
+"2026-11-13 independent hypergeometric probabilities, BH and filtering in 117 comparisons",TRUE
+"2026-11-13 representative ranking, relationship and Lin for 234 rows",TRUE
+"2026-11-13 every sensitivity summary",TRUE
+"2026-06-08 eligible marker sets and CL term labels",TRUE
+"2026-06-08 thirteen settings, two rules, nine groups",TRUE
+"2026-06-08 independent hypergeometric probabilities, BH and filtering in 117 comparisons",TRUE
+"2026-06-08 representative ranking, relationship and Lin for 234 rows",TRUE
+"2026-06-08 every sensitivity summary",TRUE
+"Figure 4B selection and significance-only contrast",TRUE
+"Regression against the eight previously evaluated Figure 4B settings",TRUE
+"Historical versus current versions with shared inputs",TRUE
+"All enriched terms and their statistics across both ontology releases",TRUE
+"Label, ancestor-count and secondary rank changes outside the selected terms",TRUE
+"Naive CD4 T cross-lineage overlap with CL:1001106",TRUE
+"Default and assay enrichment exports agree with sensitivity tables",TRUE
+"Same reviewed selections on the historical Figure 4B case and updated ontology",TRUE
+"Summary, cells, marker coverage and enrichment counts",TRUE
+"Legacy dictionary, selected IDs and recomputed marker statistics",TRUE
+"Previous downstream validation versus new end-to-end results",TRUE
+"All 11 one-page PDF figures render with text and non-blank pixels",TRUE
+"Embedded fonts and both displayed marker sensitivity measures",TRUE
+"Repeated computation on this machine",TRUE

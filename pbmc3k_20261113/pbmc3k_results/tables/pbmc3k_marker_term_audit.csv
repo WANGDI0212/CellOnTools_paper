@@ -1,0 +1,724 @@
+"original_id","original_label","cl_id","cl_label","validation_status","replacement_options","n_rows"
+"CL:0000625","CD8-positive, alpha-beta T cell","CL:0000625","CD8-positive, alpha-beta T cell","active",NA,996
+"CL:0000576","monocyte","CL:0000576","monocyte","active",NA,2906
+"CL:0000236","B cell","CL:0000236","B cell","active",NA,3226
+"CL:0000451","dendritic cell","CL:0000451","dendritic cell","active",NA,2529
+"CL:0000624","CD4-positive, alpha-beta T cell","CL:0000624","CD4-positive, alpha-beta T cell","active",NA,952
+"CL:0000583","alveolar macrophage","CL:0000583","alveolar macrophage","active",NA,213
+"CL:0000235","macrophage","CL:0000235","macrophage","active",NA,2364
+"CL:0000771","eosinophil","CL:0000771","eosinophil","active",NA,211
+"CL:0000775","neutrophil","CL:0000775","neutrophil","active",NA,1618
+"CL:0000786","plasma cell","CL:0000786","plasma cell","active",NA,1208
+"CL:0000784","plasmacytoid dendritic cell","CL:0000784","plasmacytoid dendritic cell","active",NA,1015
+"CL:0000066","epithelial cell","CL:0000066","epithelial cell","active",NA,2112
+"CL:0000798","gamma-delta T cell","CL:0000798","gamma-delta T cell","active",NA,457
+"CL:0002062","pulmonary alveolar type 1 cell","CL:0002062","pulmonary alveolar type 1 cell","active",NA,58
+"CL:4028004","alveolar type 1 fibroblast cell","CL:4028004","alveolar type 1 fibroblast cell","active",NA,391
+"CL:0009089","lung pericyte","CL:0009089","lung pericyte","active",NA,46
+"CL:0000064","ciliated cell","CL:0000064","ciliated cell","active",NA,3310
+"CL:0002063","pulmonary alveolar type 2 cell","CL:0002063","pulmonary alveolar type 2 cell","active",NA,101
+"CL:0000099","interneuron","CL:0000099","interneuron (sensu lato)","renamed",NA,468
+"CL:0000127","astrocyte","CL:0000127","astrocyte","active",NA,3206
+"CL:0000128","oligodendrocyte","CL:0000128","oligodendrocyte","active",NA,1259
+"CL:0000679","glutamatergic neuron","CL:0000679","glutamatergic neuron","active",NA,1269
+"CL:0000071","blood vessel endothelial cell","CL:0000071","blood vessel endothelial cell","active",NA,339
+"CL:0000115","endothelial cell","CL:0000115","endothelial cell","active",NA,3652
+"CL:0000129","microglial cell","CL:0000129","microglial cell","active",NA,3029
+"CL:0000617","GABAergic neuron","CL:0000617","GABAergic neuron","active",NA,2003
+"CL:0000706","choroid plexus epithelial cell","CL:0000706","choroid plexus epithelial cell","active",NA,62
+"CL:1001474","medium spiny neuron","CL:1001474","medium spiny neuron","active",NA,110
+"CL:0000075","columnar/cuboidal epithelial cell","CL:0000075","columnar/cuboidal epithelial cell","active",NA,110
+"CL:0000241","stratified cuboidal epithelial cell","CL:0000241","stratified cuboidal epithelial cell","active",NA,8
+"CL:0000233","platelet","CL:0000233","platelet","active",NA,709
+"CL:0000813","memory T cell","CL:0000813","memory T cell","active",NA,293
+"CL:0000034","stem cell","CL:0000034","stem cell","active",NA,400
+"CL:0000763","myeloid cell","CL:0000763","myeloid cell","active",NA,777
+"CL:0001056","dendritic cell, human","CL:0001056","dendritic cell, human","active",NA,720
+"CL:0000782","myeloid dendritic cell","CL:0000782","myeloid dendritic cell","active",NA,524
+"CL:0000037","hematopoietic stem cell","CL:0000037","hematopoietic stem cell","active",NA,463
+"CL:0000113","mononuclear phagocyte","CL:0000113","mononuclear phagocyte","active",NA,1247
+"CL:0000542","lymphocyte","CL:0000542","lymphocyte","active",NA,564
+"CL:0000097","mast cell","CL:0000097","mast cell","active",NA,1122
+"CL:0000232","erythrocyte","CL:0000232","erythrocyte","active",NA,450
+"CL:0000836","promyelocyte","CL:0000836","promyelocyte","active",NA,122
+"CL:0000084","T cell","CL:0000084","T cell","active",NA,1715
+"CL:0000556","megakaryocyte","CL:0000556","megakaryocyte","active",NA,1022
+"CL:0000860","classical monocyte","CL:0000860","classical monocyte","active",NA,1538
+"CL:0002394","CD141-positive myeloid dendritic cell","CL:0002394","CD141-positive myeloid dendritic cell","active",NA,313
+"CL:0000192","smooth muscle cell","CL:0000192","smooth muscle cell","active",NA,443
+"CL:0000499","stromal cell","CL:0000499","stromal cell","active",NA,1031
+"CL:0000623","natural killer cell","CL:0000623","natural killer cell","active",NA,7353
+"CL:0002399","CD1c-positive myeloid dendritic cell","CL:0002399","CD1c-positive myeloid dendritic cell","active",NA,222
+"CL:0000094","granulocyte","CL:0000094","granulocyte","active",NA,382
+"CL:0000875","non-classical monocyte","CL:0000875","non-classical monocyte","active",NA,523
+"CL:0000990","conventional dendritic cell","CL:0000990","conventional dendritic cell","active",NA,470
+"CL:0000038","erythroid progenitor cell","CL:0000038","erythroid progenitor cell","active",NA,325
+"CL:0000765","erythroblast","CL:0000765","erythroblast","active",NA,1535
+"CL:0000764","erythroid lineage cell","CL:0000764","erythroid lineage cell","active",NA,397
+"CL:0002396","CD14-low, CD16-positive monocyte","CL:0002396","CD14-low, CD16-positive monocyte","active",NA,123
+"CL:0000785","mature B cell","CL:0000785","mature B cell","active",NA,208
+"CL:0000787","memory B cell","CL:0000787","memory B cell","active",NA,591
+"CL:0000148","melanocyte","CL:0000148","melanocyte","active",NA,3
+"CL:0002319","neural cell","CL:0002319","neural cell","active",NA,303
+"CL:0001054","CD14-positive monocyte","CL:0001054","CD14-positive monocyte","active",NA,148
+"CL:0001029","common dendritic progenitor","CL:0001029","common dendritic progenitor","active",NA,81
+"CL:0000050","megakaryocyte-erythroid progenitor cell","CL:0000050","megakaryocyte-erythroid progenitor cell","active",NA,275
+"CL:0008001","hematopoietic precursor cell","CL:0008001","hematopoietic precursor cell","active",NA,181
+"CL:0000134","mesenchymal stem cell","CL:0000134","mesenchymal stem cell","active",NA,914
+"CL:0002192","metamyelocyte","CL:0002192","metamyelocyte","active",NA,11
+"CL:0000897","CD4-positive, alpha-beta memory T cell","CL:0000897","CD4-positive, alpha-beta memory T cell","active",NA,207
+"CL:0000909","CD8-positive, alpha-beta memory T cell","CL:0000909","CD8-positive, alpha-beta memory T cell","active",NA,240
+"CL:0000905","effector memory CD4-positive, alpha-beta T cell","CL:0000905","effector memory CD4-positive, alpha-beta T cell","active",NA,332
+"CL:0000903","natural T-regulatory cell","CL:0000903","natural T-regulatory cell","active",NA,16
+"CL:0000815","regulatory T cell","CL:0000815","regulatory T cell","active",NA,1068
+"CL:0000789","alpha-beta T cell","CL:0000789","alpha-beta T cell","active",NA,140
+"CL:0000788","naive B cell","CL:0000788","naive B cell","active",NA,435
+"CL:0001044","effector CD4-positive, alpha-beta T cell","CL:0001044","effector CD4-positive, alpha-beta T cell","active",NA,119
+"CL:0000895","naive thymus-derived CD4-positive, alpha-beta T cell","CL:0000895","naive thymus-derived CD4-positive, alpha-beta T cell","active",NA,490
+"CL:0000900","naive thymus-derived CD8-positive, alpha-beta T cell","CL:0000900","naive thymus-derived CD8-positive, alpha-beta T cell","active",NA,368
+"CL:0000182","hepatocyte","CL:0000182","hepatocyte","active",NA,993
+"CL:0000792","CD4-positive, CD25-positive, alpha-beta regulatory T cell","CL:0000792","CD4-positive, CD25-positive, alpha-beta regulatory T cell","active",NA,107
+"CL:0000896","activated CD4-positive, alpha-beta T cell","CL:0000896","activated CD4-positive, alpha-beta T cell","active",NA,39
+"CL:0000980","plasmablast","CL:0000980","plasmablast","active",NA,365
+"CL:0000988","hematopoietic cell","CL:0000988","hematopoietic cell","active",NA,145
+"CL:0002031","hematopoietic lineage restricted progenitor cell","CL:0002031","hematopoietic lineage restricted progenitor cell","active",NA,24
+"CL:0000837","hematopoietic multipotent progenitor cell","CL:0000837","hematopoietic multipotent progenitor cell","active",NA,340
+"CL:0000840","immature conventional dendritic cell","CL:0000840","immature conventional dendritic cell","active",NA,27
+"CL:0000939","CD16-positive, CD56-dim natural killer cell, human","CL:0000939","CD16-positive, CD56-dim natural killer cell, human","active",NA,195
+"CL:0000934","CD4-positive, alpha-beta cytotoxic T cell","CL:0000934","CD4-positive, alpha-beta cytotoxic T cell","active",NA,164
+"CL:0000907","central memory CD8-positive, alpha-beta T cell","CL:0000907","central memory CD8-positive, alpha-beta T cell","active",NA,218
+"CL:0000911","effector T cell","CL:0000911","effector T cell","active",NA,28
+"CL:0001058","plasmacytoid dendritic cell, human","CL:0001058","plasmacytoid dendritic cell, human","active",NA,222
+"CL:0000818","transitional stage B cell","CL:0000818","transitional stage B cell","active",NA,76
+"CL:0000169","type B pancreatic cell","CL:0000169","type B pancreatic cell","active",NA,1132
+"CL:0002193","myelocyte","CL:0002193","myelocyte","active",NA,77
+"CL:0002038","T follicular helper cell","CL:0002038","T follicular helper cell","active",NA,278
+"CL:0000935","CD4-negative, CD8-negative, alpha-beta intraepithelial T cell","CL:0000935","CD4-negative, CD8-negative, alpha-beta intraepithelial T cell","active",NA,34
+"CL:0000186","myofibroblast cell","CL:0000186","myofibroblast cell","active",NA,425
+"CL:0000553","megakaryocyte progenitor cell","CL:0000553","megakaryocyte progenitor cell","active",NA,276
+"CL:0008034","mural cell","CL:0008034","mural cell","active",NA,68
+"CL:0000545","T-helper 1 cell","CL:0000545","T-helper 1 cell","active",NA,169
+"CL:0001050","effector CD8-positive, alpha-beta T cell","CL:0001050","effector CD8-positive, alpha-beta T cell","active",NA,199
+"CL:0000910","cytotoxic T cell","CL:0000910","cytotoxic T cell","active",NA,129
+"CL:0000913","effector memory CD8-positive, alpha-beta T cell","CL:0000913","effector memory CD8-positive, alpha-beta T cell","active",NA,374
+"CL:0001062","effector memory CD8-positive, alpha-beta T cell, terminally differentiated","CL:0001062","effector memory CD8-positive, alpha-beta T cell, terminally differentiated","active",NA,236
+"CL:0002437","mature CD8 single-positive thymocyte","CL:0002437","mature CD8 single-positive thymocyte","active",NA,27
+"CL:0002397","CD14-positive, CD16-positive monocyte","CL:0002397","CD14-positive, CD16-positive monocyte","active",NA,49
+"CL:0000767","basophil","CL:0000767","basophil","active",NA,269
+"CL:0000899","T-helper 17 cell","CL:0000899","T-helper 17 cell","active",NA,202
+"CL:0000546","T-helper 2 cell","CL:0000546","T-helper 2 cell","active",NA,70
+"CL:0000738","leukocyte","CL:0000738","leukocyte","active",NA,317
+"CL:0002678","memory regulatory T cell","CL:0002678","memory regulatory T cell","active",NA,7
+"CL:0001043","activated CD4-positive, alpha-beta T cell, human","CL:0001043","activated CD4-positive, alpha-beta T cell, human","active",NA,32
+"CL:0000904","central memory CD4-positive, alpha-beta T cell","CL:0000904","central memory CD4-positive, alpha-beta T cell","active",NA,174
+"CL:0000898","naive T cell","CL:0000898","naive T cell","active",NA,574
+"CL:0000776","immature neutrophil","CL:0000776","immature neutrophil","active",NA,204
+"CL:0000096","mature neutrophil","CL:0000096","mature neutrophil","active",NA,12
+"CL:0001055","CD14-positive, CD16-low monocyte","CL:0001055","CD14-positive, CD16-low monocyte","active",NA,9
+"CL:0002057","CD14-positive, CD16-negative classical monocyte","CL:0002057","CD14-positive, CD16-negative classical monocyte","active",NA,24
+"CL:0000557","granulocyte monocyte progenitor cell","CL:0000557","granulocyte monocyte progenitor cell","active",NA,417
+"CL:0002393","intermediate monocyte","CL:0002393","intermediate monocyte","active",NA,95
+"CL:0000890","M2 macrophage","CL:0000890","M2 macrophage","active",NA,118
+"CL:0000972","class switched memory B cell","CL:0000972","class switched memory B cell","active",NA,61
+"CL:0000816","immature B cell","CL:0000816","immature B cell","active",NA,176
+"CL:0000826","pro-B cell","CL:0000826","pro-B cell","active",NA,628
+"CL:0000969","regulatory B cell","CL:0000969","regulatory B cell","active",NA,11
+"CL:0000970","unswitched memory B cell","CL:0000970","unswitched memory B cell","active",NA,47
+"CL:0000453","Langerhans cell","CL:0000453","Langerhans cell","active",NA,27
+"CL:0002465","CD11b-positive dendritic cell","CL:0002465","CD11b-positive dendritic cell","active",NA,16
+"CL:0011031","monocyte-derived dendritic cell","CL:0011031","monocyte-derived dendritic cell","active",NA,13
+"CL:0011025","exhausted T cell","CL:0011025","exhausted T cell","active",NA,52
+"CL:0000819","B-1 B cell","CL:0000819","B-1 B cell","active",NA,76
+"CL:0000971","IgM memory B cell","CL:0000971","IgM memory B cell","active",NA,11
+"CL:0000912","helper T cell","CL:0000912","helper T cell","active",NA,129
+"CL:0002619","adult endothelial progenitor cell","CL:0002619","adult endothelial progenitor cell","active",NA,23
+"CL:0011026","progenitor cell","CL:0011026","progenitor cell","active",NA,298
+"CL:0000558","reticulocyte","CL:0000558","reticulocyte","active",NA,34
+"CL:0000492","CD4-positive helper T cell","CL:0000492","CD4-positive helper T cell","active",NA,117
+"CL:0000906","activated CD8-positive, alpha-beta T cell","CL:0000906","activated CD8-positive, alpha-beta T cell","active",NA,63
+"CL:0001087","effector memory CD4-positive, alpha-beta T cell, terminally differentiated","CL:0001087","effector memory CD4-positive, alpha-beta T cell, terminally differentiated","active",NA,35
+"CL:0002419","mature T cell","CL:0002419","mature T cell","active",NA,144
+"CL:0000938","CD16-negative, CD56-bright natural killer cell, human","CL:0000938","CD16-negative, CD56-bright natural killer cell, human","active",NA,193
+"CL:0000549","basophilic erythroblast","CL:0000549","basophilic erythroblast","active",NA,2
+"CL:0000863","M1 macrophage","CL:0000863","M1 macrophage","active",NA,130
+"CL:0000817","precursor B cell","CL:0000817","precursor B cell","active",NA,248
+"CL:0000884","mucosa-associated lymphoid tissue macrophage","CL:0000884","mucosa-associated lymphoid tissue macrophage","active",NA,7
+"CL:0002677","naive regulatory T cell","CL:0002677","naive regulatory T cell","active",NA,15
+"CL:0008019","mesenchymal cell","CL:0008019","mesenchymal cell","active",NA,286
+"CL:4033069","cycling T cell","CL:4033069","cycling T cell","active",NA,2
+"CL:0000940","mucosal-associated invariant T cell","CL:0000940","mucosal-associated invariant T cell","active",NA,301
+"CL:0000824","mature natural killer cell","CL:0000824","mature natural killer cell","active",NA,36
+"CL:0000794","CD8-positive, alpha-beta cytotoxic T cell","CL:0000794","CD8-positive, alpha-beta cytotoxic T cell","active",NA,72
+"CL:0001065","innate lymphoid cell","CL:0001065","innate lymphoid cell","active",NA,284
+"CL:0002248","pluripotent stem cell","CL:0002248","pluripotent stem cell","active",NA,5
+"CL:0000125","glial cell","CL:0000125","glial cell","active",NA,270
+"CL:0000552","orthochromatic erythroblast","CL:0000552","orthochromatic erythroblast","active",NA,2
+"CL:0000234","phagocyte","CL:0000234","phagocyte","active",NA,56
+"CL:0000081","blood cell","CL:0000081","blood cell","active",NA,156
+"CL:0000163","endocrine cell","CL:0000163","endocrine cell","active",NA,95
+"CL:0000540","neuron","CL:0000540","neuron","active",NA,1336
+"CL:0000560","band form neutrophil","CL:0000560","band form neutrophil","active",NA,1
+"CL:1000488","cholangiocyte","CL:1000488","cholangiocyte","active",NA,598
+"CL:0000834","neutrophil progenitor cell","CL:0000834","neutrophil progenitor cell","active",NA,29
+"CL:0000047","neural stem cell","CL:0000047","neural stem cell","active",NA,200
+"CL:0000889","myeloid suppressor cell","CL:0000889","myeloid suppressor cell","active",NA,52
+"CL:0000768","immature basophil","CL:0000768","immature basophil","active",NA,1
+"CL:0000595","enucleate erythrocyte","CL:0000595","enucleate erythrocyte","active",NA,26
+"CL:0000669","pericyte","CL:0000669","pericyte","active",NA,1191
+"CL:0000704","endothelial tip cell","CL:0000704","endothelial tip cell","active",NA,29
+"CL:0000216","Sertoli cell","CL:0000216","Sertoli cell","active",NA,1
+"CL:0000843","follicular B cell","CL:0000843","follicular B cell","active",NA,234
+"CL:0002157","endosteal cell","CL:0002157","endosteal cell","active",NA,25
+"CL:0000138","chondrocyte","CL:0000138","chondrocyte","active",NA,52
+"CL:0002564","nucleus pulposus cell of intervertebral disc","CL:0002564","nucleus pulposus cell of intervertebral disc","active",NA,7
+"CL:0000092","osteoclast","CL:0000092","osteoclast","active",NA,29
+"CL:0000185","myoepithelial cell","CL:0000185","myoepithelial cell","active",NA,28
+"CL:0000051","common lymphoid progenitor","CL:0000051","common lymphoid progenitor","active",NA,230
+"CL:0000183","contractile cell","CL:0000183","contractile cell","active",NA,200
+"CL:0000187","muscle cell","CL:0000187","muscle cell","active",NA,62
+"CL:0000936","early lymphoid progenitor","CL:0000936","early lymphoid progenitor","active",NA,456
+"CL:0002009","macrophage dendritic cell progenitor","CL:0002009","macrophage dendritic cell progenitor","active",NA,24
+"CL:0002048","late pro-B cell","CL:0002048","late pro-B cell","active",NA,100
+"CL:0000954","small pre-B-II cell","CL:0000954","small pre-B-II cell","active",NA,125
+"CL:0002355","primitive red blood cell","CL:0002355","primitive red blood cell","active",NA,53
+"CL:0000838","lymphoid lineage restricted progenitor cell","CL:0000838","lymphoid lineage restricted progenitor cell","active",NA,76
+"CL:0000151","secretory cell","CL:0000151","secretory cell","active",NA,284
+"CL:0002320","connective tissue cell","CL:0002320","connective tissue cell","active",NA,224
+"CL:0000137","osteocyte","CL:0000137","osteocyte","active",NA,4
+"CL:0007010","preosteoblast","CL:0007010","preosteoblast","active",NA,25
+"CL:0010001","stromal cell of bone marrow","CL:0010001","stromal cell of bone marrow","active",NA,3
+"CL:0002151","late promyelocyte","CL:0002151","late promyelocyte","active",NA,25
+"CL:0000136","adipocyte","CL:0000136","adipocyte","active",NA,28
+"CL:0002092","bone marrow cell","CL:0002092","bone marrow cell","active",NA,50
+"CL:0000049","common myeloid progenitor","CL:0000049","common myeloid progenitor","active",NA,112
+"CL:0002032","hematopoietic oligopotent progenitor cell","CL:0002032","hematopoietic oligopotent progenitor cell","active",NA,66
+"CL:0000611","eosinophil progenitor cell","CL:0000611","eosinophil progenitor cell","active",NA,8
+"CL:0000835","myeloblast","CL:0000835","myeloblast","active",NA,2
+"CL:0000814","mature NK T cell","CL:0000814","mature NK T cell","active",NA,602
+"CL:0002010","pre-conventional dendritic cell","CL:0002010","pre-conventional dendritic cell","active",NA,54
+"CL:0002045","fraction A pre-pro B cell","CL:0002045","fraction A pre-pro B cell","active",NA,75
+"CL:0000839","myeloid lineage restricted progenitor cell","CL:0000839","myeloid lineage restricted progenitor cell","active",NA,98
+"CL:0000680","muscle precursor cell","CL:0000680","muscle precursor cell","active",NA,25
+"CL:0002262","endothelial cell of sinusoid","CL:0002262","endothelial cell of sinusoid","active",NA,25
+"CL:0001082","immature innate lymphoid cell","CL:0001082","immature innate lymphoid cell","active",NA,39
+"CL:0000622","acinar cell","CL:0000622","acinar cell","active",NA,67
+"CL:0002154","early promyelocyte","CL:0002154","early promyelocyte","active",NA,24
+"CL:0002476","bone marrow macrophage","CL:0002476","bone marrow macrophage","active",NA,3
+"CL:0000945","lymphocyte of B lineage","CL:0000945","lymphocyte of B lineage","active",NA,144
+"CL:0000057","fibroblast","CL:0000057","fibroblast","active",NA,651
+"CL:0002191","granulocytopoietic cell","CL:0002191","granulocytopoietic cell","active",NA,78
+"CL:0000559","promonocyte","CL:0000559","promonocyte","active",NA,124
+"CL:0001203","CD8-positive, alpha-beta memory T cell, CD45RO-positive","CL:0001203","CD8-positive, alpha-beta memory T cell, CD45RO-positive","active",NA,124
+"CL:0000791","mature alpha-beta T cell","CL:0000791","mature alpha-beta T cell","active",NA,116
+"CL:0000062","osteoblast","CL:0000062","osteoblast","active",NA,28
+"CL:0000145","professional antigen presenting cell","CL:0000145","professional antigen presenting cell","active",NA,209
+"CL:0000957","large pre-B-II cell","CL:0000957","large pre-B-II cell","active",NA,125
+"CL:0000842","mononuclear leukocyte","CL:0000842","mononuclear leukocyte","active",NA,192
+"CL:0002028","basophil mast progenitor cell","CL:0002028","basophil mast progenitor cell","active",NA,611
+"CL:0000811","CD8-positive, alpha-beta thymocyte","CL:0000811","CD8-positive, alpha-beta thymocyte","active",NA,62
+"CL:0000823","immature natural killer cell","CL:0000823","immature natural killer cell","active",NA,13
+"CL:0000833","eosinophilic promyelocyte","CL:0000833","eosinophilic promyelocyte","active",NA,9
+"CL:0000041","mature eosinophil","CL:0000041","mature eosinophil","active",NA,11
+"CL:0000766","myeloid leukocyte","CL:0000766","myeloid leukocyte","active",NA,255
+"CL:0000958","T1 B cell","CL:0000958","T1 B cell","active",NA,5
+"CL:0000959","T2 B cell","CL:0000959","T2 B cell","active",NA,5
+"CL:0000893","thymocyte","CL:0000893","thymocyte","active",NA,233
+"CL:0000582","neutrophilic metamyelocyte","CL:0000582","neutrophilic metamyelocyte","active",NA,1
+"CL:0000580","neutrophilic myelocyte","CL:0000580","neutrophilic myelocyte","active",NA,1
+"CL:0000564","neutrophilic promyelocyte","CL:0000564","neutrophilic promyelocyte","active",NA,1
+"CL:0000040","monoblast","CL:0000040","monoblast","active",NA,1
+"CL:0000827","pro-T cell","CL:0000827","pro-T cell","active",NA,32
+"CL:0000646","basal cell","CL:0000646","basal cell","active",NA,2158
+"CL:0000547","proerythroblast","CL:0000547","proerythroblast","active",NA,45
+"CL:0002461","CD103-positive dendritic cell","CL:0002461","CD103-positive dendritic cell","active",NA,8
+"CL:0000946","antibody secreting cell","CL:0000946","antibody secreting cell","active",NA,11
+"CL:0001078","group 3 innate lymphoid cell, human","CL:0001078","group 3 innate lymphoid cell, human","active",NA,129
+"CL:2000061","placental amniotic mesenchymal stromal cell","CL:2000061","placental amniotic mesenchymal stromal cell","active",NA,27
+"CL:0001071","group 3 innate lymphoid cell","CL:0001071","group 3 innate lymphoid cell","active",NA,135
+"CL:0000810","CD4-positive, alpha-beta thymocyte","CL:0000810","CD4-positive, alpha-beta thymocyte","active",NA,63
+"CL:0000790","immature alpha-beta T cell","CL:0000790","immature alpha-beta T cell","active",NA,62
+"CL:0000994","immature CD11c-negative plasmacytoid dendritic cell","CL:0000994","immature CD11c-negative plasmacytoid dendritic cell","active",NA,10
+"CL:0000841","mature conventional dendritic cell","CL:0000841","mature conventional dendritic cell","active",NA,6
+"CL:0000774","band form eosinophil","CL:0000774","band form eosinophil","active",NA,2
+"CL:0000773","eosinophilic metamyelocyte","CL:0000773","eosinophilic metamyelocyte","active",NA,2
+"CL:0000612","eosinophilic myelocyte","CL:0000612","eosinophilic myelocyte","active",NA,1
+"CL:0000772","immature eosinophil","CL:0000772","immature eosinophil","active",NA,2
+"CL:0002079","pancreatic ductal cell","CL:0002079","pancreatic ductal cell","active",NA,1419
+"CL:0000135","circulating fibrocyte","CL:0000135","circulating fibrocyte","active",NA,28
+"CL:0000831","mast cell progenitor","CL:0000831","mast cell progenitor","active",NA,1
+"CL:0000644","Bergmann glial cell","CL:0000644","Bergmann glial cell","active",NA,68
+"CL:4023017","sst GABAergic interneuron","CL:4023017","sst GABAergic interneuron","active",NA,525
+"CL:0000652","pinealocyte","CL:0000652","pinealocyte","active",NA,24
+"CL:0000695","Cajal-Retzius cell","CL:0000695","Cajal-Retzius cell","active",NA,113
+"CL:0000881","perivascular macrophage","CL:0000881","perivascular macrophage","active",NA,934
+"CL:0000121","Purkinje cell","CL:0000121","Purkinje cell","active",NA,112
+"CL:0000879","meningeal macrophage","CL:0000879","meningeal macrophage","active",NA,42
+"CL:4023051","vascular leptomeningeal cell","CL:4023051","vascular leptomeningeal cell","active",NA,483
+"CL:4023072","brain vascular cell","CL:4023072","brain vascular cell","active",NA,47
+"CL:0002144","capillary endothelial cell","CL:0002144","capillary endothelial cell","active",NA,793
+"CL:1001602","cerebral cortex endothelial cell","CL:1001602","cerebral cortex endothelial cell","active",NA,913
+"CL:0002139","endothelial cell of vascular tree","CL:0002139","endothelial cell of vascular tree","active",NA,179
+"CL:0000165","neuroendocrine cell","CL:0000165","neuroendocrine cell","active",NA,297
+"CL:4023064","caudal ganglionic eminence derived interneuron","CL:4023064","caudal ganglionic eminence derived interneuron","active",NA,147
+"CL:0002605","astrocyte of the cerebral cortex","CL:0002605","astrocyte of the cerebral cortex","active",NA,34
+"CL:0000740","retinal ganglion cell","CL:0000740","retinal ganglion cell","active",NA,81
+"CL:0011005","GABAergic interneuron","CL:0011005","GABAergic interneuron","active",NA,60
+"CL:0010011","cerebral cortex GABAergic interneuron","CL:0010011","cerebral cortex GABAergic interneuron","active",NA,25
+"CL:0008031","cortical interneuron","CL:0008031","cortical interneuron","active",NA,31
+"CL:0000498","inhibitory interneuron","CL:0000498","inhibitory interneuron","active",NA,48
+"CL:4023018","pvalb GABAergic interneuron","CL:4023018","pvalb GABAergic interneuron","active",NA,333
+"CL:4023015","sncg GABAergic interneuron","CL:4023015","sncg GABAergic interneuron","active",NA,230
+"CL:0000108","cholinergic neuron","CL:0000108","cholinergic neuron","active",NA,23
+"CL:0000100","motor neuron","CL:0000100","motor neuron","active",NA,60
+"CL:0000031","neuroblast (sensu Vertebrata)","CL:0000031","neuroblast (sensu Vertebrata)","active",NA,29
+"CL:0000359","vascular associated smooth muscle cell","CL:0000359","vascular associated smooth muscle cell","active",NA,401
+"CL:4023026","direct pathway medium spiny neuron","CL:4023026","direct pathway medium spiny neuron","active",NA,25
+"CL:0002362","cerebellar granule cell precursor","CL:0002362","cerebellar granule cell precursor","active",NA,25
+"CL:0000030","glioblast","CL:0000030","glioblast","active",NA,25
+"CL:1000413","endothelial cell of artery","CL:1000413","endothelial cell of artery","active",NA,268
+"CL:4023042","L6 corticothalamic-projecting glutamatergic cortical neuron","CL:4023042","L6 corticothalamic-projecting glutamatergic cortical neuron","active",NA,98
+"CL:4023013","corticothalamic-projecting glutamatergic cortical neuron","CL:4023013","corticothalamic-projecting glutamatergic cortical neuron","active",NA,38
+"CL:4023011","lamp5 GABAergic interneuron","CL:4023011","lamp5 GABAergic interneuron","active",NA,290
+"CL:4023012","near-projecting glutamatergic cortical neuron","CL:4023012","near-projecting glutamatergic cortical neuron","active",NA,57
+"CL:4023029","indirect pathway medium spiny neuron","CL:4023029","indirect pathway medium spiny neuron","active",NA,25
+"CL:4023036","pvalb chandelier GABAergic interneuron","CL:4023036","pvalb chandelier GABAergic interneuron","active",NA,50
+"CL:4023169","trigeminal neuron","CL:4023169","trigeminal neuron","active",NA,45
+"CL:0010012","cerebral cortex neuron","CL:0010012","cerebral cortex neuron","active",NA,44
+"CL:4030059","L2/3 intratelencephalic projecting glutamatergic neuron","CL:4030059","L2/3 intratelencephalic projecting glutamatergic neuron","active",NA,571
+"CL:0002627","mature astrocyte","CL:0002627","mature astrocyte","active",NA,69
+"CL:0002085","tanycyte","CL:0002085","tanycyte","active",NA,25
+"CL:0000598","pyramidal neuron","CL:0000598","pyramidal neuron","active",NA,62
+"CL:2000004","pituitary gland cell","CL:2000004","pituitary gland cell","active",NA,34
+"CL:0002453","oligodendrocyte precursor cell","CL:0002453","oligodendrocyte precursor cell","active",NA,1996
+"CL:0002573","Schwann cell","CL:0002573","Schwann cell","active",NA,123
+"CL:0000700","dopaminergic neuron","CL:0000700","dopaminergic neuron","active",NA,1679
+"CL:4023050","L6 intratelencephalic projecting glutamatergic neuron of the primary motor cortex","CL:4023050","L6 intratelencephalic projecting glutamatergic neuron of the primary motor cortex","active",NA,23
+"CL:0000065","ependymal cell","CL:0000065","ependymal cell","active",NA,147
+"CL:0000681","radial glial cell","CL:0000681","radial glial cell","active",NA,2848
+"CL:4023121","sst chodl GABAergic interneuron","CL:4023121","sst chodl GABAergic interneuron","active",NA,42
+"CL:0002626","immature astrocyte","CL:0002626","immature astrocyte","active",NA,26
+"CL:4023016","VIP GABAergic interneuron","CL:4023016","VIP GABAergic interneuron","active",NA,754
+"CL:1000042","forebrain neuroblast","CL:1000042","forebrain neuroblast","active",NA,320
+"CL:2000043","brain pericyte","CL:2000043","brain pericyte","active",NA,761
+"CL:0000878","central nervous system macrophage","CL:0000878","central nervous system macrophage","active",NA,57
+"CL:0002629","mature microglial cell","CL:0002629","mature microglial cell","active",NA,25
+"CL:4030064","L5 intratelencephalic projecting glutamatergic neuron","CL:4030064","L5 intratelencephalic projecting glutamatergic neuron","active",NA,206
+"CL:0000126","macroglial cell","CL:0000126","macroglial cell","active",NA,53
+"CL:0000095","neuron associated cell","CL:0000095","neuron associated cell","active",NA,50
+"CL:4033054","perivascular cell","CL:4033054","perivascular cell","active",NA,150
+"CL:0011020","neural progenitor cell","CL:0011020","neural progenitor cell","active",NA,2495
+"CL:0000067","ciliated epithelial cell","CL:0000067","ciliated epithelial cell","active",NA,80
+"CL:4023038","L6b glutamatergic cortical neuron","CL:4023038","L6b glutamatergic cortical neuron","active",NA,149
+"CL:4023041","L5 extratelencephalic projecting glutamatergic cortical neuron","CL:4023041","L5 extratelencephalic projecting glutamatergic cortical neuron","active",NA,25
+"CL:4023043","L5/6 near-projecting glutamatergic neuron of the primary motor cortex","CL:4023043","L5/6 near-projecting glutamatergic neuron of the primary motor cortex","active",NA,23
+"CL:2000047","brainstem motor neuron","CL:2000047","brainstem motor neuron","active",NA,25
+"CL:0000527","efferent neuron","CL:0000527","efferent neuron","active",NA,75
+"CL:0000459","noradrenergic cell","CL:0000459","noradrenergic cell","active",NA,24
+"CL:4023059","committed oligodendrocyte precursor","CL:4023059","committed oligodendrocyte precursor","active",NA,64
+"CL:0013000","forebrain radial glial cell","CL:0013000","forebrain radial glial cell","active",NA,347
+"CL:0011115","precursor cell","CL:0011115","precursor cell","active",NA,122
+"CL:4023161","unipolar brush cell","CL:4023161","unipolar brush cell","active",NA,50
+"CL:4023079","midbrain-derived inhibitory neuron","CL:4023079","midbrain-derived inhibitory neuron","active",NA,28
+"CL:0001031","cerebellar granule cell","CL:0001031","cerebellar granule cell","active",NA,49
+"CL:0000120","granule cell","CL:0000120","granule cell","active",NA,74
+"CL:0000122","stellate neuron","CL:0000122","stellate neuron","active",NA,24
+"CL:4023068","thalamic excitatory neuron","CL:4023068","thalamic excitatory neuron","active",NA,41
+"CL:0000880","choroid plexus macrophage","CL:0000880","choroid plexus macrophage","active",NA,7
+"CL:0000123","neuron associated cell (sensu Vertebrata)","CL:0000123","neuron associated cell (sensu Vertebrata)","active",NA,25
+"CL:0000708","leptomeningeal cell","CL:0000708","leptomeningeal cell","active",NA,2
+"CL:0000710","neurecto-epithelial cell","CL:0000710","neurecto-epithelial cell","active",NA,4
+"CL:4023061","hippocampal CA4 neuron","CL:4023061","hippocampal CA4 neuron","active",NA,21
+"CL:0009004","retinal cell","CL:0009004","retinal cell","active",NA,6
+"CL:4023009","extratelencephalic-projecting glutamatergic cortical neuron","CL:4023009","extratelencephalic-projecting glutamatergic cortical neuron","active",NA,12
+"CL:0000109","adrenergic neuron","CL:0000109","adrenergic neuron","active",NA,8
+"CL:0008025","noradrenergic neuron","CL:0008025","noradrenergic neuron","active",NA,8
+"CL:0000101","sensory neuron","CL:0000101","sensory neuron","active",NA,5
+"CL:0000850","serotonergic neuron","CL:0000850","serotonergic neuron","active",NA,472
+"CL:2000097","midbrain dopaminergic neuron","CL:2000097","midbrain dopaminergic neuron","active",NA,6
+"CL:0000645","pituicyte","CL:0000645","pituicyte","active",NA,1
+"CL:0011012","neural crest cell","CL:0011012","neural crest cell","active",NA,10
+"CL:0000397","ganglion interneuron","CL:0000397","ganglion interneuron","active",NA,3
+"CL:0002259","neuroepithelial stem cell","CL:0002259","neuroepithelial stem cell","active",NA,14
+"CL:0000142","hyalocyte","CL:0000142","hyalocyte","active",NA,1
+"CL:1001509","glycinergic neuron","CL:1001509","glycinergic neuron","active",NA,2
+"CL:0000703","sustentacular cell","CL:0000703","sustentacular cell","active",NA,1
+"CL:0000222","mesodermal cell","CL:0000222","mesodermal cell","active",NA,3
+"CL:0000160","goblet cell","CL:0000160","goblet cell","active",NA,214
+"CL:0000158","club cell","CL:0000158","club cell","active",NA,233
+"CL:0002138","endothelial cell of lymphatic vessel","CL:0002138","endothelial cell of lymphatic vessel","active",NA,145
+"CL:0002543","vein endothelial cell","CL:0002543","vein endothelial cell","active",NA,189
+"CL:4023057","cerebellar inhibitory GABAergic interneuron","CL:4023057","cerebellar inhibitory GABAergic interneuron","active",NA,23
+"CL:4023008","intratelencephalic-projecting glutamatergic cortical neuron","CL:4023008","intratelencephalic-projecting glutamatergic cortical neuron","active",NA,91
+"CL:4023063","medial ganglionic eminence derived interneuron","CL:4023063","medial ganglionic eminence derived interneuron","active",NA,258
+"CL:0002681","kidney cortical cell","CL:0002681","kidney cortical cell","active",NA,6
+"CL:4023039","amygdala excitatory neuron","CL:4023039","amygdala excitatory neuron","active",NA,43
+"CL:4023060","hippocampal CA1-3 neuron","CL:4023060","hippocampal CA1-3 neuron","active",NA,23
+"CL:4030065","L6 intratelencephalic projecting glutamatergic neuron","CL:4030065","L6 intratelencephalic projecting glutamatergic neuron","active",NA,100
+"CL:4030067","L5/6 near-projecting glutamatergic neuron","CL:4030067","L5/6 near-projecting glutamatergic neuron","active",NA,81
+"CL:0000917","Tc1 cell","CL:0000917","Tc1 cell","active",NA,9
+"CL:0000918","Tc2 cell","CL:0000918","Tc2 cell","active",NA,7
+"CL:0002532","CD16-positive myeloid dendritic cell","CL:0002532","CD16-positive myeloid dendritic cell","active",NA,8
+"CL:2000001","peripheral blood mononuclear cell","CL:2000001","peripheral blood mononuclear cell","active",NA,3
+"CL:0000973","IgA memory B cell","CL:0000973","IgA memory B cell","active",NA,3
+"CL:0000979","IgG memory B cell","CL:0000979","IgG memory B cell","active",NA,3
+"CL:0002061","T-helper 9 cell","CL:0002061","T-helper 9 cell","active",NA,6
+"CL:0000902","induced T-regulatory cell","CL:0000902","induced T-regulatory cell","active",NA,4
+"CL:0000825","pro-NK cell","CL:0000825","pro-NK cell","active",NA,3
+"CL:0000844","germinal center B cell","CL:0000844","germinal center B cell","active",NA,165
+"CL:1001431","kidney collecting duct principal cell","CL:1001431","kidney collecting duct principal cell","active",NA,735
+"CL:4030015","kidney collecting duct alpha-intercalated cell","CL:4030015","kidney collecting duct alpha-intercalated cell","active",NA,5
+"CL:1001432","kidney collecting duct intercalated cell","CL:1001432","kidney collecting duct intercalated cell","active",NA,609
+"CL:1000454","kidney collecting duct epithelial cell","CL:1000454","kidney collecting duct epithelial cell","active",NA,232
+"CL:0002201","renal beta-intercalated cell","CL:0002201","renal beta-intercalated cell","active",NA,35
+"CL:0000942","thymic plasmacytoid dendritic cell","CL:0000942","thymic plasmacytoid dendritic cell","active",NA,20
+"CL:0000809","double-positive, alpha-beta thymocyte","CL:0000809","double-positive, alpha-beta thymocyte","active",NA,62
+"CL:1000714","kidney cortex collecting duct principal cell","CL:1000714","kidney cortex collecting duct principal cell","active",NA,5
+"CL:1000715","kidney cortex collecting duct intercalated cell","CL:1000715","kidney cortex collecting duct intercalated cell","active",NA,6
+"CL:1001111","kidney loop of Henle thin descending limb epithelial cell","CL:1001111","kidney loop of Henle thin descending limb epithelial cell","active",NA,309
+"CL:1000849","kidney distal convoluted tubule epithelial cell","CL:1000849","kidney distal convoluted tubule epithelial cell","active",NA,239
+"CL:4030017","epithelial cell of late distal convoluted tubule","CL:4030017","epithelial cell of late distal convoluted tubule","active",NA,6
+"CL:4030016","epithelial cell of early distal convoluted tubule","CL:4030016","epithelial cell of early distal convoluted tubule","active",NA,2
+"CL:0000178","Leydig cell","CL:0000178","Leydig cell","active",NA,14
+"CL:0019017","lymphatic vessel smooth muscle cell","CL:0019017","lymphatic vessel smooth muscle cell","active",NA,1
+"CL:1001033","peritubular capillary endothelial cell","CL:1001033","peritubular capillary endothelial cell","active",NA,23
+"CL:0007011","enteric neuron","CL:0007011","enteric neuron","active",NA,28
+"CL:1000352","basal cell of epithelium of lobular bronchiole","CL:1000352","basal cell of epithelium of lobular bronchiole","active",NA,8
+"CL:1000271","lung multiciliated epithelial cell","CL:1000271","lung multiciliated epithelial cell","active",NA,95
+"CL:4033009","goblet cell of epithelium of lobar bronchus","CL:4033009","goblet cell of epithelium of lobar bronchus","active",NA,10
+"CL:4033010","neuroendocrine cell of epithelium of lobar bronchus","CL:4033010","neuroendocrine cell of epithelium of lobar bronchus","active",NA,8
+"CL:4033007","brush cell of epithelium of lobar bronchus","CL:4033007","brush cell of epithelium of lobar bronchus","active",NA,9
+"CL:0017000","pulmonary ionocyte","CL:0017000","pulmonary ionocyte","active",NA,43
+"CL:4033044","deuterosomal cell","CL:4033044","deuterosomal cell","active",NA,55
+"CL:0002329","basal epithelial cell of tracheobronchial tree","CL:0002329","basal epithelial cell of tracheobronchial tree","active",NA,15
+"CL:0002332","multiciliated epithelial cell of the bronchus","CL:0002332","multiciliated epithelial cell of the bronchus","active",NA,18
+"CL:4033048","respiratory tract suprabasal cell","CL:4033048","respiratory tract suprabasal cell","active",NA,57
+"CL:1000351","basal cell of epithelium of respiratory bronchiole","CL:1000351","basal cell of epithelium of respiratory bronchiole","active",NA,9
+"CL:0019003","tracheobronchial goblet cell","CL:0019003","tracheobronchial goblet cell","active",NA,35
+"CL:1000223","pulmonary neuroendocrine cell","CL:1000223","pulmonary neuroendocrine cell","active",NA,53
+"CL:0002208","brush cell of bronchus","CL:0002208","brush cell of bronchus","active",NA,9
+"CL:1001005","glomerular capillary endothelial cell","CL:1001005","glomerular capillary endothelial cell","active",NA,33
+"CL:1000742","glomerular mesangial cell","CL:1000742","glomerular mesangial cell","active",NA,7
+"CL:1000452","parietal epithelial cell","CL:1000452","parietal epithelial cell","active",NA,51
+"CL:0000653","podocyte","CL:0000653","podocyte","active",NA,362
+"CL:0012001","neuron of the forebrain","CL:0012001","neuron of the forebrain","active",NA,11
+"CL:0012000","astrocyte of the forebrain","CL:0012000","astrocyte of the forebrain","active",NA,10
+"CL:0019026","periportal region hepatocyte","CL:0019026","periportal region hepatocyte","active",NA,28
+"CL:0019028","midzonal region hepatocyte","CL:0019028","midzonal region hepatocyte","active",NA,28
+"CL:0019029","centrilobular region hepatocyte","CL:0019029","centrilobular region hepatocyte","active",NA,27
+"CL:1000398","endothelial cell of hepatic sinusoid","CL:1000398","endothelial cell of hepatic sinusoid","active",NA,65
+"CL:4023062","dentate gyrus neuron","CL:4023062","dentate gyrus neuron","active",NA,11
+"CL:0002608","hippocampal neuron","CL:0002608","hippocampal neuron","active",NA,1
+"CL:0002604","hippocampal astrocyte","CL:0002604","hippocampal astrocyte","active",NA,2
+"CL:4023074","mammillary body neuron","CL:4023074","mammillary body neuron","active",NA,21
+"CL:0000874","splenic red pulp macrophage","CL:0000874","splenic red pulp macrophage","active",NA,16
+"CL:0001042","T-helper 22 cell","CL:0001042","T-helper 22 cell","active",NA,2
+"CL:0011018","lymphoid tissue–inducer cell","CL:0011018","lymphoid tissue–inducer cell","active",NA,16
+"CL:0001069","group 2 innate lymphoid cell","CL:0001069","group 2 innate lymphoid cell","active",NA,91
+"CL:4033045","lung migratory dendritic cell","CL:4033045","lung migratory dendritic cell","active",NA,9
+"CL:4033041","CCL3-positive alveolar macrophage","CL:4033041","CCL3-positive alveolar macrophage","active",NA,11
+"CL:0001067","group 1 innate lymphoid cell","CL:0001067","group 1 innate lymphoid cell","active",NA,35
+"CL:4033043","lung interstitial macrophage","CL:4033043","lung interstitial macrophage","active",NA,45
+"CL:4033042","metallothionein-positive alveolar macrophage","CL:4033042","metallothionein-positive alveolar macrophage","active",NA,36
+"CL:0009060","marginal zone B cell of lymph node","CL:0009060","marginal zone B cell of lymph node","active",NA,13
+"CL:0001201","B cell, CD19-positive","CL:0001201","B cell, CD19-positive","active",NA,1
+"CL:0000442","follicular dendritic cell","CL:0000442","follicular dendritic cell","active",NA,60
+"CL:0002563","intestinal epithelial cell","CL:0002563","intestinal epithelial cell","active",NA,1
+"CL:0000312","keratinocyte","CL:0000312","keratinocyte","active",NA,9
+"CL:4033038","lung resident memory CD4-positive, alpha-beta T cell","CL:4033038","lung resident memory CD4-positive, alpha-beta T cell","active",NA,33
+"CL:4033039","lung resident memory CD8-positive, alpha-beta T cell","CL:4033039","lung resident memory CD8-positive, alpha-beta T cell","active",NA,35
+"CL:0019015","lung parenchyma resident eosinophil","CL:0019015","lung parenchyma resident eosinophil","active",NA,4
+"CL:0000956","pre-B-I cell","CL:0000956","pre-B-I cell","active",NA,28
+"CL:0000351","trophoblast cell","CL:0000351","trophoblast cell","active",NA,2
+"CL:0000484","connective tissue type mast cell","CL:0000484","connective tissue type mast cell","active",NA,7
+"CL:0000914","immature NK T cell","CL:0000914","immature NK T cell","active",NA,19
+"CL:0002128","Tc17 cell","CL:0002128","Tc17 cell","active",NA,2
+"CL:0000523","mononuclear cytotrophoblast cell","CL:0000523","mononuclear cytotrophoblast cell","active",NA,1
+"CL:0000485","mucosal type mast cell","CL:0000485","mucosal type mast cell","active",NA,6
+"CL:0002438","NK1.1-positive natural killer cell, mouse","CL:0002438","NK1.1-positive natural killer cell, mouse","active",NA,1
+"CL:0002425","early T lineage precursor","CL:0002425","early T lineage precursor","active",NA,11
+"CL:0000091","Kupffer cell","CL:0000091","Kupffer cell","active",NA,698
+"CL:0002652","endothelial cell of high endothelial venule","CL:0002652","endothelial cell of high endothelial venule","active",NA,1
+"CL:0000921","type I NK T cell","CL:0000921","type I NK T cell","active",NA,44
+"CL:1001285","vasa recta descending limb cell","CL:1001285","vasa recta descending limb cell","active",NA,39
+"CL:0000577","type EC enteroendocrine cell","CL:0000577","type EC enteroendocrine cell","active",NA,28
+"CL:1001433","epithelial cell of exocrine pancreas","CL:1001433","epithelial cell of exocrine pancreas","active",NA,33
+"CL:1000322","pancreatic goblet cell","CL:1000322","pancreatic goblet cell","active",NA,2
+"CL:0000648","kidney granular cell","CL:0000648","juxtaglomerular granular cell","renamed",NA,1
+"CL:4030031","interstitial cell","CL:4030031","interstitial cell","active",NA,86
+"CL:0000650","mesangial cell","CL:0000650","mesangial cell","active",NA,289
+"CL:1000768","kidney connecting tubule epithelial cell","CL:1000768","kidney connecting tubule epithelial cell","active",NA,227
+"CL:1000494","nephron tubule epithelial cell","CL:1000494","nephron tubule epithelial cell","active",NA,1131
+"CL:0002305","epithelial cell of distal tubule","CL:0002305","epithelial cell of distal tubule","active",NA,108
+"CL:0005011","renal alpha-intercalated cell","CL:0005011","renal alpha-intercalated cell","active",NA,48
+"CL:0002306","epithelial cell of proximal tubule","CL:0002306","epithelial cell of proximal tubule","active",NA,383
+"CL:1001225","kidney collecting duct cell","CL:1001225","kidney collecting duct cell","active",NA,55
+"CL:1000839","kidney proximal straight tubule epithelial cell","CL:1000839","kidney proximal straight tubule epithelial cell","active",NA,26
+"CL:1001016","kidney loop of Henle ascending limb epithelial cell","CL:1001016","kidney loop of Henle ascending limb epithelial cell","active",NA,153
+"CL:1001106","kidney loop of Henle thick ascending limb epithelial cell","CL:1001106","kidney loop of Henle thick ascending limb epithelial cell","active",NA,501
+"CL:1001107","kidney loop of Henle thin ascending limb epithelial cell","CL:1001107","kidney loop of Henle thin ascending limb epithelial cell","active",NA,547
+"CL:0005009","renal principal cell","CL:0005009","renal principal cell","active",NA,121
+"CL:1001131","vasa recta ascending limb cell","CL:1001131","vasa recta ascending limb cell","active",NA,30
+"CL:1000618","juxtaglomerular complex cell","CL:1000618","juxtaglomerular complex cell","active",NA,6
+"CL:4030011","epithelial cell of proximal tubule segment 3","CL:4030011","epithelial cell of proximal tubule segment 3","active",NA,31
+"CL:1001021","kidney loop of Henle descending limb epithelial cell","CL:1001021","kidney loop of Henle descending limb epithelial cell","active",NA,172
+"CL:1000909","kidney loop of Henle epithelial cell","CL:1000909","kidney loop of Henle epithelial cell","active",NA,121
+"CL:1000450","epithelial cell of glomerular capsule","CL:1000450","epithelial cell of glomerular capsule","active",NA,167
+"CL:0002188","glomerular endothelial cell","CL:0002188","glomerular endothelial cell","active",NA,47
+"CL:1000892","kidney capillary endothelial cell","CL:1000892","kidney capillary endothelial cell","active",NA,25
+"CL:0005010","renal intercalated cell","CL:0005010","renal intercalated cell","active",NA,134
+"CL:0000076","squamous epithelial cell","CL:0000076","squamous epithelial cell","active",NA,81
+"CL:4030009","epithelial cell of proximal tubule segment 1","CL:4030009","epithelial cell of proximal tubule segment 1","active",NA,31
+"CL:0000731","urothelial cell","CL:0000731","urothelial cell","active",NA,30
+"CL:1000597","papillary tips cell","CL:1000597","papillary tips cell","active",NA,29
+"CL:4030018","kidney connecting tubule principal cell","CL:4030018","kidney connecting tubule principal cell","active",NA,29
+"CL:1000838","kidney proximal convoluted tubule epithelial cell","CL:1000838","kidney proximal convoluted tubule epithelial cell","active",NA,20
+"CL:1000449","epithelial cell of nephron","CL:1000449","epithelial cell of nephron","active",NA,19
+"CL:1000497","kidney cell","CL:1000497","kidney cell","active",NA,29
+"CL:0000931","activated type II NK T cell","CL:0000931","activated type II NK T cell","active",NA,25
+"CL:1000695","kidney interstitial alternatively activated macrophage","CL:1000695","kidney interstitial alternatively activated macrophage","active",NA,31
+"CL:1001109","kidney loop of Henle cortical thick ascending limb epithelial cell","CL:1001109","kidney loop of Henle cortical thick ascending limb epithelial cell","active",NA,25
+"CL:1000615","kidney cortex tubule cell","CL:1000615","kidney cortex tubule cell","active",NA,16
+"CL:0002518","kidney epithelial cell","CL:0002518","kidney epithelial cell","active",NA,15
+"CL:0002076","endo-epithelial cell","CL:0002076","endo-epithelial cell","active",NA,57
+"CL:0000209","taste receptor cell","CL:0000209","taste receptor cell","active",NA,25
+"CL:1000500","kidney interstitial cell","CL:1000500","kidney interstitial cell","active",NA,25
+"CL:1000692","kidney interstitial fibroblast","CL:1000692","kidney interstitial fibroblast","active",NA,34
+"CL:1000698","kidney resident macrophage","CL:1000698","kidney resident macrophage","active",NA,46
+"CL:1001318","renal interstitial pericyte","CL:1001318","renal interstitial pericyte","active",NA,32
+"CL:0000822","B-2 B cell","CL:0000822","B-2 B cell","active",NA,73
+"CL:0000985","IgG plasma cell","CL:0000985","IgG plasma cell","active",NA,94
+"CL:0000641","chromophobe cell","CL:0000641","chromophobe cell","active",NA,1
+"CL:0002351","progenitor cell of endocrine pancreas","CL:0002351","progenitor cell of endocrine pancreas","active",NA,26
+"CL:1000510","kidney glomerular epithelial cell","CL:1000510","kidney glomerular epithelial cell","active",NA,25
+"CL:0002616","perirenal adipocyte","CL:0002616","perirenal adipocyte","active",NA,2
+"CL:0011011","intermediate mesodermal cell","CL:0011011","intermediate mesodermal cell","active",NA,2
+"CL:1000682","kidney medulla interstitial cell","CL:1000682","kidney medulla interstitial cell","active",NA,1
+"CL:1000703","kidney pelvis urothelial cell","CL:1000703","kidney pelvis urothelial cell","active",NA,1
+"CL:1000507","kidney tubule cell","CL:1000507","kidney tubule cell","active",NA,1
+"CL:1000746","glomerular cell","CL:1000746","glomerular cell","active",NA,3
+"CL:0019018","blood vessel smooth muscle cell","CL:0019018","blood vessel smooth muscle cell","active",NA,54
+"CL:1000691","kidney interstitial myofibroblast","CL:1000691","kidney interstitial myofibroblast","active",NA,6
+"CL:4030022","renal medullary fibroblast","CL:4030022","renal medullary fibroblast","active",NA,6
+"CL:0000632","hepatic stellate cell","CL:0000632","hepatic stellate cell","active",NA,372
+"CL:0002072","nodal myocyte","CL:0002072","nodal myocyte","active",NA,483
+"CL:0002321","embryonic cell (metazoa)","CL:0002321","embryonic cell (metazoa)","active",NA,216
+"CL:0002538","intrahepatic cholangiocyte","CL:0002538","intrahepatic cholangiocyte","active",NA,25
+"CL:0009094","endothelial cell of hepatic portal vein","CL:0009094","endothelial cell of hepatic portal vein","active",NA,50
+"CL:0009100","hepatic portal fibroblast","CL:0009100","hepatic portal fibroblast","active",NA,11
+"CL:0019021","endothelial cell of periportal hepatic sinusoid","CL:0019021","endothelial cell of periportal hepatic sinusoid","active",NA,66
+"CL:0019022","endothelial cell of pericentral hepatic sinusoid","CL:0019022","endothelial cell of pericentral hepatic sinusoid","active",NA,69
+"CL:0002195","hepatic stem cell","CL:0002195","hepatic stem cell","active",NA,1
+"CL:0005026","hepatoblast","CL:0005026","hepatoblast","active",NA,48
+"CL:0002196","hepatic oval stem cell","CL:0002196","hepatic oval stem cell","active",NA,20
+"CL:2000054","hepatic pit cell","CL:2000054","hepatic pit cell","active",NA,25
+"CL:0000188","cell of skeletal muscle","CL:0000188","cell of skeletal muscle","active",NA,11
+"CL:0000594","skeletal muscle satellite cell","CL:0000594","skeletal muscle satellite cell","active",NA,14
+"CL:0002046","early pro-B cell","CL:0002046","early pro-B cell","active",NA,42
+"CL:0002311","mammotroph","CL:0002311","mammotroph","active",NA,4
+"CL:0000171","pancreatic A cell","CL:0000171","pancreatic A cell","active",NA,736
+"CL:0000915","CD8-alpha-alpha-positive, alpha-beta intraepithelial T cell","CL:0000915","CD8-alpha-alpha-positive, alpha-beta intraepithelial T cell","active",NA,27
+"CL:0000077","mesothelial cell","CL:0000077","mesothelial cell","active",NA,767
+"CL:2000095","cord blood hematopoietic stem cell","CL:2000095","cord blood hematopoietic stem cell","active",NA,26
+"CL:2000055","liver dendritic cell","CL:2000055","liver dendritic cell","active",NA,45
+"CL:0000864","tissue-resident macrophage","CL:0000864","tissue-resident macrophage","active",NA,75
+"CL:0000955","pre-B-II cell","CL:0000955","pre-B-II cell","active",NA,5
+"CL:0000173","pancreatic D cell","CL:0000173","pancreatic D cell","active",NA,371
+"CL:4033061","endothelial cell of central vein of liver","CL:4033061","endothelial cell of central vein of liver","active",NA,9
+"CL:0002489","double negative thymocyte","CL:0002489","double negative thymocyte","active",NA,21
+"CL:0000068","duct epithelial cell","CL:0000068","duct epithelial cell","active",NA,39
+"CL:0002598","bronchial smooth muscle cell","CL:0002598","bronchial smooth muscle cell","active",NA,55
+"CL:4033003","myoepithelial cell of bronchus submucosal gland","CL:4033003","myoepithelial cell of bronchus submucosal gland","active",NA,27
+"CL:4033022","mucus secreting cell of bronchus submucosal gland","CL:4033022","mucus secreting cell of bronchus submucosal gland","active",NA,34
+"CL:4033023","airway submucosal gland collecting duct epithelial cell","CL:4033023","airway submucosal gland collecting duct epithelial cell","active",NA,27
+"CL:4033024","airway submucosal gland duct basal cell","CL:4033024","airway submucosal gland duct basal cell","active",NA,55
+"CL:4033055","airway submucosal gland duct multiciliated cell","CL:4033055","airway submucosal gland duct multiciliated cell","active",NA,30
+"CL:4033005","serous secreting cell of bronchus submucosal gland","CL:4033005","serous secreting cell of bronchus submucosal gland","active",NA,82
+"CL:4033026","lung perichondrial fibroblast","CL:4033026","lung perichondrial fibroblast","active",NA,31
+"CL:0019019","tracheobronchial smooth muscle cell","CL:0019019","tracheobronchial smooth muscle cell","active",NA,35
+"CL:4028006","alveolar adventitial fibroblast","CL:4028006","alveolar adventitial fibroblast","active",NA,316
+"CL:0002328","bronchial epithelial cell","CL:0002328","bronchial epithelial cell","active",NA,493
+"CL:0000322","pulmonary alveolar epithelial cell","CL:0000322","pulmonary alveolar epithelial cell","active",NA,619
+"CL:0000069","branched duct epithelial cell","CL:0000069","branched duct epithelial cell","active",NA,6
+"CL:0000239","brush border epithelial cell","CL:0000239","brush border epithelial cell","active",NA,6
+"CL:0000082","epithelial cell of lung","CL:0000082","epithelial cell of lung","active",NA,30
+"CL:0000083","epithelial cell of pancreas","CL:0000083","epithelial cell of pancreas","active",NA,9
+"CL:0000237","keratinizing barrier epithelial cell","CL:0000237","keratinizing barrier epithelial cell","active",NA,6
+"CL:1000272","lung secretory cell","CL:1000272","lung secretory cell","active",NA,57
+"CL:0000238","non keratinizing barrier epithelial cell","CL:0000238","non keratinizing barrier epithelial cell","active",NA,6
+"CL:0000072","non-branched duct epithelial cell","CL:0000072","non-branched duct epithelial cell","active",NA,6
+"CL:0000078","peridermal cell","CL:0000078","peridermal cell","active",NA,6
+"CL:0000146","simple columnar epithelial cell","CL:0000146","simple columnar epithelial cell","active",NA,10
+"CL:0000079","stratified epithelial cell","CL:0000079","stratified epithelial cell","active",NA,31
+"CL:0000240","stratified squamous epithelial cell","CL:0000240","stratified squamous epithelial cell","active",NA,6
+"CL:0000244","transitional epithelial cell","CL:0000244","transitional epithelial cell","active",NA,6
+"CL:0002503","adventitial cell","CL:0002503","adventitial cell","active",NA,25
+"CL:0005006","ionocyte","CL:0005006","ionocyte","active",NA,412
+"CL:0002204","tuft cell","CL:0002204","tuft cell","active",NA,89
+"CL:0000861","elicited macrophage","CL:0000861","elicited macrophage","active",NA,25
+"CL:1001603","lung macrophage","CL:1001603","lung macrophage","active",NA,25
+"CL:0002553","fibroblast of lung","CL:0002553","fibroblast of lung","active",NA,32
+"CL:0002241","pulmonary interstitial fibroblast","CL:0002241","pulmonary interstitial fibroblast","active",NA,32
+"CL:0002591","smooth muscle cell of the pulmonary artery","CL:0002591","smooth muscle cell of the pulmonary artery","active",NA,32
+"CL:0000630","supporting cell","CL:0000630","supporting cell","active",NA,25
+"CL:0002377","immature Schwann cell","CL:0002377","immature Schwann cell","active",NA,25
+"CL:2000016","lung microvascular endothelial cell","CL:2000016","lung microvascular endothelial cell","active",NA,25
+"CL:2000008","microvascular endothelial cell","CL:2000008","microvascular endothelial cell","active",NA,25
+"CL:0002181","mucous neck cell of gastric gland","CL:0002181","mucous neck cell of gastric gland","active",NA,125
+"CL:0002376","non-myelinating Schwann cell","CL:0002376","non-myelinating Schwann cell","active",NA,30
+"CL:0002368","respiratory tract epithelial cell","CL:0002368","respiratory tract epithelial cell","active",NA,29
+"CL:2000093","bronchus fibroblast of lung","CL:2000093","bronchus fibroblast of lung","active",NA,25
+"CL:1000143","lung goblet cell","CL:1000143","lung goblet cell","active",NA,25
+"CL:1000312","bronchial goblet cell","CL:1000312","bronchial goblet cell","active",NA,25
+"CL:0000319","mucus secreting cell","CL:0000319","mucus secreting cell","active",NA,35
+"CL:0002370","respiratory tract goblet cell","CL:0002370","respiratory tract goblet cell","active",NA,50
+"CL:0002145","multiciliated columnar cell of tracheobronchial tree","CL:0002145","multiciliated columnar cell of tracheobronchial tree","active",NA,25
+"CL:0002632","epithelial cell of lower respiratory tract","CL:0002632","epithelial cell of lower respiratory tract","active",NA,25
+"CL:0005012","multiciliated epithelial cell","CL:0005012","multiciliated epithelial cell","active",NA,43
+"CL:0000313","serous secreting cell","CL:0000313","serous secreting cell","active",NA,131
+"CL:1001567","lung endothelial cell","CL:1001567","lung endothelial cell","active",NA,33
+"CL:4030023","respiratory tract hillock cell","CL:4030023","respiratory tract hillock cell","active",NA,24
+"CL:0002633","respiratory basal cell","CL:0002633","respiratory basal cell","active",NA,20
+"CL:0000987","IgA plasma cell","CL:0000987","IgA plasma cell","active",NA,45
+"CL:0000770","band form basophil","CL:0000770","band form basophil","active",NA,3
+"CL:0000613","basophil progenitor cell","CL:0000613","basophil progenitor cell","active",NA,3
+"CL:0000769","basophilic metamyelocyte","CL:0000769","basophilic metamyelocyte","active",NA,3
+"CL:0000614","basophilic myelocyte","CL:0000614","basophilic myelocyte","active",NA,3
+"CL:0002375","Schwann cell precursor","CL:0002375","Schwann cell precursor","active",NA,31
+"CL:4023054","mesothelial fibroblast","CL:4023054","mesothelial fibroblast","active",NA,25
+"CL:1001568","pulmonary artery endothelial cell","CL:1001568","pulmonary artery endothelial cell","active",NA,29
+"CL:0000164","enteroendocrine cell","CL:0000164","enteroendocrine cell","active",NA,98
+"CL:0005025","visceromotor neuron","CL:0005025","visceromotor neuron","active",NA,25
+"CL:0000821","B-1b B cell","CL:0000821","B-1b B cell","active",NA,25
+"CL:2000032","peripheral nervous system neuron","CL:2000032","peripheral nervous system neuron","active",NA,25
+"CL:0000150","glandular secretory epithelial cell","CL:0000150","glandular secretory epithelial cell","active",NA,48
+"CL:1000491","mesothelial cell of pleura","CL:1000491","mesothelial cell of pleura","active",NA,25
+"CL:0009086","endothelial cell of respiratory system lymphatic vessel","CL:0009086","endothelial cell of respiratory system lymphatic vessel","active",NA,26
+"CL:0019001","tracheobronchial serous cell","CL:0019001","tracheobronchial serous cell","active",NA,25
+"CL:0000820","B-1a B cell","CL:0000820","B-1a B cell","active",NA,25
+"CL:0001057","myeloid dendritic cell, human","CL:0001057","myeloid dendritic cell, human","active",NA,25
+"CL:0002480","nasal mucosa goblet cell","CL:0002480","nasal mucosa goblet cell","active",NA,25
+"CL:0002420","immature T cell","CL:0002420","immature T cell","active",NA,21
+"CL:0000223","endodermal cell","CL:0000223","endodermal cell","active",NA,4
+"CL:0001074","CD34-positive, CD56-positive, CD117-positive common innate lymphoid precursor, human","CL:0001074","CD34-positive, CD56-positive, CD117-positive common innate lymphoid precursor, human","active",NA,50
+"CL:4028003","alveolar capillary type 2 endothelial cell","CL:4028003","alveolar capillary type 2 endothelial cell","active",NA,16
+"CL:0002327","mammary gland epithelial cell","CL:0002327","mammary gland epithelial cell","active",NA,3
+"CL:1000348","basal cell of epithelium of trachea","CL:1000348","basal cell of epithelium of trachea","active",NA,3
+"CL:0000157","surfactant secreting cell","CL:0000157","surfactant secreting cell","active",NA,1
+"CL:4033016","secondary crest myofibroblast","CL:4033016","secondary crest myofibroblast","active",NA,8
+"CL:4033018","lung megakaryocyte","CL:4033018","lung megakaryocyte","active",NA,4
+"CL:0005021","mesenchymal lymphangioblast","CL:0005021","mesenchymal lymphangioblast","active",NA,25
+"CL:0000937","pre-natural killer cell","CL:0000937","pre-natural killer cell","active",NA,2
+"CL:0009112","centroblast","CL:0009112","centroblast","active",NA,7
+"CL:0009104","B cell zone reticular cell","CL:0009104","B cell zone reticular cell","active",NA,2
+"CL:0009111","centrocyte","CL:0009111","centrocyte","active",NA,5
+"CL:0000888","lymph node tingible body macrophage","CL:0000888","lymph node tingible body macrophage","active",NA,4
+"CL:0009113","T follicular regulatory cell","CL:0009113","T follicular regulatory cell","active",NA,14
+"CL:0009105","T cell zone reticular cell","CL:0009105","T cell zone reticular cell","active",NA,6
+"CL:0009106","medullary reticular cell","CL:0009106","medullary reticular cell","active",NA,2
+"CL:1000850","macula densa epithelial cell","CL:1000850","macula densa epithelial cell","active",NA,6
+"CL:0000872","splenic marginal zone macrophage","CL:0000872","splenic marginal zone macrophage","active",NA,9
+"CL:1000489","reticular cell of splenic cord","CL:1000489","reticular cell of splenic cord","active",NA,20
+"CL:0000845","marginal zone B cell of spleen","CL:0000845","marginal zone B cell of spleen","active",NA,19
+"CL:2000053","splenic endothelial cell","CL:2000053","splenic endothelial cell","active",NA,24
+"CL:0002436","mature CD4 single-positive thymocyte","CL:0002436","mature CD4 single-positive thymocyte","active",NA,19
+"CL:0009069","CD8aa(II) thymocyte","CL:0009069","CD8aa(II) thymocyte","active",NA,10
+"CL:0002460","CD8-alpha-negative thymic conventional dendritic cell","CL:0002460","CD8-alpha-negative thymic conventional dendritic cell","active",NA,20
+"CL:0000882","thymic medullary macrophage","CL:0000882","thymic medullary macrophage","active",NA,16
+"CL:0002059","CD8-alpha-positive thymic conventional dendritic cell","CL:0002059","CD8-alpha-positive thymic conventional dendritic cell","active",NA,20
+"CL:0009068","CD8aa(I) thymocyte","CL:0009068","CD8aa(I) thymocyte","active",NA,10
+"CL:0000584","enterocyte","CL:0000584","mature enterocyte","renamed",NA,29
+"CL:0000510","paneth cell","CL:0000510","paneth cell","active",NA,4
+"CL:0009010","transit amplifying cell","CL:0009010","transit amplifying cell","active",NA,4
+"CL:1000486","basal cell of urothelium","CL:1000486","basal cell of urothelium","active",NA,1
+"CL:0000541","melanoblast","CL:0000541","melanoblast","active",NA,1
+"CL:0000587","cold sensing thermoreceptor cell","CL:0000587","cold sensing thermoreceptor cell","active",NA,1
+"CL:0000591","warmth sensing thermoreceptor cell","CL:0000591","warmth sensing thermoreceptor cell","active",NA,1
+"CL:0000526","afferent neuron","CL:0000526","afferent neuron","active",NA,1
+"CL:0000218","myelinating Schwann cell","CL:0000218","myelinating Schwann cell","active",NA,4
+"CL:1000716","kidney outer medulla collecting duct principal cell","CL:1000716","kidney outer medulla collecting duct principal cell","active",NA,5
+"CL:1000717","kidney outer medulla collecting duct intercalated cell","CL:1000717","kidney outer medulla collecting duct intercalated cell","active",NA,4
+"CL:0002064","pancreatic acinar cell","CL:0002064","pancreatic acinar cell","active",NA,856
+"CL:0002275","pancreatic PP cell","CL:0002275","pancreatic PP cell","active",NA,240
+"CL:0005019","pancreatic epsilon cell","CL:0005019","pancreatic epsilon cell","active",NA,127
+"CL:0002410","pancreatic stellate cell","CL:0002410","pancreatic stellate cell","active",NA,107
+"CL:0000696","PP cell","CL:0000696","PP cell","active",NA,40
+"CL:0000502","type D enteroendocrine cell","CL:0000502","type D enteroendocrine cell","active",NA,25
+"CL:0008024","pancreatic endocrine cell","CL:0008024","pancreatic endocrine cell","active",NA,35
+"CL:0002067","type A enteroendocrine cell","CL:0002067","type A enteroendocrine cell","active",NA,25
+"CL:0000152","exocrine cell","CL:0000152","exocrine cell","active",NA,1
+"CL:0002080","pancreatic centro-acinar cell","CL:0002080","pancreatic centro-acinar cell","active",NA,2
+"CL:0000876","splenic white pulp macrophage","CL:0000876","splenic white pulp macrophage","active",NA,9
+"CL:4030010","epithelial cell of proximal tubule segment 2","CL:4030010","epithelial cell of proximal tubule segment 2","active",NA,6
+"CL:4028002","alveolar capillary type 1 endothelial cell","CL:4028002","alveolar capillary type 1 endothelial cell","active",NA,9
+"CL:4033008","vein endothelial cell of respiratory system","CL:4033008","vein endothelial cell of respiratory system","active",NA,18
+"CL:0011103","sympathetic neuron","CL:0011103","sympathetic neuron","active",NA,3
+"CL:0002557","fibroblast of pulmonary artery","CL:0002557","fibroblast of pulmonary artery","active",NA,2
+"CL:1001096","kidney afferent arteriole endothelial cell","CL:1001096","kidney afferent arteriole endothelial cell","active",NA,6
+"CL:4030020","kidney connecting tubule alpha-intercalated cell","CL:4030020","kidney connecting tubule alpha-intercalated cell","active",NA,5
+"CL:4030019","kidney connecting tubule intercalated cell","CL:4030019","kidney connecting tubule intercalated cell","active",NA,3
+"CL:4030021","kidney connecting tubule beta-intercalated cell","CL:4030021","kidney connecting tubule beta-intercalated cell","active",NA,5
+"CL:1001099","kidney efferent arteriole endothelial cell","CL:1001099","kidney efferent arteriole endothelial cell","active",NA,6
+"CL:0000287","eye photoreceptor cell","CL:0000287","eye photoreceptor cell","active",NA,11
+"CL:0000573","retinal cone cell","CL:0000573","retinal cone cell","active",NA,14
+"CL:0000561","amacrine cell","CL:0000561","amacrine cell","active",NA,9
+"CL:0000745","retina horizontal cell","CL:0000745","retina horizontal cell","active",NA,10
+"CL:0000752","cone retinal bipolar cell","CL:0000752","cone retinal bipolar cell","active",NA,15
+"CL:0000604","retinal rod cell","CL:0000604","retinal rod cell","active",NA,7
+"CL:0000210","photoreceptor cell","CL:0000210","photoreceptor cell","active",NA,8
+"CL:0000748","retinal bipolar neuron","CL:0000748","retinal bipolar neuron","active",NA,7
+"CL:0000636","Mueller cell","CL:0000636","Mueller cell","active",NA,4
+"CL:0002672","retinal progenitor cell","CL:0002672","retinal progenitor cell","active",NA,1
+"CL:0000749","ON-bipolar cell","CL:0000749","ON-bipolar cell","active",NA,2
+"CL:0002586","retinal pigment epithelial cell","CL:0002586","retinal pigment epithelial cell","active",NA,2
+"CL:0019002","tracheobronchial chondrocyte","CL:0019002","tracheobronchial chondrocyte","active",NA,8
+"CL:4030012","kidney loop of Henle short descending thin limb epithelial cell","CL:4030012","kidney loop of Henle short descending thin limb epithelial cell","active",NA,8
+"CL:4033017","bronchiolar smooth muscle cell","CL:4033017","bronchiolar smooth muscle cell","active",NA,30
+"CL:1000397","endothelial cell of venous sinus of red pulp of spleen","CL:1000397","endothelial cell of venous sinus of red pulp of spleen","active",NA,6
+"CL:0000802","CD8-alpha alpha positive, gamma-delta intraepithelial T cell","CL:0000802","CD8-alpha alpha positive, gamma-delta intraepithelial T cell","active",NA,24
+"CL:0002496","intraepithelial lymphocyte","CL:0002496","intraepithelial lymphocyte","active",NA,17
+"CL:0002003","CD34-positive, GlyA-negative erythroid progenitor cell","CL:0002003","CD34-positive, GlyA-negative erythroid progenitor cell","active",NA,3
+"CL:0000873","splenic metallophillic macrophage","CL:0000873","splenic metallophillic macrophage","active",NA,7
+"CL:0000877","splenic tingible body macrophage","CL:0000877","splenic tingible body macrophage","active",NA,9
+"CL:0000986","IgM plasma cell","CL:0000986","IgM plasma cell","active",NA,25
+"CL:0009108","lymphatic endothelial cell of subcapsular sinus floor","CL:0009108","lymphatic endothelial cell of subcapsular sinus floor","active",NA,8
+"CL:0009110","lymphatic endothelial cell of medulla ceiling","CL:0009110","lymphatic endothelial cell of medulla ceiling","active",NA,4
+"CL:0009107","lymphatic endothelial cell of subcapsular sinus ceiling","CL:0009107","lymphatic endothelial cell of subcapsular sinus ceiling","active",NA,4
+"CL:0000887","lymph node subcapsular sinus macrophage","CL:0000887","lymph node subcapsular sinus macrophage","active",NA,4
+"CL:0009103","lymph node marginal reticular cell","CL:0009103","lymph node marginal reticular cell","active",NA,3
+"CL:1000350","basal cell of epithelium of terminal bronchiole","CL:1000350","basal cell of epithelium of terminal bronchiole","active",NA,8
+"CL:0002293","epithelial cell of thymus","CL:0002293","epithelial cell of thymus","active",NA,12
+"CL:0002299","type-2 epithelial cell of thymus","CL:0002299","type-2 epithelial cell of thymus","active",NA,4
+"CL:0000866","thymic macrophage","CL:0000866","thymic macrophage","active",NA,27
+"CL:0002294","type-1 epithelial cell of thymus","CL:0002294","type-1 epithelial cell of thymus","active",NA,2
+"CL:0009078","thymic fibroblast type 1","CL:0009078","thymic fibroblast type 1","active",NA,10
+"CL:0002364","cortical thymic epithelial cell","CL:0002364","cortical thymic epithelial cell","active",NA,13
+"CL:0002430","CD4-intermediate, CD8-positive double-positive thymocyte","CL:0002430","CD4-intermediate, CD8-positive double-positive thymocyte","active",NA,12
+"CL:0000807","DN3 thymocyte","CL:0000807","DN3 thymocyte","active",NA,1
+"CL:0000894","DN1 thymic pro-T cell","CL:0000894","DN1 thymic pro-T cell","active",NA,1
+"CL:0000806","DN2 thymocyte","CL:0000806","DN2 thymocyte","active",NA,1
+"CL:0000883","thymic cortical macrophage","CL:0000883","thymic cortical macrophage","active",NA,16
+"CL:0002295","type-6 epithelial cell of thymus","CL:0002295","type-6 epithelial cell of thymus","active",NA,2
+"CL:1000504","kidney medulla cell","CL:1000504","kidney medulla cell","active",NA,1
+"CL:0002296","type-4 epithelial cell of thymus","CL:0002296","type-4 epithelial cell of thymus","active",NA,3
+"CL:0002365","medullary thymic epithelial cell","CL:0002365","medullary thymic epithelial cell","active",NA,2
+"CL:0002297","type-3 epithelial cell of thymus","CL:0002297","type-3 epithelial cell of thymus","active",NA,5
+"CL:0009070","corticomedullary thymic epithelial cell","CL:0009070","corticomedullary thymic epithelial cell","active",NA,10
+"CL:0009075","myo-medullary thymic epithelial cell","CL:0009075","myo-medullary thymic epithelial cell","active",NA,10
+"CL:0009074","medullary thymic epithelial cell type 4","CL:0009074","medullary thymic epithelial cell type 4","active",NA,10
+"CL:0009076","neuro-medullary thymic epithelial cell","CL:0009076","neuro-medullary thymic epithelial cell","active",NA,10
+"CL:0009072","medullary thymic epithelial cell type 2","CL:0009072","medullary thymic epithelial cell type 2","active",NA,10
+"CL:0009073","medullary thymic epithelial cell type 3","CL:0009073","medullary thymic epithelial cell type 3","active",NA,9
+"CL:0009071","medullary thymic epithelial cell type 1","CL:0009071","medullary thymic epithelial cell type 1","active",NA,10
+"CL:0009082","committed double negative thymocyte (Homo sapiens)","CL:0009082","committed double negative thymocyte (Homo sapiens)","active",NA,9
+"CL:0009083","rearranging double negative thymocyte (Homo sapiens)","CL:0009083","rearranging double negative thymocyte (Homo sapiens)","active",NA,10
+"CL:0009081","specified double negative thymocyte (Homo sapiens)","CL:0009081","specified double negative thymocyte (Homo sapiens)","active",NA,10
+"CL:0009079","thymic fibroblast type 2","CL:0009079","thymic fibroblast type 2","active",NA,10
+"CL:1000718","kidney inner medulla collecting duct principal cell","CL:1000718","kidney inner medulla collecting duct principal cell","active",NA,2
+"CL:0001081","group 2 innate lymphoid cell, human","CL:0001081","group 2 innate lymphoid cell, human","active",NA,12
+"CL:0001077","ILC1, human","CL:0001077","ILC1, human","active",NA,13
+"CL:0000869","tonsillar macrophage","CL:0000869","tonsillar macrophage","active",NA,7
+"CL:0009109","lymphatic endothelial cell of trabecula","CL:0009109","lymphatic endothelial cell of trabecula","active",NA,4
+"CL:0002034","long term hematopoietic stem cell","CL:0002034","long term hematopoietic stem cell","active",NA,3
+"CL:0002033","short term hematopoietic stem cell","CL:0002033","short term hematopoietic stem cell","active",NA,1
+"CL:0000098","sensory epithelial cell","CL:0000098","sensory epithelial cell","active",NA,8
+"CL:1000493","mesothelial cell of visceral pleura","CL:1000493","mesothelial cell of visceral pleura","active",NA,6

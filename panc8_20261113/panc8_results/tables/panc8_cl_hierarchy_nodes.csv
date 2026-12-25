@@ -1,0 +1,70 @@
+"id","label","is_query","ancestor_count"
+"CL:0002064","pancreatic acinar cell",TRUE,13
+"CL:0002410","pancreatic stellate cell",TRUE,6
+"CL:0000171","pancreatic A cell",TRUE,13
+"CL:0000169","type B pancreatic cell",TRUE,13
+"CL:0000173","pancreatic D cell",TRUE,23
+"CL:0002079","pancreatic ductal cell",TRUE,8
+"CL:0000115","endothelial cell",TRUE,2
+"CL:0005019","pancreatic epsilon cell",TRUE,12
+"CL:0002275","pancreatic PP cell",TRUE,12
+"CL:0000235","macrophage",TRUE,15
+"CL:0000097","mast cell",TRUE,11
+"CL:0002573","Schwann cell",TRUE,5
+"CL:0000622","acinar cell",FALSE,7
+"CL:1001599","pancreas exocrine glandular cell",FALSE,10
+"CL:0000150","glandular secretory epithelial cell",FALSE,5
+"CL:0000154","protein secreting cell",FALSE,2
+"CL:0000152","exocrine cell",FALSE,3
+"CL:1001433","epithelial cell of exocrine pancreas",FALSE,5
+"CL:1100001","secretory epithelial cell",FALSE,4
+"CL:0000151","secretory cell",FALSE,1
+"CL:0000255","eukaryotic cell",FALSE,1
+"CL:0000083","epithelial cell of pancreas",FALSE,4
+"CL:0000066","epithelial cell",FALSE,2
+"CL:0000000","cell",FALSE,0
+"CL:0002076","endo-epithelial cell",FALSE,3
+"CL:0000057","fibroblast",FALSE,4
+"CL:0002574","stromal cell of pancreas",FALSE,4
+"CL:0000499","stromal cell",FALSE,3
+"CL:0002320","connective tissue cell",FALSE,2
+"CL:0002067","type A enteroendocrine cell",FALSE,9
+"CL:0008024","pancreatic endocrine cell",FALSE,9
+"CL:0000164","enteroendocrine cell",FALSE,6
+"CL:0000170","glucagon secreting cell",FALSE,3
+"CL:0000163","endocrine cell",FALSE,3
+"CL:0000167","peptide hormone secreting cell",FALSE,2
+"CL:0000168","insulin secreting cell",FALSE,5
+"CL:0000502","type D enteroendocrine cell",FALSE,19
+"CL:0000165","neuroendocrine cell",FALSE,15
+"CL:0000172","somatostatin secreting cell",FALSE,3
+"CL:0000527","efferent neuron",FALSE,7
+"CL:0000710","neurecto-epithelial cell",FALSE,5
+"CL:0000540","neuron",FALSE,6
+"CL:0000075","columnar/cuboidal epithelial cell",FALSE,3
+"CL:0002077","ecto-epithelial cell",FALSE,3
+"CL:0000393","electrically responsive cell",FALSE,2
+"CL:0000404","electrically signaling cell",FALSE,2
+"CL:0002319","neural cell",FALSE,2
+"CL:0000211","electrically active cell",FALSE,1
+"CL:0000069","branched duct epithelial cell",FALSE,4
+"CL:0000068","duct epithelial cell",FALSE,3
+"CL:0005018","ghrelin secreting cell",FALSE,3
+"CL:0000696","PP cell",FALSE,8
+"CL:0000113","mononuclear phagocyte",FALSE,11
+"CL:0000145","professional antigen presenting cell",FALSE,6
+"CL:0000766","myeloid leukocyte",FALSE,7
+"CL:0000518","phagocyte (sensu Vertebrata)",FALSE,5
+"CL:0000842","mononuclear leukocyte",FALSE,7
+"CL:0000738","leukocyte",FALSE,5
+"CL:0000763","myeloid cell",FALSE,3
+"CL:0000234","phagocyte",FALSE,3
+"CL:0000226","single nucleate cell",FALSE,3
+"CL:0000219","motile cell",FALSE,1
+"CL:0000988","hematopoietic cell",FALSE,1
+"CL:0002242","nucleate cell",FALSE,1
+"CL:0000325","stuff accumulating cell",FALSE,1
+"CL:0002274","histamine secreting cell",FALSE,3
+"CL:0000457","biogenic amine secreting cell",FALSE,2
+"CL:0000125","glial cell",FALSE,4
+"CL:0000095","neuron associated cell",FALSE,3

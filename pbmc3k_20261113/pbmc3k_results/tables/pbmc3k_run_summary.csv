@@ -1,0 +1,16 @@
+"metric","value"
+"raw_cells",2700
+"qc_pass",2638
+"cells",2638
+"RNA_genes",13714
+"original_labels",9
+"unique_CL_IDs",9
+"rollup_groups",4
+"hierarchy_nodes",44
+"hierarchy_edges",63
+"all_marker_rows",3456
+"top_marker_rows",225
+"enrichment_rows",674
+"B_cell_enrichment_rows",90
+"detected_genes",13713
+"effective_detected_genes",9446

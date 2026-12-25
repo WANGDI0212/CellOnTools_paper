@@ -1,0 +1,10 @@
+"original_id","original_label","scoped_id","scoped_label","unrestricted_id","unrestricted_label","changed"
+"CL:0000236","B cell","CL:0000542","lymphocyte","CL:0000542","lymphocyte",FALSE
+"CL:0001054","CD14-positive monocyte","CL:0000766","myeloid leukocyte","CL:0000766","myeloid leukocyte",FALSE
+"CL:0000625","CD8-positive, alpha-beta T cell","CL:0000542","lymphocyte","CL:0000542","lymphocyte",FALSE
+"CL:0000451","dendritic cell","CL:0000451","dendritic cell","CL:0000255","eukaryotic cell",TRUE
+"CL:0002396","CD14-low, CD16-positive monocyte","CL:0000766","myeloid leukocyte","CL:0000766","myeloid leukocyte",FALSE
+"CL:0000897","CD4-positive, alpha-beta memory T cell","CL:0000542","lymphocyte","CL:0000542","lymphocyte",FALSE
+"CL:0000895","naive thymus-derived CD4-positive, alpha-beta T cell","CL:0000542","lymphocyte","CL:0000542","lymphocyte",FALSE
+"CL:0000623","natural killer cell","CL:0000542","lymphocyte","CL:0000542","lymphocyte",FALSE
+"CL:0000233","platelet","CL:0000233","platelet","CL:0000255","eukaryotic cell",TRUE

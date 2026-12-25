@@ -1,0 +1,45 @@
+"id","label","is_query","ancestor_count"
+"CL:0000236","B cell",TRUE,10
+"CL:0001054","CD14-positive monocyte",TRUE,17
+"CL:0000625","CD8-positive, alpha-beta T cell",TRUE,13
+"CL:0000451","dendritic cell",TRUE,13
+"CL:0002396","CD14-low, CD16-positive monocyte",TRUE,19
+"CL:0000897","CD4-positive, alpha-beta memory T cell",TRUE,15
+"CL:0000895","naive thymus-derived CD4-positive, alpha-beta T cell",TRUE,15
+"CL:0000623","natural killer cell",TRUE,11
+"CL:0000233","platelet",TRUE,9
+"CL:0000945","lymphocyte of B lineage",FALSE,9
+"CL:0000542","lymphocyte",FALSE,8
+"CL:0000842","mononuclear leukocyte",FALSE,7
+"CL:0000226","single nucleate cell",FALSE,3
+"CL:0000738","leukocyte",FALSE,5
+"CL:0000255","eukaryotic cell",FALSE,1
+"CL:0002242","nucleate cell",FALSE,1
+"CL:0000219","motile cell",FALSE,1
+"CL:0000988","hematopoietic cell",FALSE,1
+"CL:0000000","cell",FALSE,0
+"CL:0000576","monocyte",FALSE,16
+"CL:0000113","mononuclear phagocyte",FALSE,11
+"CL:0000766","myeloid leukocyte",FALSE,7
+"CL:0011026","progenitor cell",FALSE,2
+"CL:0000518","phagocyte (sensu Vertebrata)",FALSE,5
+"CL:0000763","myeloid cell",FALSE,3
+"CL:0011115","precursor cell",FALSE,1
+"CL:0000234","phagocyte",FALSE,3
+"CL:0000325","stuff accumulating cell",FALSE,1
+"CL:0000791","mature alpha-beta T cell",FALSE,12
+"CL:0000789","alpha-beta T cell",FALSE,10
+"CL:0002419","mature T cell",FALSE,10
+"CL:0000084","T cell",FALSE,9
+"CL:0000145","professional antigen presenting cell",FALSE,6
+"CL:0000875","non-classical monocyte",FALSE,17
+"CL:0000624","CD4-positive, alpha-beta T cell",FALSE,13
+"CL:0000813","memory T cell",FALSE,11
+"CL:0000898","naive T cell",FALSE,11
+"CL:0001067","group 1 innate lymphoid cell",FALSE,10
+"CL:0001065","innate lymphoid cell",FALSE,9
+"CL:0000081","blood cell",FALSE,2
+"CL:0000225","anucleate cell",FALSE,1
+"CL:0000458","serotonin secreting cell",FALSE,3
+"CL:0000457","biogenic amine secreting cell",FALSE,2
+"CL:0000151","secretory cell",FALSE,1

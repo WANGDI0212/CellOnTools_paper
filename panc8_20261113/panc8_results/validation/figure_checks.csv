@@ -1,0 +1,15 @@
+"name","pages","chars","fonts_embedded","width","height","ink"
+"panc8_beta_marker_enrichment_dotplot.pdf",1,1249,TRUE,234,144,0.103840218423552
+"panc8_cell_ontology_hierarchy.pdf",1,8377,TRUE,540,360,0.127777777777778
+"panc8_cell_ontology_hierarchy_pub.pdf",1,4369,TRUE,360,234,0.202089268755935
+"panc8_cl_similarity_heatmap.pdf",1,578,TRUE,216,126,0.516142465216539
+"panc8_marker_cl_annotation_concordance.pdf",1,11834,TRUE,306,234,0.137483008398041
+"panc8_marker_enrichment_dotplot.pdf",1,6417,TRUE,360,562,0.162210030315013
+"panc8_marker_sensitivity.pdf",1,1320,TRUE,414,191,0.438310949237423
+"panc8_qc_distributions.pdf",1,436,TRUE,216,252,0.221946649029982
+"panc8_umap_cell_ontology.pdf",1,2085,TRUE,144,144,0.171794624485597
+"panc8_umap_cell_ontology_rollup.pdf",1,1340,TRUE,144,144,0.163274819958848
+"panc8_umap_seurat_annotations.pdf",1,1393,TRUE,144,144,0.158243312757202
+"panc8_umap_technology.pdf",1,343,TRUE,144,144,0.135931069958848
+"panc8_umap_unintegrated_annotations.pdf",1,540,TRUE,144,144,0.142264660493827
+"panc8_umap_unintegrated_technology.pdf",1,356,TRUE,144,144,0.132185570987654

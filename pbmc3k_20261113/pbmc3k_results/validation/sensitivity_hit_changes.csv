@@ -1,0 +1,107 @@
+"background","top_n","Cluster","ID","old_label","new_label","old_depth","new_depth","old_rank","new_rank","label_changed","depth_changed","rank_changed"
+"database",10,"B","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"database",10,"CD14+ Mono","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"database",10,"DC","CL:0000598","pyramidal neuron","pyramidal neuron",8,10,NA,NA,FALSE,TRUE,FALSE
+"database",10,"DC","CL:4023038","L6b glutamatergic cortical neuron","L6b glutamatergic cortical neuron",12,17,NA,NA,FALSE,TRUE,FALSE
+"database",10,"Memory CD4 T","CL:0000584","enterocyte","mature enterocyte",9,10,NA,NA,TRUE,TRUE,FALSE
+"database",25,"B","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"database",25,"CD14+ Mono","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"database",25,"DC","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"database",25,"DC","CL:0000598","pyramidal neuron","pyramidal neuron",8,10,NA,NA,FALSE,TRUE,FALSE
+"database",25,"Naive CD4 T","CL:0000120","granule cell","granule cell",8,9,NA,NA,FALSE,TRUE,FALSE
+"database",50,"B","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"database",50,"CD14+ Mono","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"database",50,"CD14+ Mono","CL:0000584","enterocyte","mature enterocyte",9,10,NA,NA,TRUE,TRUE,FALSE
+"database",50,"DC","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"database",50,"DC","CL:0000598","pyramidal neuron","pyramidal neuron",8,10,NA,NA,FALSE,TRUE,FALSE
+"database",50,"FCGR3A+ Mono","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"database",50,"Naive CD4 T","CL:0000120","granule cell","granule cell",8,9,NA,NA,FALSE,TRUE,FALSE
+"database",50,"NK","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"database",100,"B","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"database",100,"CD14+ Mono","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"database",100,"CD14+ Mono","CL:0000584","enterocyte","mature enterocyte",9,10,NA,NA,TRUE,TRUE,FALSE
+"database",100,"CD8 T","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"database",100,"DC","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"database",100,"FCGR3A+ Mono","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"database",100,"FCGR3A+ Mono","CL:0000584","enterocyte","mature enterocyte",9,10,NA,NA,TRUE,TRUE,FALSE
+"database",100,"Naive CD4 T","CL:0000120","granule cell","granule cell",8,9,NA,NA,FALSE,TRUE,FALSE
+"database",100,"NK","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"database",100,"Platelet","CL:4023017","sst GABAergic interneuron","sst GABAergic interneuron",19,24,NA,NA,FALSE,TRUE,FALSE
+"detected",10,"B","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"detected",10,"CD14+ Mono","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"detected",10,"CD14+ Mono","CL:4033005","serous secreting cell of bronchus submucosal gland","serous secreting cell of bronchus submucosal gland",7,17,NA,NA,FALSE,TRUE,FALSE
+"detected",10,"DC","CL:0000598","pyramidal neuron","pyramidal neuron",8,10,NA,NA,FALSE,TRUE,FALSE
+"detected",10,"DC","CL:4023038","L6b glutamatergic cortical neuron","L6b glutamatergic cortical neuron",12,17,NA,NA,FALSE,TRUE,FALSE
+"detected",10,"DC","CL:4023026","direct pathway medium spiny neuron","direct pathway medium spiny neuron",12,21,NA,NA,FALSE,TRUE,FALSE
+"detected",10,"DC","CL:4023029","indirect pathway medium spiny neuron","indirect pathway medium spiny neuron",12,21,NA,NA,FALSE,TRUE,FALSE
+"detected",10,"Memory CD4 T","CL:0000584","enterocyte","mature enterocyte",9,10,NA,NA,TRUE,TRUE,FALSE
+"detected",10,"Memory CD4 T","CL:0000598","pyramidal neuron","pyramidal neuron",8,10,NA,NA,FALSE,TRUE,FALSE
+"detected",10,"Naive CD4 T","CL:0000120","granule cell","granule cell",8,9,NA,NA,FALSE,TRUE,FALSE
+"detected",25,"B","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"detected",25,"CD14+ Mono","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"detected",25,"CD8 T","CL:4023061","hippocampal CA4 neuron","hippocampal CA4 neuron",8,9,NA,NA,FALSE,TRUE,FALSE
+"detected",25,"DC","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"detected",25,"DC","CL:0000598","pyramidal neuron","pyramidal neuron",8,10,NA,NA,FALSE,TRUE,FALSE
+"detected",25,"DC","CL:4023038","L6b glutamatergic cortical neuron","L6b glutamatergic cortical neuron",12,17,NA,NA,FALSE,TRUE,FALSE
+"detected",25,"Naive CD4 T","CL:0000120","granule cell","granule cell",8,9,NA,NA,FALSE,TRUE,FALSE
+"detected",50,"B","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"detected",50,"CD14+ Mono","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"detected",50,"CD14+ Mono","CL:0000584","enterocyte","mature enterocyte",9,10,NA,NA,TRUE,TRUE,FALSE
+"detected",50,"DC","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"detected",50,"DC","CL:0000598","pyramidal neuron","pyramidal neuron",8,10,NA,NA,FALSE,TRUE,FALSE
+"detected",50,"FCGR3A+ Mono","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"detected",50,"Naive CD4 T","CL:0000120","granule cell","granule cell",8,9,NA,NA,FALSE,TRUE,FALSE
+"detected",50,"NK","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"detected",50,"NK","CL:4023042","L6 corticothalamic-projecting glutamatergic cortical neuron","L6 corticothalamic-projecting glutamatergic cortical neuron",13,20,NA,NA,FALSE,TRUE,FALSE
+"detected",50,"Platelet","CL:0000099","interneuron","interneuron (sensu lato)",8,7,NA,NA,TRUE,TRUE,FALSE
+"detected",50,"Platelet","CL:4023017","sst GABAergic interneuron","sst GABAergic interneuron",19,24,NA,NA,FALSE,TRUE,FALSE
+"detected",100,"B","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"detected",100,"CD14+ Mono","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"detected",100,"CD14+ Mono","CL:0000584","enterocyte","mature enterocyte",9,10,NA,NA,TRUE,TRUE,FALSE
+"detected",100,"CD14+ Mono","CL:0000313","serous secreting cell","serous secreting cell",3,6,NA,NA,FALSE,TRUE,FALSE
+"detected",100,"CD8 T","CL:4023063","medial ganglionic eminence derived interneuron","medial ganglionic eminence derived interneuron",9,17,NA,NA,FALSE,TRUE,FALSE
+"detected",100,"DC","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"detected",100,"DC","CL:0000313","serous secreting cell","serous secreting cell",3,6,NA,NA,FALSE,TRUE,FALSE
+"detected",100,"DC","CL:4023038","L6b glutamatergic cortical neuron","L6b glutamatergic cortical neuron",12,17,NA,NA,FALSE,TRUE,FALSE
+"detected",100,"FCGR3A+ Mono","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"detected",100,"FCGR3A+ Mono","CL:4023063","medial ganglionic eminence derived interneuron","medial ganglionic eminence derived interneuron",9,17,NA,NA,FALSE,TRUE,FALSE
+"detected",100,"FCGR3A+ Mono","CL:0000584","enterocyte","mature enterocyte",9,10,NA,NA,TRUE,TRUE,FALSE
+"detected",100,"Naive CD4 T","CL:0000120","granule cell","granule cell",8,9,NA,NA,FALSE,TRUE,FALSE
+"detected",100,"NK","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"detected",100,"NK","CL:4023011","lamp5 GABAergic interneuron","lamp5 GABAergic interneuron",19,24,NA,NA,FALSE,TRUE,FALSE
+"detected",100,"Platelet","CL:4023017","sst GABAergic interneuron","sst GABAergic interneuron",19,24,NA,NA,FALSE,TRUE,FALSE
+"eligible",10,"CD14+ Mono","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"eligible",10,"DC","CL:0000451","dendritic cell","dendritic cell",13,13,8,9,FALSE,FALSE,TRUE
+"eligible",10,"DC","CL:0001056","dendritic cell, human","dendritic cell, human",14,14,6,7,FALSE,FALSE,TRUE
+"eligible",10,"DC","CL:0000598","pyramidal neuron","pyramidal neuron",8,10,10,10,FALSE,TRUE,FALSE
+"eligible",10,"DC","CL:0002465","CD11b-positive dendritic cell","CD11b-positive dendritic cell",15,15,5,6,FALSE,FALSE,TRUE
+"eligible",10,"DC","CL:4023038","L6b glutamatergic cortical neuron","L6b glutamatergic cortical neuron",12,17,9,4,FALSE,TRUE,TRUE
+"eligible",10,"DC","CL:2000055","liver dendritic cell","liver dendritic cell",14,14,7,8,FALSE,FALSE,TRUE
+"eligible",10,"DC","CL:0000782","myeloid dendritic cell","myeloid dendritic cell",17,17,4,5,FALSE,FALSE,TRUE
+"eligible",10,"DC","CL:1001474","medium spiny neuron","medium spiny neuron",11,20,NA,NA,FALSE,TRUE,FALSE
+"eligible",10,"DC","CL:4023026","direct pathway medium spiny neuron","direct pathway medium spiny neuron",12,21,NA,NA,FALSE,TRUE,FALSE
+"eligible",10,"DC","CL:4023029","indirect pathway medium spiny neuron","indirect pathway medium spiny neuron",12,21,NA,NA,FALSE,TRUE,FALSE
+"eligible",25,"B","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"eligible",25,"CD14+ Mono","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"eligible",25,"DC","CL:4030059","L2/3 intratelencephalic projecting glutamatergic neuron","L2/3 intratelencephalic projecting glutamatergic neuron",14,21,NA,NA,FALSE,TRUE,FALSE
+"eligible",25,"DC","CL:0000598","pyramidal neuron","pyramidal neuron",8,10,NA,NA,FALSE,TRUE,FALSE
+"eligible",25,"DC","CL:4023038","L6b glutamatergic cortical neuron","L6b glutamatergic cortical neuron",12,17,NA,NA,FALSE,TRUE,FALSE
+"eligible",25,"DC","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"eligible",50,"B","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"eligible",50,"CD14+ Mono","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"eligible",50,"DC","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"eligible",50,"Platelet","CL:0000099","interneuron","interneuron (sensu lato)",8,7,NA,NA,TRUE,TRUE,FALSE
+"eligible",100,"CD14+ Mono","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"eligible",100,"DC","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"eligible",100,"DC","CL:0000313","serous secreting cell","serous secreting cell",3,6,NA,NA,FALSE,TRUE,FALSE
+"eligible",100,"DC","CL:4023038","L6b glutamatergic cortical neuron","L6b glutamatergic cortical neuron",12,17,NA,NA,FALSE,TRUE,FALSE
+"eligible",100,"DC","CL:4033005","serous secreting cell of bronchus submucosal gland","serous secreting cell of bronchus submucosal gland",7,17,NA,NA,FALSE,TRUE,FALSE
+"eligible",100,"FCGR3A+ Mono","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"eligible",100,"NK","CL:4023011","lamp5 GABAergic interneuron","lamp5 GABAergic interneuron",19,24,NA,NA,FALSE,TRUE,FALSE
+"assay",25,"B","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"assay",25,"CD14+ Mono","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"assay",25,"CD8 T","CL:4023061","hippocampal CA4 neuron","hippocampal CA4 neuron",8,9,NA,NA,FALSE,TRUE,FALSE
+"assay",25,"DC","CL:0002394","CD141-positive myeloid dendritic cell","CD141-positive myeloid dendritic cell",19,18,NA,NA,FALSE,TRUE,FALSE
+"assay",25,"DC","CL:0000598","pyramidal neuron","pyramidal neuron",8,10,NA,NA,FALSE,TRUE,FALSE
+"assay",25,"DC","CL:4023038","L6b glutamatergic cortical neuron","L6b glutamatergic cortical neuron",12,17,NA,NA,FALSE,TRUE,FALSE
+"assay",25,"Naive CD4 T","CL:0000120","granule cell","granule cell",8,9,NA,NA,FALSE,TRUE,FALSE

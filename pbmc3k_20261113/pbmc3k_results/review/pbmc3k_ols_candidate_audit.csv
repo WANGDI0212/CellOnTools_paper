@@ -1,0 +1,262 @@
+"query_display","query_actual","mapping_source","ols_release","ontology_release","rank","original_id","original_label","cl_id","cl_label","validation_status","replacement_options"
+"B","b","ols","2026-11-13","2026-11-13",1,"CL:0000820","B-1a B cell","CL:0000820","B-1a B cell","active",NA
+"B","b","ols","2026-11-13","2026-11-13",2,"CL:0000821","B-1b B cell","CL:0000821","B-1b B cell","active",NA
+"B","b","ols","2026-11-13","2026-11-13",3,"CL:0000819","B-1 B cell","CL:0000819","B-1 B cell","active",NA
+"B","b","ols","2026-11-13","2026-11-13",4,"CL:0002109","B220-positive CD38-positive naive B cell","CL:0002109","B220-positive CD38-positive naive B cell","active",NA
+"B","b","ols","2026-11-13","2026-11-13",5,"CL:0000822","B-2 B cell","CL:0000822","B-2 B cell","active",NA
+"B","b","ols","2026-11-13","2026-11-13",6,"CL:0000963","Bm3-delta B cell","CL:0000963","Bm3-delta B cell","active",NA
+"B","b","ols","2026-11-13","2026-11-13",7,"CL:0002324","basal-myoepithelial cell of mammary gland","CL:0002324","basal-myoepithelial cell of mammary gland","active",NA
+"B","b","ols","2026-11-13","2026-11-13",8,"CL:0002208","brush cell of bronchus","CL:0002208","brush cell of bronchus","active",NA
+"B","b","ols","2026-11-13","2026-11-13",9,"CL:0000964","Bm2' B cell","CL:0000964","Bm2' B cell","active",NA
+"B","b","ols","2026-11-13","2026-11-13",10,"CL:0002103","IgG-positive double negative memory B cell","CL:0002103","IgG-positive double negative memory B cell","active",NA
+"B","b","ols","2026-11-13","2026-11-13",11,"CL:0002104","IgG-negative double negative memory B cell","CL:0002104","IgG-negative double negative memory B cell","active",NA
+"B","b","ols","2026-11-13","2026-11-13",12,"CL:0000818","transitional stage B cell","CL:0000818","transitional stage B cell","active",NA
+"B","b","ols","2026-11-13","2026-11-13",13,"CL:0000785","mature B cell","CL:0000785","mature B cell","active",NA
+"B","b","ols","2026-11-13","2026-11-13",14,"CL:0000169","type B pancreatic cell","CL:0000169","type B pancreatic cell","active",NA
+"B","b","ols","2026-11-13","2026-11-13",15,"CL:0000788","naive B cell","CL:0000788","naive B cell","active",NA
+"B","b","ols","2026-11-13","2026-11-13",16,"CL:0000845","marginal zone B cell of spleen","CL:0000845","marginal zone B cell of spleen","active",NA
+"B","b","ols","2026-11-13","2026-11-13",17,"CL:0000816","immature B cell","CL:0000816","immature B cell","active",NA
+"B","b","ols","2026-11-13","2026-11-13",18,"CL:0000817","precursor B cell","CL:0000817","precursor B cell","active",NA
+"B","b","ols","2026-11-13","2026-11-13",19,"CL:0000826","pro-B cell","CL:0000826","pro-B cell","active",NA
+"B","b","ols","2026-11-13","2026-11-13",20,"CL:0000232","erythrocyte","CL:0000232","erythrocyte","active",NA
+"CD14+ Mono","cd14+ mono","ols","2026-11-13","2026-11-13",1,"CL:0002397","CD14-positive, CD16-positive monocyte","CL:0002397","CD14-positive, CD16-positive monocyte","active",NA
+"CD14+ Mono","cd14+ mono","ols","2026-11-13","2026-11-13",2,"CL:0001054","CD14-positive monocyte","CL:0001054","CD14-positive monocyte","active",NA
+"CD14+ Mono","cd14+ mono","ols","2026-11-13","2026-11-13",3,"CL:0002057","CD14-positive, CD16-negative classical monocyte","CL:0002057","CD14-positive, CD16-negative classical monocyte","active",NA
+"CD14+ Mono","cd14+ mono","ols","2026-11-13","2026-11-13",4,"CL:0001055","CD14-positive, CD16-low monocyte","CL:0001055","CD14-positive, CD16-low monocyte","active",NA
+"CD14+ Mono","cd14+ mono","ols","2026-11-13","2026-11-13",5,"CL:0002396","CD14-low, CD16-positive monocyte","CL:0002396","CD14-low, CD16-positive monocyte","active",NA
+"CD14+ Mono","cd14+ mono","ols","2026-11-13","2026-11-13",6,"CL:0002393","intermediate monocyte","CL:0002393","intermediate monocyte","active",NA
+"CD14+ Mono","cd14+ mono","ols","2026-11-13","2026-11-13",7,"CL:0000875","non-classical monocyte","CL:0000875","non-classical monocyte","active",NA
+"CD14+ Mono","cd14+ mono","ols","2026-11-13","2026-11-13",8,"CL:0000860","classical monocyte","CL:0000860","classical monocyte","active",NA
+"CD14+ Mono","cd14+ mono","ols","2026-11-13","2026-11-13",9,"CL:0000576","monocyte","CL:0000576","monocyte","active",NA
+"CD14+ Mono","cd14+ mono","ols","2026-11-13","2026-11-13",10,"CL:0000135","circulating fibrocyte","CL:0000135","circulating fibrocyte","active",NA
+"CD14+ Mono","cd14+ mono","ols","2026-11-13","2026-11-13",11,"CL:0000091","Kupffer cell","CL:0000091","Kupffer cell","active",NA
+"CD14+ Mono","cd14+ mono","ols","2026-11-13","2026-11-13",12,"CL:0000782","myeloid dendritic cell","CL:0000782","myeloid dendritic cell","active",NA
+"CD8 T","cd8 t","ols","2026-11-13","2026-11-13",1,"CL:0000811","CD8-positive, alpha-beta thymocyte","CL:0000811","CD8-positive, alpha-beta thymocyte","active",NA
+"CD8 T","cd8 t","ols","2026-11-13","2026-11-13",2,"CL:0000907","central memory CD8-positive, alpha-beta T cell","CL:0000907","central memory CD8-positive, alpha-beta T cell","active",NA
+"CD8 T","cd8 t","ols","2026-11-13","2026-11-13",3,"CL:0000913","effector memory CD8-positive, alpha-beta T cell","CL:0000913","effector memory CD8-positive, alpha-beta T cell","active",NA
+"CD8 T","cd8 t","ols","2026-11-13","2026-11-13",4,"CL:0000920","CD8-positive, CD28-negative, alpha-beta regulatory T cell","CL:0000920","CD8-positive, CD28-negative, alpha-beta regulatory T cell","active",NA
+"CD8 T","cd8 t","ols","2026-11-13","2026-11-13",5,"CL:0001041","CD8-positive, CXCR3-positive, alpha-beta regulatory T cell","CL:0001041","CD8-positive, CXCR3-positive, alpha-beta regulatory T cell","active",NA
+"CD8 T","cd8 t","ols","2026-11-13","2026-11-13",6,"CL:0000795","CD8-positive, alpha-beta regulatory T cell","CL:0000795","CD8-positive, alpha-beta regulatory T cell","active",NA
+"CD8 T","cd8 t","ols","2026-11-13","2026-11-13",7,"CL:0000802","CD8-alpha alpha positive, gamma-delta intraepithelial T cell","CL:0000802","CD8-alpha alpha positive, gamma-delta intraepithelial T cell","active",NA
+"CD8 T","cd8 t","ols","2026-11-13","2026-11-13",8,"CL:0000919","CD8-positive, CD25-positive, alpha-beta regulatory T cell","CL:0000919","CD8-positive, CD25-positive, alpha-beta regulatory T cell","active",NA
+"CD8 T","cd8 t","ols","2026-11-13","2026-11-13",9,"CL:0020034","stem cell memory CD8-positive, alpha-beta T cell","CL:0020034","stem cell memory CD8-positive, alpha-beta T cell","active",NA
+"CD8 T","cd8 t","ols","2026-11-13","2026-11-13",10,"CL:0000625","CD8-positive, alpha-beta T cell","CL:0000625","CD8-positive, alpha-beta T cell","active",NA
+"CD8 T","cd8 t","ols","2026-11-13","2026-11-13",11,"CL:0000915","CD8-alpha-alpha-positive, alpha-beta intraepithelial T cell","CL:0000915","CD8-alpha-alpha-positive, alpha-beta intraepithelial T cell","active",NA
+"CD8 T","cd8 t","ols","2026-11-13","2026-11-13",12,"CL:0000794","CD8-positive, alpha-beta cytotoxic T cell","CL:0000794","CD8-positive, alpha-beta cytotoxic T cell","active",NA
+"CD8 T","cd8 t","ols","2026-11-13","2026-11-13",13,"CL:0000929","CD4-negative, CD8-negative type I NK T cell secreting interferon-gamma","CL:0000929","CD4-negative, CD8-negative type I NK T cell secreting interferon-gamma","active",NA
+"CD8 T","cd8 t","ols","2026-11-13","2026-11-13",14,"CL:0000930","CD4-negative, CD8-negative type I NK T cell secreting interleukin-4","CL:0000930","CD4-negative, CD8-negative type I NK T cell secreting interleukin-4","active",NA
+"CD8 T","cd8 t","ols","2026-11-13","2026-11-13",15,"CL:0001049","activated CD8-positive, alpha-beta T cell, human","CL:0001049","activated CD8-positive, alpha-beta T cell, human","active",NA
+"CD8 T","cd8 t","ols","2026-11-13","2026-11-13",16,"CL:0000796","CD8-alpha-beta-positive, alpha-beta intraepithelial T cell","CL:0000796","CD8-alpha-beta-positive, alpha-beta intraepithelial T cell","active",NA
+"CD8 T","cd8 t","ols","2026-11-13","2026-11-13",17,"CL:0000900","naive thymus-derived CD8-positive, alpha-beta T cell","CL:0000900","naive thymus-derived CD8-positive, alpha-beta T cell","active",NA
+"CD8 T","cd8 t","ols","2026-11-13","2026-11-13",18,"CL:0000924","CD4-negative, CD8-negative type I NK T cell","CL:0000924","CD4-negative, CD8-negative type I NK T cell","active",NA
+"CD8 T","cd8 t","ols","2026-11-13","2026-11-13",19,"CL:0000928","activated CD4-negative, CD8-negative type I NK T cell","CL:0000928","activated CD4-negative, CD8-negative type I NK T cell","active",NA
+"CD8 T","cd8 t","ols","2026-11-13","2026-11-13",20,"CL:0001052","CD8-positive, CXCR3-negative, CCR6-negative, alpha-beta T cell","CL:0001052","CD8-positive, CXCR3-negative, CCR6-negative, alpha-beta T cell","active",NA
+"DC","dc","ols","2026-11-13","2026-11-13",1,"CL:4306992","DCO Il22 Gly-Gaba_2 cerebellum-like structure GABAergic neuron (Mmus)","CL:4306992","DCO Il22 Gly-Gaba_2 cerebellum-like structure GABAergic neuron (Mmus)","active",NA
+"DC","dc","ols","2026-11-13","2026-11-13",2,"CL:4300348","DCO Il22 Gly-Gaba cerebellum-like structure GABAergic neuron (Mmus)","CL:4300348","DCO Il22 Gly-Gaba cerebellum-like structure GABAergic neuron (Mmus)","active",NA
+"DC","dc","ols","2026-11-13","2026-11-13",3,"CL:4301571","DCO Il22 Gly-Gaba_1 cerebellum-like structure GABAergic neuron (Mmus)","CL:4301571","DCO Il22 Gly-Gaba_1 cerebellum-like structure GABAergic neuron (Mmus)","active",NA
+"DC","dc","ols","2026-11-13","2026-11-13",4,"CL:4301573","DCO Il22 Gly-Gaba_3 cerebellum-like structure GABAergic neuron (Mmus)","CL:4301573","DCO Il22 Gly-Gaba_3 cerebellum-like structure GABAergic neuron (Mmus)","active",NA
+"DC","dc","ols","2026-11-13","2026-11-13",5,"CL:2000055","liver dendritic cell","CL:2000055","liver dendritic cell","active",NA
+"DC","dc","ols","2026-11-13","2026-11-13",6,"CL:4301586","unipolar brush cell (Mmus)","CL:4301586","unipolar brush cell (Mmus)","active",NA
+"DC","dc","ols","2026-11-13","2026-11-13",7,"CL:0002526","CD14-positive dermal dendritic cell","CL:0002526","CD14-positive dermal dendritic cell","active",NA
+"DC","dc","ols","2026-11-13","2026-11-13",8,"CL:1000849","kidney distal convoluted tubule epithelial cell","CL:1000849","kidney distal convoluted tubule epithelial cell","active",NA
+"DC","dc","ols","2026-11-13","2026-11-13",9,"CL:0000990","conventional dendritic cell","CL:0000990","conventional dendritic cell","active",NA
+"DC","dc","ols","2026-11-13","2026-11-13",10,"CL:0002529","CD1a-positive dermal dendritic cell","CL:0002529","CD1a-positive dermal dendritic cell","active",NA
+"DC","dc","ols","2026-11-13","2026-11-13",11,"CL:0000453","Langerhans cell","CL:0000453","Langerhans cell","active",NA
+"DC","dc","ols","2026-11-13","2026-11-13",12,"CL:0000782","myeloid dendritic cell","CL:0000782","myeloid dendritic cell","active",NA
+"DC","dc","ols","2026-11-13","2026-11-13",13,"CL:0000998","CD8-alpha-negative CD11b-negative dendritic cell","CL:0000998","CD8-alpha-negative CD11b-negative dendritic cell","active",NA
+"DC","dc","ols","2026-11-13","2026-11-13",14,"CL:0000999","CD4-positive CD11b-positive dendritic cell","CL:0000999","CD4-positive CD11b-positive dendritic cell","active",NA
+"DC","dc","ols","2026-11-13","2026-11-13",15,"CL:0001000","CD8-alpha-positive CD11b-negative dendritic cell","CL:0001000","CD8-alpha-positive CD11b-negative dendritic cell","active",NA
+"DC","dc","ols","2026-11-13","2026-11-13",16,"CL:0001029","common dendritic progenitor","CL:0001029","common dendritic progenitor","active",NA
+"DC","dc","ols","2026-11-13","2026-11-13",17,"CL:4030017","epithelial cell of late distal convoluted tubule","CL:4030017","epithelial cell of late distal convoluted tubule","active",NA
+"DC","dc","ols","2026-11-13","2026-11-13",18,"CL:0002010","pre-conventional dendritic cell","CL:0002010","pre-conventional dendritic cell","active",NA
+"DC","dc","ols","2026-11-13","2026-11-13",19,"CL:0002059","CD8-alpha-positive thymic conventional dendritic cell","CL:0002059","CD8-alpha-positive thymic conventional dendritic cell","active",NA
+"DC","dc","ols","2026-11-13","2026-11-13",20,"CL:0002399","CD1c-positive myeloid dendritic cell","CL:0002399","CD1c-positive myeloid dendritic cell","active",NA
+"Memory CD4 T","memory cd4 t","ols","2026-11-13","2026-11-13",1,"CL:0020033","stem cell memory CD4-positive, alpha-beta T cell","CL:0020033","stem cell memory CD4-positive, alpha-beta T cell","active",NA
+"Memory CD4 T","memory cd4 t","ols","2026-11-13","2026-11-13",2,"CL:0000904","central memory CD4-positive, alpha-beta T cell","CL:0000904","central memory CD4-positive, alpha-beta T cell","active",NA
+"Memory CD4 T","memory cd4 t","ols","2026-11-13","2026-11-13",3,"CL:0000905","effector memory CD4-positive, alpha-beta T cell","CL:0000905","effector memory CD4-positive, alpha-beta T cell","active",NA
+"Memory CD4 T","memory cd4 t","ols","2026-11-13","2026-11-13",4,"CL:4030002","effector memory CD45RA-positive, alpha-beta T cell, terminally differentiated","CL:4030002","effector memory CD45RA-positive, alpha-beta T cell, terminally differentiated","active",NA
+"Memory CD4 T","memory cd4 t","ols","2026-11-13","2026-11-13",5,"CL:4033038","lung resident memory CD4-positive, alpha-beta T cell","CL:4033038","lung resident memory CD4-positive, alpha-beta T cell","active",NA
+"Memory CD4 T","memory cd4 t","ols","2026-11-13","2026-11-13",6,"CL:0001204","CD4-positive, alpha-beta memory T cell, CD45RO-positive","CL:0001204","CD4-positive, alpha-beta memory T cell, CD45RO-positive","active",NA
+"Memory CD4 T","memory cd4 t","ols","2026-11-13","2026-11-13",7,"CL:0001087","effector memory CD4-positive, alpha-beta T cell, terminally differentiated","CL:0001087","effector memory CD4-positive, alpha-beta T cell, terminally differentiated","active",NA
+"Memory CD4 T","memory cd4 t","ols","2026-11-13","2026-11-13",8,"CL:0001203","CD8-positive, alpha-beta memory T cell, CD45RO-positive","CL:0001203","CD8-positive, alpha-beta memory T cell, CD45RO-positive","active",NA
+"Memory CD4 T","memory cd4 t","ols","2026-11-13","2026-11-13",9,"CL:0000897","CD4-positive, alpha-beta memory T cell","CL:0000897","CD4-positive, alpha-beta memory T cell","active",NA
+"Memory CD4 T","memory cd4 t","ols","2026-11-13","2026-11-13",10,"CL:0002678","memory regulatory T cell","CL:0002678","memory regulatory T cell","active",NA
+"Memory CD4 T","memory cd4 t","ols","2026-11-13","2026-11-13",11,"CL:0002037","CD2-positive, CD5-positive, CD44-positive alpha-beta intraepithelial T cell","CL:0002037","CD2-positive, CD5-positive, CD44-positive alpha-beta intraepithelial T cell","active",NA
+"Memory CD4 T","memory cd4 t","ols","2026-11-13","2026-11-13",12,"CL:0000972","class switched memory B cell","CL:0000972","class switched memory B cell","active",NA
+"Memory CD4 T","memory cd4 t","ols","2026-11-13","2026-11-13",13,"CL:0000970","unswitched memory B cell","CL:0000970","unswitched memory B cell","active",NA
+"Memory CD4 T","memory cd4 t","ols","2026-11-13","2026-11-13",14,"CL:0001046","memory CCR4-positive regulatory T cell","CL:0001046","memory CCR4-positive regulatory T cell","active",NA
+"Memory CD4 T","memory cd4 t","ols","2026-11-13","2026-11-13",15,"CL:0001062","effector memory CD8-positive, alpha-beta T cell, terminally differentiated","CL:0001062","effector memory CD8-positive, alpha-beta T cell, terminally differentiated","active",NA
+"Memory CD4 T","memory cd4 t","ols","2026-11-13","2026-11-13",16,"CL:0000967","Bm5 B cell","CL:0000967","Bm5 B cell","active",NA
+"Memory CD4 T","memory cd4 t","ols","2026-11-13","2026-11-13",17,"CL:0000787","memory B cell","CL:0000787","memory B cell","active",NA
+"Memory CD4 T","memory cd4 t","ols","2026-11-13","2026-11-13",18,"CL:0000907","central memory CD8-positive, alpha-beta T cell","CL:0000907","central memory CD8-positive, alpha-beta T cell","active",NA
+"Memory CD4 T","memory cd4 t","ols","2026-11-13","2026-11-13",19,"CL:0000913","effector memory CD8-positive, alpha-beta T cell","CL:0000913","effector memory CD8-positive, alpha-beta T cell","active",NA
+"Memory CD4 T","memory cd4 t","ols","2026-11-13","2026-11-13",20,"CL:0000980","plasmablast","CL:0000980","plasmablast","active",NA
+"Naive CD4 T","naive cd4 t","ols","2026-11-13","2026-11-13",1,"CL:0000895","naive thymus-derived CD4-positive, alpha-beta T cell","CL:0000895","naive thymus-derived CD4-positive, alpha-beta T cell","active",NA
+"Naive CD4 T","naive cd4 t","ols","2026-11-13","2026-11-13",2,"CL:0000810","CD4-positive, alpha-beta thymocyte","CL:0000810","CD4-positive, alpha-beta thymocyte","active",NA
+"Naive CD4 T","naive cd4 t","ols","2026-11-13","2026-11-13",3,"CL:0000811","CD8-positive, alpha-beta thymocyte","CL:0000811","CD8-positive, alpha-beta thymocyte","active",NA
+"Naive CD4 T","naive cd4 t","ols","2026-11-13","2026-11-13",4,"CL:0001051","CD4-positive, CXCR3-negative, CCR6-negative, alpha-beta T cell","CL:0001051","CD4-positive, CXCR3-negative, CCR6-negative, alpha-beta T cell","active",NA
+"Naive CD4 T","naive cd4 t","ols","2026-11-13","2026-11-13",5,"CL:0002677","naive regulatory T cell","CL:0002677","naive regulatory T cell","active",NA
+"Naive CD4 T","naive cd4 t","ols","2026-11-13","2026-11-13",6,"CL:0001045","naive CCR4-positive regulatory T cell","CL:0001045","naive CCR4-positive regulatory T cell","active",NA
+"Naive CD4 T","naive cd4 t","ols","2026-11-13","2026-11-13",7,"CL:0000961","Bm1 B cell","CL:0000961","Bm1 B cell","active",NA
+"Naive CD4 T","naive cd4 t","ols","2026-11-13","2026-11-13",8,"CL:0000898","naive T cell","CL:0000898","naive T cell","active",NA
+"Naive CD4 T","naive cd4 t","ols","2026-11-13","2026-11-13",9,"CL:0000788","naive B cell","CL:0000788","naive B cell","active",NA
+"Naive CD4 T","naive cd4 t","ols","2026-11-13","2026-11-13",10,"CL:0000900","naive thymus-derived CD8-positive, alpha-beta T cell","CL:0000900","naive thymus-derived CD8-positive, alpha-beta T cell","active",NA
+"Naive CD4 T","naive cd4 t","ols","2026-11-13","2026-11-13",11,"CL:0000980","plasmablast","CL:0000980","plasmablast","active",NA
+"Naive CD4 T","naive cd4 t","ols","2026-11-13","2026-11-13",12,"CL:0000962","Bm2 B cell","CL:0000962","Bm2 B cell","active",NA
+"Naive CD4 T","naive cd4 t","ols","2026-11-13","2026-11-13",13,"CL:0000545","T-helper 1 cell","CL:0000545","T-helper 1 cell","active",NA
+"Naive CD4 T","naive cd4 t","ols","2026-11-13","2026-11-13",14,"CL:0000785","mature B cell","CL:0000785","mature B cell","active",NA
+"NK","nk","ols","2026-11-13","2026-11-13",1,"CL:0001076","NKp46-positive innate lymphoid cell, human","CL:0001076","NKp46-positive innate lymphoid cell, human","active",NA
+"NK","nk","ols","2026-11-13","2026-11-13",2,"CL:0002439","NKGA2-positive natural killer cell, mouse","CL:0002439","NKGA2-positive natural killer cell, mouse","active",NA
+"NK","nk","ols","2026-11-13","2026-11-13",3,"CL:0002438","NK1.1-positive natural killer cell, mouse","CL:0002438","NK1.1-positive natural killer cell, mouse","active",NA
+"NK","nk","ols","2026-11-13","2026-11-13",4,"CL:0000814","mature NK T cell","CL:0000814","mature NK T cell","active",NA
+"NK","nk","ols","2026-11-13","2026-11-13",5,"CL:0000921","type I NK T cell","CL:0000921","type I NK T cell","active",NA
+"NK","nk","ols","2026-11-13","2026-11-13",6,"CL:0000932","type II NK T cell secreting interferon-gamma","CL:0000932","type II NK T cell secreting interferon-gamma","active",NA
+"NK","nk","ols","2026-11-13","2026-11-13",7,"CL:0000933","type II NK T cell secreting interleukin-4","CL:0000933","type II NK T cell secreting interleukin-4","active",NA
+"NK","nk","ols","2026-11-13","2026-11-13",8,"CL:0000923","CD4-positive type I NK T cell","CL:0000923","CD4-positive type I NK T cell","active",NA
+"NK","nk","ols","2026-11-13","2026-11-13",9,"CL:0000924","CD4-negative, CD8-negative type I NK T cell","CL:0000924","CD4-negative, CD8-negative type I NK T cell","active",NA
+"NK","nk","ols","2026-11-13","2026-11-13",10,"CL:0000926","CD4-positive type I NK T cell secreting interferon-gamma","CL:0000926","CD4-positive type I NK T cell secreting interferon-gamma","active",NA
+"NK","nk","ols","2026-11-13","2026-11-13",11,"CL:0000927","CD4-positive type I NK T cell secreting interleukin-4","CL:0000927","CD4-positive type I NK T cell secreting interleukin-4","active",NA
+"NK","nk","ols","2026-11-13","2026-11-13",12,"CL:0000929","CD4-negative, CD8-negative type I NK T cell secreting interferon-gamma","CL:0000929","CD4-negative, CD8-negative type I NK T cell secreting interferon-gamma","active",NA
+"NK","nk","ols","2026-11-13","2026-11-13",13,"CL:0000930","CD4-negative, CD8-negative type I NK T cell secreting interleukin-4","CL:0000930","CD4-negative, CD8-negative type I NK T cell secreting interleukin-4","active",NA
+"NK","nk","ols","2026-11-13","2026-11-13",14,"CL:0000922","type II NK T cell","CL:0000922","type II NK T cell","active",NA
+"NK","nk","ols","2026-11-13","2026-11-13",15,"CL:0000925","activated CD4-positive type I NK T cell","CL:0000925","activated CD4-positive type I NK T cell","active",NA
+"NK","nk","ols","2026-11-13","2026-11-13",16,"CL:0000928","activated CD4-negative, CD8-negative type I NK T cell","CL:0000928","activated CD4-negative, CD8-negative type I NK T cell","active",NA
+"NK","nk","ols","2026-11-13","2026-11-13",17,"CL:0000931","activated type II NK T cell","CL:0000931","activated type II NK T cell","active",NA
+"NK","nk","ols","2026-11-13","2026-11-13",18,"CL:0000914","immature NK T cell","CL:0000914","immature NK T cell","active",NA
+"NK","nk","ols","2026-11-13","2026-11-13",19,"CL:4052055","mature NK T cell, human","CL:4052055","mature NK T cell, human","active",NA
+"NK","nk","ols","2026-11-13","2026-11-13",20,"CL:0000938","CD16-negative, CD56-bright natural killer cell, human","CL:0000938","CD16-negative, CD56-bright natural killer cell, human","active",NA
+"Platelet","platelet","ols","2026-11-13","2026-11-13",1,"CL:0000233","platelet","CL:0000233","platelet","active",NA
+"Platelet","platelet","ols","2026-11-13","2026-11-13",2,"CL:0000556","megakaryocyte","CL:0000556","megakaryocyte","active",NA
+"Platelet","platelet","ols","2026-11-13","2026-11-13",3,"CL:0000049","common myeloid progenitor","CL:0000049","common myeloid progenitor","active",NA
+"Platelet","platelet","ols","2026-11-13","2026-11-13",4,"CL:0000050","megakaryocyte-erythroid progenitor cell","CL:0000050","megakaryocyte-erythroid progenitor cell","active",NA
+"Platelet","platelet","ols","2026-11-13","2026-11-13",5,"CL:0000431","iridophore","CL:0000431","iridophore","active",NA
+"Platelet","platelet","ols","2026-11-13","2026-11-13",6,"CL:0000762","nucleated thrombocyte","CL:0000762","nucleated thrombocyte","active",NA
+"Platelet","platelet","ols","2026-11-13","2026-11-13",7,"CL:2000018","endothelial cell of coronary artery","CL:2000018","endothelial cell of coronary artery","active",NA
+"Platelet","platelet","ols","2026-11-13","2026-11-13",8,"CL:0000037","hematopoietic stem cell","CL:0000037","hematopoietic stem cell","active",NA
+"Platelet","platelet","ols","2026-11-13","2026-11-13",9,"CL:0000071","blood vessel endothelial cell","CL:0000071","blood vessel endothelial cell","active",NA
+"Platelet","platelet","ols","2026-11-13","2026-11-13",10,"CL:0000131","gut endothelial cell","CL:0000131","gut endothelial cell","active",NA
+"Platelet","platelet","ols","2026-11-13","2026-11-13",11,"CL:0010006","cardiac blood vessel endothelial cell","CL:0010006","cardiac blood vessel endothelial cell","active",NA
+"Platelet","platelet","ols","2026-11-13","2026-11-13",12,"CL:0011026","progenitor cell","CL:0011026","progenitor cell","active",NA
+"Platelet","platelet","ols","2026-11-13","2026-11-13",13,"CL:1000413","endothelial cell of artery","CL:1000413","endothelial cell of artery","active",NA
+"Platelet","platelet","ols","2026-11-13","2026-11-13",14,"CL:1000892","kidney capillary endothelial cell","CL:1000892","kidney capillary endothelial cell","active",NA
+"Platelet","platelet","ols","2026-11-13","2026-11-13",15,"CL:1001610","bone marrow hematopoietic cell","CL:1001610","bone marrow hematopoietic cell","active",NA
+"B cell","b cell","ols","2026-11-13","2026-11-13",1,"CL:0000236","B cell","CL:0000236","B cell","active",NA
+"B cell","b cell","ols","2026-11-13","2026-11-13",2,"CL:0000822","B-2 B cell","CL:0000822","B-2 B cell","active",NA
+"B cell","b cell","ols","2026-11-13","2026-11-13",3,"CL:0000820","B-1a B cell","CL:0000820","B-1a B cell","active",NA
+"B cell","b cell","ols","2026-11-13","2026-11-13",4,"CL:0000818","transitional stage B cell","CL:0000818","transitional stage B cell","active",NA
+"B cell","b cell","ols","2026-11-13","2026-11-13",5,"CL:0000819","B-1 B cell","CL:0000819","B-1 B cell","active",NA
+"B cell","b cell","ols","2026-11-13","2026-11-13",6,"CL:0000821","B-1b B cell","CL:0000821","B-1b B cell","active",NA
+"B cell","b cell","ols","2026-11-13","2026-11-13",7,"CL:0000785","mature B cell","CL:0000785","mature B cell","active",NA
+"B cell","b cell","ols","2026-11-13","2026-11-13",8,"CL:0000817","precursor B cell","CL:0000817","precursor B cell","active",NA
+"B cell","b cell","ols","2026-11-13","2026-11-13",9,"CL:0000788","naive B cell","CL:0000788","naive B cell","active",NA
+"B cell","b cell","ols","2026-11-13","2026-11-13",10,"CL:0000816","immature B cell","CL:0000816","immature B cell","active",NA
+"B cell","b cell","ols","2026-11-13","2026-11-13",11,"CL:0000845","marginal zone B cell of spleen","CL:0000845","marginal zone B cell of spleen","active",NA
+"B cell","b cell","ols","2026-11-13","2026-11-13",12,"CL:0002109","B220-positive CD38-positive naive B cell","CL:0002109","B220-positive CD38-positive naive B cell","active",NA
+"B cell","b cell","ols","2026-11-13","2026-11-13",13,"CL:0002103","IgG-positive double negative memory B cell","CL:0002103","IgG-positive double negative memory B cell","active",NA
+"B cell","b cell","ols","2026-11-13","2026-11-13",14,"CL:0002104","IgG-negative double negative memory B cell","CL:0002104","IgG-negative double negative memory B cell","active",NA
+"B cell","b cell","ols","2026-11-13","2026-11-13",15,"CL:0000826","pro-B cell","CL:0000826","pro-B cell","active",NA
+"B cell","b cell","ols","2026-11-13","2026-11-13",16,"CL:0000787","memory B cell","CL:0000787","memory B cell","active",NA
+"B cell","b cell","ols","2026-11-13","2026-11-13",17,"CL:0002048","late pro-B cell","CL:0002048","late pro-B cell","active",NA
+"B cell","b cell","ols","2026-11-13","2026-11-13",18,"CL:0000169","type B pancreatic cell","CL:0000169","type B pancreatic cell","active",NA
+"B cell","b cell","ols","2026-11-13","2026-11-13",19,"CL:1001610","bone marrow hematopoietic cell","CL:1001610","bone marrow hematopoietic cell","active",NA
+"B cell","b cell","ols","2026-11-13","2026-11-13",20,"CL:0000118","basket cell","CL:0000118","basket cell","active",NA
+"dendritic cell","dendritic cell","ols","2026-11-13","2026-11-13",1,"CL:0000451","dendritic cell","CL:0000451","dendritic cell","active",NA
+"dendritic cell","dendritic cell","ols","2026-11-13","2026-11-13",2,"CL:0009034","dendritic cell of appendix","CL:0009034","dendritic cell of appendix","active",NA
+"dendritic cell","dendritic cell","ols","2026-11-13","2026-11-13",3,"CL:0001056","dendritic cell, human","CL:0001056","dendritic cell, human","active",NA
+"dendritic cell","dendritic cell","ols","2026-11-13","2026-11-13",4,"CL:0000784","plasmacytoid dendritic cell","CL:0000784","plasmacytoid dendritic cell","active",NA
+"dendritic cell","dendritic cell","ols","2026-11-13","2026-11-13",5,"CL:0002465","CD11b-positive dendritic cell","CL:0002465","CD11b-positive dendritic cell","active",NA
+"dendritic cell","dendritic cell","ols","2026-11-13","2026-11-13",6,"CL:0002399","CD1c-positive myeloid dendritic cell","CL:0002399","CD1c-positive myeloid dendritic cell","active",NA
+"dendritic cell","dendritic cell","ols","2026-11-13","2026-11-13",7,"CL:0000782","myeloid dendritic cell","CL:0000782","myeloid dendritic cell","active",NA
+"dendritic cell","dendritic cell","ols","2026-11-13","2026-11-13",8,"CL:0002394","CD141-positive myeloid dendritic cell","CL:0002394","CD141-positive myeloid dendritic cell","active",NA
+"dendritic cell","dendritic cell","ols","2026-11-13","2026-11-13",9,"CL:0000990","conventional dendritic cell","CL:0000990","conventional dendritic cell","active",NA
+"dendritic cell","dendritic cell","ols","2026-11-13","2026-11-13",10,"CL:0002010","pre-conventional dendritic cell","CL:0002010","pre-conventional dendritic cell","active",NA
+"dendritic cell","dendritic cell","ols","2026-11-13","2026-11-13",11,"CL:2000055","liver dendritic cell","CL:2000055","liver dendritic cell","active",NA
+"dendritic cell","dendritic cell","ols","2026-11-13","2026-11-13",12,"CL:0000841","mature conventional dendritic cell","CL:0000841","mature conventional dendritic cell","active",NA
+"dendritic cell","dendritic cell","ols","2026-11-13","2026-11-13",13,"CL:0000442","follicular dendritic cell","CL:0000442","follicular dendritic cell","active",NA
+"dendritic cell","dendritic cell","ols","2026-11-13","2026-11-13",14,"CL:0001057","myeloid dendritic cell, human","CL:0001057","myeloid dendritic cell, human","active",NA
+"dendritic cell","dendritic cell","ols","2026-11-13","2026-11-13",15,"CL:0001058","plasmacytoid dendritic cell, human","CL:0001058","plasmacytoid dendritic cell, human","active",NA
+"dendritic cell","dendritic cell","ols","2026-11-13","2026-11-13",16,"CL:0000998","CD8-alpha-negative CD11b-negative dendritic cell","CL:0000998","CD8-alpha-negative CD11b-negative dendritic cell","active",NA
+"dendritic cell","dendritic cell","ols","2026-11-13","2026-11-13",17,"CL:0000991","CD11c-negative plasmacytoid dendritic cell","CL:0000991","CD11c-negative plasmacytoid dendritic cell","active",NA
+"dendritic cell","dendritic cell","ols","2026-11-13","2026-11-13",18,"CL:0002454","CD4-negative, CD8-alpha-negative, CD11b-positive dendritic cell","CL:0002454","CD4-negative, CD8-alpha-negative, CD11b-positive dendritic cell","active",NA
+"dendritic cell","dendritic cell","ols","2026-11-13","2026-11-13",19,"CL:4033070","cycling dendritic cell","CL:4033070","cycling dendritic cell","active",NA
+"dendritic cell","dendritic cell","ols","2026-11-13","2026-11-13",20,"CL:0000840","immature conventional dendritic cell","CL:0000840","immature conventional dendritic cell","active",NA
+"CD16+ mono","cd16+ mono","ols","2026-11-13","2026-11-13",1,"CL:0002057","CD14-positive, CD16-negative classical monocyte","CL:0002057","CD14-positive, CD16-negative classical monocyte","active",NA
+"CD16+ mono","cd16+ mono","ols","2026-11-13","2026-11-13",2,"CL:0002397","CD14-positive, CD16-positive monocyte","CL:0002397","CD14-positive, CD16-positive monocyte","active",NA
+"CD16+ mono","cd16+ mono","ols","2026-11-13","2026-11-13",3,"CL:0002396","CD14-low, CD16-positive monocyte","CL:0002396","CD14-low, CD16-positive monocyte","active",NA
+"CD16+ mono","cd16+ mono","ols","2026-11-13","2026-11-13",4,"CL:0001055","CD14-positive, CD16-low monocyte","CL:0001055","CD14-positive, CD16-low monocyte","active",NA
+"CD16+ mono","cd16+ mono","ols","2026-11-13","2026-11-13",5,"CL:0002393","intermediate monocyte","CL:0002393","intermediate monocyte","active",NA
+"CD16+ mono","cd16+ mono","ols","2026-11-13","2026-11-13",6,"CL:0000860","classical monocyte","CL:0000860","classical monocyte","active",NA
+"CD16+ mono","cd16+ mono","ols","2026-11-13","2026-11-13",7,"CL:0000875","non-classical monocyte","CL:0000875","non-classical monocyte","active",NA
+"CD16+ mono","cd16+ mono","ols","2026-11-13","2026-11-13",8,"CL:0000557","granulocyte monocyte progenitor cell","CL:0000557","granulocyte monocyte progenitor cell","active",NA
+"CD16+ mono","cd16+ mono","ols","2026-11-13","2026-11-13",9,"CL:0000135","circulating fibrocyte","CL:0000135","circulating fibrocyte","active",NA
+"CD16+ mono","cd16+ mono","ols","2026-11-13","2026-11-13",10,"CL:0000091","Kupffer cell","CL:0000091","Kupffer cell","active",NA
+"CD16+ mono","cd16+ mono","ols","2026-11-13","2026-11-13",11,"CL:0000096","mature neutrophil","CL:0000096","mature neutrophil","active",NA
+"natural killer cell","natural killer cell","ols","2026-11-13","2026-11-13",1,"CL:0000623","natural killer cell","CL:0000623","natural killer cell","active",NA
+"natural killer cell","natural killer cell","ols","2026-11-13","2026-11-13",2,"CL:4047101","liver-resident natural killer cell","CL:4047101","liver-resident natural killer cell","active",NA
+"natural killer cell","natural killer cell","ols","2026-11-13","2026-11-13",3,"CL:0000939","CD16-positive, CD56-dim natural killer cell, human","CL:0000939","CD16-positive, CD56-dim natural killer cell, human","active",NA
+"natural killer cell","natural killer cell","ols","2026-11-13","2026-11-13",4,"CL:0000938","CD16-negative, CD56-bright natural killer cell, human","CL:0000938","CD16-negative, CD56-bright natural killer cell, human","active",NA
+"natural killer cell","natural killer cell","ols","2026-11-13","2026-11-13",5,"CL:4052028","uterine natural killer cell","CL:4052028","uterine natural killer cell","active",NA
+"natural killer cell","natural killer cell","ols","2026-11-13","2026-11-13",6,"CL:4033071","cycling natural killer cell","CL:4033071","cycling natural killer cell","active",NA
+"natural killer cell","natural killer cell","ols","2026-11-13","2026-11-13",7,"CL:4052051","uterine natural killer cell 1, human","CL:4052051","uterine natural killer cell 1, human","active",NA
+"natural killer cell","natural killer cell","ols","2026-11-13","2026-11-13",8,"CL:4052053","uterine natural killer cell 3, human","CL:4052053","uterine natural killer cell 3, human","active",NA
+"natural killer cell","natural killer cell","ols","2026-11-13","2026-11-13",9,"CL:4052052","uterine natural killer cell 2, human","CL:4052052","uterine natural killer cell 2, human","active",NA
+"natural killer cell","natural killer cell","ols","2026-11-13","2026-11-13",10,"CL:0002426","CD11b-positive, CD27-positive natural killer cell, mouse","CL:0002426","CD11b-positive, CD27-positive natural killer cell, mouse","active",NA
+"natural killer cell","natural killer cell","ols","2026-11-13","2026-11-13",11,"CL:0000823","immature natural killer cell","CL:0000823","immature natural killer cell","active",NA
+"natural killer cell","natural killer cell","ols","2026-11-13","2026-11-13",12,"CL:0000824","mature natural killer cell","CL:0000824","mature natural killer cell","active",NA
+"natural killer cell","natural killer cell","ols","2026-11-13","2026-11-13",13,"CL:0002343","decidual natural killer cell, human","CL:0002343","decidual natural killer cell, human","active",NA
+"natural killer cell","natural killer cell","ols","2026-11-13","2026-11-13",14,"CL:0000937","pre-natural killer cell","CL:0000937","pre-natural killer cell","active",NA
+"natural killer cell","natural killer cell","ols","2026-11-13","2026-11-13",15,"CL:0002349","CD27-high, CD11b-low natural killer cell, mouse","CL:0002349","CD27-high, CD11b-low natural killer cell, mouse","active",NA
+"natural killer cell","natural killer cell","ols","2026-11-13","2026-11-13",16,"CL:0002345","CD27-low, CD11b-low immature natural killer cell, mouse","CL:0002345","CD27-low, CD11b-low immature natural killer cell, mouse","active",NA
+"natural killer cell","natural killer cell","ols","2026-11-13","2026-11-13",17,"CL:0002346","Dx5-negative, NK1.1-positive immature natural killer cell, mouse","CL:0002346","Dx5-negative, NK1.1-positive immature natural killer cell, mouse","active",NA
+"natural killer cell","natural killer cell","ols","2026-11-13","2026-11-13",18,"CL:0002347","CD27-high, CD11b-high natural killer cell, mouse","CL:0002347","CD27-high, CD11b-high natural killer cell, mouse","active",NA
+"natural killer cell","natural killer cell","ols","2026-11-13","2026-11-13",19,"CL:0000814","mature NK T cell","CL:0000814","mature NK T cell","active",NA
+"natural killer cell","natural killer cell","ols","2026-11-13","2026-11-13",20,"CL:0000825","pro-NK cell","CL:0000825","pro-NK cell","active",NA
+"CD14-positive monocyte","cd14 positive monocyte","ols","2026-11-13","2026-11-13",1,"CL:0001054","CD14-positive monocyte","CL:0001054","CD14-positive monocyte","active",NA
+"CD14-positive monocyte","cd14 positive monocyte","ols","2026-11-13","2026-11-13",2,"CL:0002397","CD14-positive, CD16-positive monocyte","CL:0002397","CD14-positive, CD16-positive monocyte","active",NA
+"CD14-positive monocyte","cd14 positive monocyte","ols","2026-11-13","2026-11-13",3,"CL:0002057","CD14-positive, CD16-negative classical monocyte","CL:0002057","CD14-positive, CD16-negative classical monocyte","active",NA
+"CD14-positive monocyte","cd14 positive monocyte","ols","2026-11-13","2026-11-13",4,"CL:0001055","CD14-positive, CD16-low monocyte","CL:0001055","CD14-positive, CD16-low monocyte","active",NA
+"CD14-positive monocyte","cd14 positive monocyte","ols","2026-11-13","2026-11-13",5,"CL:0002396","CD14-low, CD16-positive monocyte","CL:0002396","CD14-low, CD16-positive monocyte","active",NA
+"CD14-positive monocyte","cd14 positive monocyte","ols","2026-11-13","2026-11-13",6,"CL:0000860","classical monocyte","CL:0000860","classical monocyte","active",NA
+"CD14-positive monocyte","cd14 positive monocyte","ols","2026-11-13","2026-11-13",7,"CL:0000135","circulating fibrocyte","CL:0000135","circulating fibrocyte","active",NA
+"CD14-positive monocyte","cd14 positive monocyte","ols","2026-11-13","2026-11-13",8,"CL:0000782","myeloid dendritic cell","CL:0000782","myeloid dendritic cell","active",NA
+"CD8-positive, alpha-beta T cell","cd8 positive, alpha beta t cell","ols","2026-11-13","2026-11-13",1,"CL:0000625","CD8-positive, alpha-beta T cell","CL:0000625","CD8-positive, alpha-beta T cell","active",NA
+"CD8-positive, alpha-beta T cell","cd8 positive, alpha beta t cell","ols","2026-11-13","2026-11-13",2,"CL:0000907","central memory CD8-positive, alpha-beta T cell","CL:0000907","central memory CD8-positive, alpha-beta T cell","active",NA
+"CD8-positive, alpha-beta T cell","cd8 positive, alpha beta t cell","ols","2026-11-13","2026-11-13",3,"CL:0000913","effector memory CD8-positive, alpha-beta T cell","CL:0000913","effector memory CD8-positive, alpha-beta T cell","active",NA
+"CD8-positive, alpha-beta T cell","cd8 positive, alpha beta t cell","ols","2026-11-13","2026-11-13",4,"CL:0020034","stem cell memory CD8-positive, alpha-beta T cell","CL:0020034","stem cell memory CD8-positive, alpha-beta T cell","active",NA
+"CD8-positive, alpha-beta T cell","cd8 positive, alpha beta t cell","ols","2026-11-13","2026-11-13",5,"CL:0000811","CD8-positive, alpha-beta thymocyte","CL:0000811","CD8-positive, alpha-beta thymocyte","active",NA
+"CD8-positive, alpha-beta T cell","cd8 positive, alpha beta t cell","ols","2026-11-13","2026-11-13",6,"CL:0000794","CD8-positive, alpha-beta cytotoxic T cell","CL:0000794","CD8-positive, alpha-beta cytotoxic T cell","active",NA
+"CD8-positive, alpha-beta T cell","cd8 positive, alpha beta t cell","ols","2026-11-13","2026-11-13",7,"CL:0000796","CD8-alpha-beta-positive, alpha-beta intraepithelial T cell","CL:0000796","CD8-alpha-beta-positive, alpha-beta intraepithelial T cell","active",NA
+"CD8-positive, alpha-beta T cell","cd8 positive, alpha beta t cell","ols","2026-11-13","2026-11-13",8,"CL:0001050","effector CD8-positive, alpha-beta T cell","CL:0001050","effector CD8-positive, alpha-beta T cell","active",NA
+"CD8-positive, alpha-beta T cell","cd8 positive, alpha beta t cell","ols","2026-11-13","2026-11-13",9,"CL:0000795","CD8-positive, alpha-beta regulatory T cell","CL:0000795","CD8-positive, alpha-beta regulatory T cell","active",NA
+"CD8-positive, alpha-beta T cell","cd8 positive, alpha beta t cell","ols","2026-11-13","2026-11-13",10,"CL:0000909","CD8-positive, alpha-beta memory T cell","CL:0000909","CD8-positive, alpha-beta memory T cell","active",NA
+"CD8-positive, alpha-beta T cell","cd8 positive, alpha beta t cell","ols","2026-11-13","2026-11-13",11,"CL:0000906","activated CD8-positive, alpha-beta T cell","CL:0000906","activated CD8-positive, alpha-beta T cell","active",NA
+"CD8-positive, alpha-beta T cell","cd8 positive, alpha beta t cell","ols","2026-11-13","2026-11-13",12,"CL:0000915","CD8-alpha-alpha-positive, alpha-beta intraepithelial T cell","CL:0000915","CD8-alpha-alpha-positive, alpha-beta intraepithelial T cell","active",NA
+"CD8-positive, alpha-beta T cell","cd8 positive, alpha beta t cell","ols","2026-11-13","2026-11-13",13,"CL:0001049","activated CD8-positive, alpha-beta T cell, human","CL:0001049","activated CD8-positive, alpha-beta T cell, human","active",NA
+"CD8-positive, alpha-beta T cell","cd8 positive, alpha beta t cell","ols","2026-11-13","2026-11-13",14,"CL:4033074","cycling CD8-positive, alpha-beta T cell","CL:4033074","cycling CD8-positive, alpha-beta T cell","active",NA
+"CD8-positive, alpha-beta T cell","cd8 positive, alpha beta t cell","ols","2026-11-13","2026-11-13",15,"CL:0000900","naive thymus-derived CD8-positive, alpha-beta T cell","CL:0000900","naive thymus-derived CD8-positive, alpha-beta T cell","active",NA
+"CD8-positive, alpha-beta T cell","cd8 positive, alpha beta t cell","ols","2026-11-13","2026-11-13",16,"CL:0000908","CD8-positive, alpha-beta cytokine secreting effector T cell","CL:0000908","CD8-positive, alpha-beta cytokine secreting effector T cell","active",NA
+"CD8-positive, alpha-beta T cell","cd8 positive, alpha beta t cell","ols","2026-11-13","2026-11-13",17,"CL:0001041","CD8-positive, CXCR3-positive, alpha-beta regulatory T cell","CL:0001041","CD8-positive, CXCR3-positive, alpha-beta regulatory T cell","active",NA
+"CD8-positive, alpha-beta T cell","cd8 positive, alpha beta t cell","ols","2026-11-13","2026-11-13",18,"CL:0001203","CD8-positive, alpha-beta memory T cell, CD45RO-positive","CL:0001203","CD8-positive, alpha-beta memory T cell, CD45RO-positive","active",NA
+"CD8-positive, alpha-beta T cell","cd8 positive, alpha beta t cell","ols","2026-11-13","2026-11-13",19,"CL:4033039","lung resident memory CD8-positive, alpha-beta T cell","CL:4033039","lung resident memory CD8-positive, alpha-beta T cell","active",NA
+"CD8-positive, alpha-beta T cell","cd8 positive, alpha beta t cell","ols","2026-11-13","2026-11-13",20,"CL:0000919","CD8-positive, CD25-positive, alpha-beta regulatory T cell","CL:0000919","CD8-positive, CD25-positive, alpha-beta regulatory T cell","active",NA
+"CD14-low, CD16-positive monocyte","cd14 low, cd16 positive monocyte","ols","2026-11-13","2026-11-13",1,"CL:0002396","CD14-low, CD16-positive monocyte","CL:0002396","CD14-low, CD16-positive monocyte","active",NA
+"CD14-low, CD16-positive monocyte","cd14 low, cd16 positive monocyte","ols","2026-11-13","2026-11-13",2,"CL:0001055","CD14-positive, CD16-low monocyte","CL:0001055","CD14-positive, CD16-low monocyte","active",NA
+"CD14-low, CD16-positive monocyte","cd14 low, cd16 positive monocyte","ols","2026-11-13","2026-11-13",3,"CL:0002397","CD14-positive, CD16-positive monocyte","CL:0002397","CD14-positive, CD16-positive monocyte","active",NA
+"CD4-positive, alpha-beta memory T cell","cd4 positive, alpha beta memory t cell","ols","2026-11-13","2026-11-13",1,"CL:0000897","CD4-positive, alpha-beta memory T cell","CL:0000897","CD4-positive, alpha-beta memory T cell","active",NA
+"CD4-positive, alpha-beta memory T cell","cd4 positive, alpha beta memory t cell","ols","2026-11-13","2026-11-13",2,"CL:0020033","stem cell memory CD4-positive, alpha-beta T cell","CL:0020033","stem cell memory CD4-positive, alpha-beta T cell","active",NA
+"CD4-positive, alpha-beta memory T cell","cd4 positive, alpha beta memory t cell","ols","2026-11-13","2026-11-13",3,"CL:0000904","central memory CD4-positive, alpha-beta T cell","CL:0000904","central memory CD4-positive, alpha-beta T cell","active",NA
+"CD4-positive, alpha-beta memory T cell","cd4 positive, alpha beta memory t cell","ols","2026-11-13","2026-11-13",4,"CL:0000905","effector memory CD4-positive, alpha-beta T cell","CL:0000905","effector memory CD4-positive, alpha-beta T cell","active",NA
+"CD4-positive, alpha-beta memory T cell","cd4 positive, alpha beta memory t cell","ols","2026-11-13","2026-11-13",5,"CL:0001204","CD4-positive, alpha-beta memory T cell, CD45RO-positive","CL:0001204","CD4-positive, alpha-beta memory T cell, CD45RO-positive","active",NA
+"CD4-positive, alpha-beta memory T cell","cd4 positive, alpha beta memory t cell","ols","2026-11-13","2026-11-13",6,"CL:0001203","CD8-positive, alpha-beta memory T cell, CD45RO-positive","CL:0001203","CD8-positive, alpha-beta memory T cell, CD45RO-positive","active",NA
+"CD4-positive, alpha-beta memory T cell","cd4 positive, alpha beta memory t cell","ols","2026-11-13","2026-11-13",7,"CL:4030002","effector memory CD45RA-positive, alpha-beta T cell, terminally differentiated","CL:4030002","effector memory CD45RA-positive, alpha-beta T cell, terminally differentiated","active",NA
+"CD4-positive, alpha-beta memory T cell","cd4 positive, alpha beta memory t cell","ols","2026-11-13","2026-11-13",8,"CL:0001087","effector memory CD4-positive, alpha-beta T cell, terminally differentiated","CL:0001087","effector memory CD4-positive, alpha-beta T cell, terminally differentiated","active",NA
+"CD4-positive, alpha-beta memory T cell","cd4 positive, alpha beta memory t cell","ols","2026-11-13","2026-11-13",9,"CL:4033038","lung resident memory CD4-positive, alpha-beta T cell","CL:4033038","lung resident memory CD4-positive, alpha-beta T cell","active",NA
+"CD4-positive, alpha-beta memory T cell","cd4 positive, alpha beta memory t cell","ols","2026-11-13","2026-11-13",10,"CL:0002037","CD2-positive, CD5-positive, CD44-positive alpha-beta intraepithelial T cell","CL:0002037","CD2-positive, CD5-positive, CD44-positive alpha-beta intraepithelial T cell","active",NA
+"CD4-positive, alpha-beta memory T cell","cd4 positive, alpha beta memory t cell","ols","2026-11-13","2026-11-13",11,"CL:0001062","effector memory CD8-positive, alpha-beta T cell, terminally differentiated","CL:0001062","effector memory CD8-positive, alpha-beta T cell, terminally differentiated","active",NA
+"CD4-positive, alpha-beta memory T cell","cd4 positive, alpha beta memory t cell","ols","2026-11-13","2026-11-13",12,"CL:0002678","memory regulatory T cell","CL:0002678","memory regulatory T cell","active",NA
+"CD4-positive, alpha-beta memory T cell","cd4 positive, alpha beta memory t cell","ols","2026-11-13","2026-11-13",13,"CL:0000907","central memory CD8-positive, alpha-beta T cell","CL:0000907","central memory CD8-positive, alpha-beta T cell","active",NA
+"CD4-positive, alpha-beta memory T cell","cd4 positive, alpha beta memory t cell","ols","2026-11-13","2026-11-13",14,"CL:0000913","effector memory CD8-positive, alpha-beta T cell","CL:0000913","effector memory CD8-positive, alpha-beta T cell","active",NA
+"CD4-positive, alpha-beta memory T cell","cd4 positive, alpha beta memory t cell","ols","2026-11-13","2026-11-13",15,"CL:0000545","T-helper 1 cell","CL:0000545","T-helper 1 cell","active",NA
+"CD4-positive, alpha-beta memory T cell","cd4 positive, alpha beta memory t cell","ols","2026-11-13","2026-11-13",16,"CL:0002629","mature microglial cell","CL:0002629","mature microglial cell","active",NA
+"naive thymus-derived CD4-positive, alpha-beta T cell","naive thymus derived cd4 positive, alpha beta t cell","ols","2026-11-13","2026-11-13",1,"CL:0000895","naive thymus-derived CD4-positive, alpha-beta T cell","CL:0000895","naive thymus-derived CD4-positive, alpha-beta T cell","active",NA
+"naive thymus-derived CD4-positive, alpha-beta T cell","naive thymus derived cd4 positive, alpha beta t cell","ols","2026-11-13","2026-11-13",2,"CL:0000900","naive thymus-derived CD8-positive, alpha-beta T cell","CL:0000900","naive thymus-derived CD8-positive, alpha-beta T cell","active",NA

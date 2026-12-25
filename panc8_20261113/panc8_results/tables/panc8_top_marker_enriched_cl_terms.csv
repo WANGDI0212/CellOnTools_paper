@@ -1,0 +1,40 @@
+"Cluster","ID","Description","p.adjust"
+"gamma","CL:0002275","pancreatic PP cell",1.59036431069412e-31
+"gamma","CL:0000696","PP cell",3.14493694254486e-22
+"gamma","CL:0000173","pancreatic D cell",5.8600981917117e-06
+"acinar","CL:1001433","epithelial cell of exocrine pancreas",2.09230478762277e-52
+"acinar","CL:0000622","acinar cell",9.04313287674936e-43
+"acinar","CL:0002064","pancreatic acinar cell",1.22502720944882e-26
+"alpha","CL:0000171","pancreatic A cell",1.43647973515423e-23
+"alpha","CL:0002067","type A enteroendocrine cell",1.46284790466747e-06
+"alpha","CL:0000502","type D enteroendocrine cell",0.000152290725073817
+"delta","CL:0000173","pancreatic D cell",1.3304968302539e-39
+"delta","CL:0000502","type D enteroendocrine cell",3.1034237856776e-08
+"delta","CL:0000700","dopaminergic neuron",3.37417782772132e-06
+"beta","CL:0000169","type B pancreatic cell",9.59443070343612e-25
+"beta","CL:0000680","muscle precursor cell",3.41493768371046e-06
+"beta","CL:0000163","endocrine cell",4.36381732966093e-06
+"ductal","CL:0002079","pancreatic ductal cell",4.02754756823731e-19
+"ductal","CL:1000488","cholangiocyte",7.88417810174564e-11
+"ductal","CL:0000068","duct epithelial cell",0.00106035808838591
+"endothelial","CL:1001602","cerebral cortex endothelial cell",1.30060867025884e-22
+"endothelial","CL:0002139","endothelial cell of vascular tree",3.35214482967458e-20
+"endothelial","CL:0000115","endothelial cell",3.35214482967458e-20
+"activated_stellate","CL:0000134","mesenchymal stem cell",6.78042664305783e-25
+"activated_stellate","CL:0000499","stromal cell",4.04460035699121e-20
+"activated_stellate","CL:0008019","mesenchymal cell",4.44237125383982e-19
+"schwann","CL:0002573","Schwann cell",2.43360893864494e-22
+"schwann","CL:0000125","glial cell",4.97724414290773e-10
+"schwann","CL:0011012","neural crest cell",2.25347331688981e-06
+"mast","CL:0000097","mast cell",3.59154579540443e-23
+"mast","CL:0000767","basophil",8.39445886232705e-16
+"mast","CL:0002028","basophil mast progenitor cell",1.23805815728414e-15
+"macrophage","CL:0000113","mononuclear phagocyte",5.84881918480184e-26
+"macrophage","CL:0000451","dendritic cell",1.22397903918415e-24
+"macrophage","CL:0000091","Kupffer cell",9.14216281851123e-22
+"epsilon","CL:0005019","pancreatic epsilon cell",1.26069271502537e-40
+"epsilon","CL:0000182","hepatocyte",0.00441328450723172
+"epsilon","CL:0000173","pancreatic D cell",0.0182854986446774
+"quiescent_stellate","CL:0002410","pancreatic stellate cell",4.93058919929046e-19
+"quiescent_stellate","CL:0000632","hepatic stellate cell",1.70374645025347e-16
+"quiescent_stellate","CL:0000669","pericyte",4.2732804694626e-16

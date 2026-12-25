@@ -1,0 +1,13 @@
+"original_id","original_label","scoped_id","scoped_label","unrestricted_id","unrestricted_label","changed"
+"CL:0002064","pancreatic acinar cell","CL:1001433","epithelial cell of exocrine pancreas","CL:1001433","epithelial cell of exocrine pancreas",FALSE
+"CL:0002410","pancreatic stellate cell","CL:0002410","pancreatic stellate cell","CL:0000255","eukaryotic cell",TRUE
+"CL:0000171","pancreatic A cell","CL:0008024","pancreatic endocrine cell","CL:0008024","pancreatic endocrine cell",FALSE
+"CL:0000169","type B pancreatic cell","CL:0008024","pancreatic endocrine cell","CL:0008024","pancreatic endocrine cell",FALSE
+"CL:0000173","pancreatic D cell","CL:0008024","pancreatic endocrine cell","CL:0008024","pancreatic endocrine cell",FALSE
+"CL:0002079","pancreatic ductal cell","CL:1001433","epithelial cell of exocrine pancreas","CL:1001433","epithelial cell of exocrine pancreas",FALSE
+"CL:0000115","endothelial cell","CL:0000115","endothelial cell","CL:0000255","eukaryotic cell",TRUE
+"CL:0005019","pancreatic epsilon cell","CL:0008024","pancreatic endocrine cell","CL:0008024","pancreatic endocrine cell",FALSE
+"CL:0002275","pancreatic PP cell","CL:0008024","pancreatic endocrine cell","CL:0008024","pancreatic endocrine cell",FALSE
+"CL:0000235","macrophage","CL:0000235","macrophage","CL:0000766","myeloid leukocyte",TRUE
+"CL:0000097","mast cell","CL:0000097","mast cell","CL:0000766","myeloid leukocyte",TRUE
+"CL:0002573","Schwann cell","CL:0002573","Schwann cell","CL:0000255","eukaryotic cell",TRUE

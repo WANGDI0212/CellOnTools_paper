@@ -1,0 +1,12 @@
+"name","pages","chars","fonts_embedded","width","height","ink"
+"pbmc3k_Bcell_marker_enrichment_dotplot.pdf",1,1823,TRUE,360,252,0.0541666666666667
+"pbmc3k_cell_ontology_hierarchy.pdf",1,9830,TRUE,576,396,0.0677390221661055
+"pbmc3k_cell_ontology_hierarchy_pub.pdf",1,4596,TRUE,504,324,0.0990879547978313
+"pbmc3k_cl_similarity_heatmap.pdf",1,699,TRUE,360,180,0.518307613168724
+"pbmc3k_marker_cl_annotation_concordance.pdf",1,16080,TRUE,468,324,0.0753908585698709
+"pbmc3k_marker_enrichment_dotplot.pdf",1,5950,TRUE,468,622,0.118941288555436
+"pbmc3k_marker_sensitivity.pdf",1,1562,TRUE,414,191,0.422325922553557
+"pbmc3k_qc_distributions.pdf",1,613,TRUE,216,252,0.177113952576916
+"pbmc3k_umap_cell_ontology.pdf",1,1699,TRUE,396,216,0.0869965082928046
+"pbmc3k_umap_cell_ontology_rollup.pdf",1,569,TRUE,288,198,0.103967919940142
+"pbmc3k_umap_seurat_annotations.pdf",1,622,TRUE,216,180,0.108650548696845

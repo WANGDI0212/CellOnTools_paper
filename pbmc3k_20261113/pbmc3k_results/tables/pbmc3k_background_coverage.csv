@@ -1,0 +1,37 @@
+"background","seurat_label","n_genes","n_effective"
+"database","B",15474,15474
+"database","CD14+ Mono",15474,15474
+"database","CD8 T",15474,15474
+"database","DC",15474,15474
+"database","FCGR3A+ Mono",15474,15474
+"database","Memory CD4 T",15474,15474
+"database","Naive CD4 T",15474,15474
+"database","NK",15474,15474
+"database","Platelet",15474,15474
+"detected","B",13713,9446
+"detected","CD14+ Mono",13713,9446
+"detected","CD8 T",13713,9446
+"detected","DC",13713,9446
+"detected","FCGR3A+ Mono",13713,9446
+"detected","Memory CD4 T",13713,9446
+"detected","Naive CD4 T",13713,9446
+"detected","NK",13713,9446
+"detected","Platelet",13713,9446
+"eligible","B",190,177
+"eligible","CD14+ Mono",441,401
+"eligible","CD8 T",276,262
+"eligible","DC",1022,924
+"eligible","FCGR3A+ Mono",757,698
+"eligible","Memory CD4 T",275,259
+"eligible","Naive CD4 T",196,187
+"eligible","NK",498,460
+"eligible","Platelet",384,347
+"assay","B",13714,9447
+"assay","CD14+ Mono",13714,9447
+"assay","CD8 T",13714,9447
+"assay","DC",13714,9447
+"assay","FCGR3A+ Mono",13714,9447
+"assay","Memory CD4 T",13714,9447
+"assay","Naive CD4 T",13714,9447
+"assay","NK",13714,9447
+"assay","Platelet",13714,9447

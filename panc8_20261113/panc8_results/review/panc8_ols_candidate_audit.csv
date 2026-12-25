@@ -1,0 +1,222 @@
+"query_display","query_actual","mapping_source","ols_release","ontology_release","rank","original_id","original_label","cl_id","cl_label","validation_status","replacement_options"
+"acinar","acinar","ols","2026-11-13","2026-11-13",1,"CL:0002623","acinar cell of salivary gland","CL:0002623","acinar cell of salivary gland","active",NA
+"acinar","acinar","ols","2026-11-13","2026-11-13",2,"CL:0000622","acinar cell","CL:0000622","acinar cell","active",NA
+"acinar","acinar","ols","2026-11-13","2026-11-13",3,"CL:0002064","pancreatic acinar cell","CL:0002064","pancreatic acinar cell","active",NA
+"acinar","acinar","ols","2026-11-13","2026-11-13",4,"CL:0020085","sublingual gland demilune acinar cell","CL:0020085","sublingual gland demilune acinar cell","active",NA
+"acinar","acinar","ols","2026-11-13","2026-11-13",5,"CL:4052065","serous acinar cell of salivary gland","CL:4052065","serous acinar cell of salivary gland","active",NA
+"acinar","acinar","ols","2026-11-13","2026-11-13",6,"CL:4052066","mucous acinar cell of salivary gland","CL:4052066","mucous acinar cell of salivary gland","active",NA
+"acinar","acinar","ols","2026-11-13","2026-11-13",7,"CL:4052067","seromucous acinar cell of salivary gland","CL:4052067","seromucous acinar cell of salivary gland","active",NA
+"acinar","acinar","ols","2026-11-13","2026-11-13",8,"CL:0002080","pancreatic centro-acinar cell","CL:0002080","pancreatic centro-acinar cell","active",NA
+"acinar","acinar","ols","2026-11-13","2026-11-13",9,"CL:0002140","skin sebocyte","CL:0002140","skin sebocyte","active",NA
+"acinar","acinar","ols","2026-11-13","2026-11-13",10,"CL:0002233","epithelial cell of prostatic acinus","CL:0002233","epithelial cell of prostatic acinus","active",NA
+"acinar","acinar","ols","2026-11-13","2026-11-13",11,"CL:0002341","basal cell of prostate epithelium","CL:0002341","basal cell of prostate epithelium","active",NA
+"acinar","acinar","ols","2026-11-13","2026-11-13",12,"CL:0020060","basal duct cell of salivary gland","CL:0020060","basal duct cell of salivary gland","active",NA
+"acinar","acinar","ols","2026-11-13","2026-11-13",13,"CL:0020066","myoepithelial cell of salivary gland","CL:0020066","myoepithelial cell of salivary gland","active",NA
+"acinar","acinar","ols","2026-11-13","2026-11-13",14,"CL:1001599","pancreas exocrine glandular cell","CL:1001599","pancreas exocrine glandular cell","active",NA
+"acinar","acinar","ols","2026-11-13","2026-11-13",15,"CL:4052035","tuft cell of pancreatic duct","CL:4052035","tuft cell of pancreatic duct","active",NA
+"acinar","acinar","ols","2026-11-13","2026-11-13",16,"CL:0002079","pancreatic ductal cell","CL:0002079","pancreatic ductal cell","active",NA
+"acinar","acinar","ols","2026-11-13","2026-11-13",17,"CL:0019001","tracheobronchial serous cell","CL:0019001","tracheobronchial serous cell","active",NA
+"acinar","acinar","ols","2026-11-13","2026-11-13",18,"CL:0020059","serous demilune cell of salivary gland","CL:0020059","serous demilune cell of salivary gland","active",NA
+"acinar","acinar","ols","2026-11-13","2026-11-13",19,"CL:1001433","epithelial cell of exocrine pancreas","CL:1001433","epithelial cell of exocrine pancreas","active",NA
+"activated_stellate","activated stellate","ols","2026-11-13","2026-11-13",1,"CL:0002410","pancreatic stellate cell","CL:0002410","pancreatic stellate cell","active",NA
+"activated_stellate","activated stellate","ols","2026-11-13","2026-11-13",2,"CL:0010010","cerebellar stellate cell","CL:0010010","cerebellar stellate cell","active",NA
+"activated_stellate","activated stellate","ols","2026-11-13","2026-11-13",3,"CL:0000632","hepatic stellate cell","CL:0000632","hepatic stellate cell","active",NA
+"activated_stellate","activated stellate","ols","2026-11-13","2026-11-13",4,"CL:0000122","stellate neuron","CL:0000122","stellate neuron","active",NA
+"activated_stellate","activated stellate","ols","2026-11-13","2026-11-13",5,"CL:0020067","entorhinal cortex layer II stellate cell","CL:0020067","entorhinal cortex layer II stellate cell","active",NA
+"activated_stellate","activated stellate","ols","2026-11-13","2026-11-13",6,"CL:0000388","tendon cell","CL:0000388","tendon cell","active",NA
+"activated_stellate","activated stellate","ols","2026-11-13","2026-11-13",7,"CL:0002088","interstitial cell of Cajal","CL:0002088","interstitial cell of Cajal","active",NA
+"activated_stellate","activated stellate","ols","2026-11-13","2026-11-13",8,"CL:0020066","myoepithelial cell of salivary gland","CL:0020066","myoepithelial cell of salivary gland","active",NA
+"activated_stellate","activated stellate","ols","2026-11-13","2026-11-13",9,"CL:0000091","Kupffer cell","CL:0000091","Kupffer cell","active",NA
+"alpha","alpha","ols","2026-11-13","2026-11-13",1,"CL:0000789","alpha-beta T cell","CL:0000789","alpha-beta T cell","active",NA
+"alpha","alpha","ols","2026-11-13","2026-11-13",2,"CL:0000797","alpha-beta intraepithelial T cell","CL:0000797","alpha-beta intraepithelial T cell","active",NA
+"alpha","alpha","ols","2026-11-13","2026-11-13",3,"CL:0000915","CD8-alpha-alpha-positive, alpha-beta intraepithelial T cell","CL:0000915","CD8-alpha-alpha-positive, alpha-beta intraepithelial T cell","active",NA
+"alpha","alpha","ols","2026-11-13","2026-11-13",4,"CL:0000904","central memory CD4-positive, alpha-beta T cell","CL:0000904","central memory CD4-positive, alpha-beta T cell","active",NA
+"alpha","alpha","ols","2026-11-13","2026-11-13",5,"CL:0000905","effector memory CD4-positive, alpha-beta T cell","CL:0000905","effector memory CD4-positive, alpha-beta T cell","active",NA
+"alpha","alpha","ols","2026-11-13","2026-11-13",6,"CL:0000907","central memory CD8-positive, alpha-beta T cell","CL:0000907","central memory CD8-positive, alpha-beta T cell","active",NA
+"alpha","alpha","ols","2026-11-13","2026-11-13",7,"CL:0000913","effector memory CD8-positive, alpha-beta T cell","CL:0000913","effector memory CD8-positive, alpha-beta T cell","active",NA
+"alpha","alpha","ols","2026-11-13","2026-11-13",8,"CL:0000790","immature alpha-beta T cell","CL:0000790","immature alpha-beta T cell","active",NA
+"alpha","alpha","ols","2026-11-13","2026-11-13",9,"CL:0000792","CD4-positive, CD25-positive, alpha-beta regulatory T cell","CL:0000792","CD4-positive, CD25-positive, alpha-beta regulatory T cell","active",NA
+"alpha","alpha","ols","2026-11-13","2026-11-13",10,"CL:0000811","CD8-positive, alpha-beta thymocyte","CL:0000811","CD8-positive, alpha-beta thymocyte","active",NA
+"alpha","alpha","ols","2026-11-13","2026-11-13",11,"CL:0000796","CD8-alpha-beta-positive, alpha-beta intraepithelial T cell","CL:0000796","CD8-alpha-beta-positive, alpha-beta intraepithelial T cell","active",NA
+"alpha","alpha","ols","2026-11-13","2026-11-13",12,"CL:0000791","mature alpha-beta T cell","CL:0000791","mature alpha-beta T cell","active",NA
+"alpha","alpha","ols","2026-11-13","2026-11-13",13,"CL:0000794","CD8-positive, alpha-beta cytotoxic T cell","CL:0000794","CD8-positive, alpha-beta cytotoxic T cell","active",NA
+"alpha","alpha","ols","2026-11-13","2026-11-13",14,"CL:0000810","CD4-positive, alpha-beta thymocyte","CL:0000810","CD4-positive, alpha-beta thymocyte","active",NA
+"alpha","alpha","ols","2026-11-13","2026-11-13",15,"CL:0000802","CD8-alpha alpha positive, gamma-delta intraepithelial T cell","CL:0000802","CD8-alpha alpha positive, gamma-delta intraepithelial T cell","active",NA
+"alpha","alpha","ols","2026-11-13","2026-11-13",16,"CL:0000625","CD8-positive, alpha-beta T cell","CL:0000625","CD8-positive, alpha-beta T cell","active",NA
+"alpha","alpha","ols","2026-11-13","2026-11-13",17,"CL:0000795","CD8-positive, alpha-beta regulatory T cell","CL:0000795","CD8-positive, alpha-beta regulatory T cell","active",NA
+"alpha","alpha","ols","2026-11-13","2026-11-13",18,"CL:0000624","CD4-positive, alpha-beta T cell","CL:0000624","CD4-positive, alpha-beta T cell","active",NA
+"alpha","alpha","ols","2026-11-13","2026-11-13",19,"CL:0001041","CD8-positive, CXCR3-positive, alpha-beta regulatory T cell","CL:0001041","CD8-positive, CXCR3-positive, alpha-beta regulatory T cell","active",NA
+"alpha","alpha","ols","2026-11-13","2026-11-13",20,"CL:0000793","CD4-positive, alpha-beta intraepithelial T cell","CL:0000793","CD4-positive, alpha-beta intraepithelial T cell","active",NA
+"beta","beta","ols","2026-11-13","2026-11-13",1,"CL:0000796","CD8-alpha-beta-positive, alpha-beta intraepithelial T cell","CL:0000796","CD8-alpha-beta-positive, alpha-beta intraepithelial T cell","active",NA
+"beta","beta","ols","2026-11-13","2026-11-13",2,"CL:0000790","immature alpha-beta T cell","CL:0000790","immature alpha-beta T cell","active",NA
+"beta","beta","ols","2026-11-13","2026-11-13",3,"CL:0000904","central memory CD4-positive, alpha-beta T cell","CL:0000904","central memory CD4-positive, alpha-beta T cell","active",NA
+"beta","beta","ols","2026-11-13","2026-11-13",4,"CL:0000905","effector memory CD4-positive, alpha-beta T cell","CL:0000905","effector memory CD4-positive, alpha-beta T cell","active",NA
+"beta","beta","ols","2026-11-13","2026-11-13",5,"CL:0000907","central memory CD8-positive, alpha-beta T cell","CL:0000907","central memory CD8-positive, alpha-beta T cell","active",NA
+"beta","beta","ols","2026-11-13","2026-11-13",6,"CL:0000913","effector memory CD8-positive, alpha-beta T cell","CL:0000913","effector memory CD8-positive, alpha-beta T cell","active",NA
+"beta","beta","ols","2026-11-13","2026-11-13",7,"CL:0000792","CD4-positive, CD25-positive, alpha-beta regulatory T cell","CL:0000792","CD4-positive, CD25-positive, alpha-beta regulatory T cell","active",NA
+"beta","beta","ols","2026-11-13","2026-11-13",8,"CL:0000811","CD8-positive, alpha-beta thymocyte","CL:0000811","CD8-positive, alpha-beta thymocyte","active",NA
+"beta","beta","ols","2026-11-13","2026-11-13",9,"CL:0000791","mature alpha-beta T cell","CL:0000791","mature alpha-beta T cell","active",NA
+"beta","beta","ols","2026-11-13","2026-11-13",10,"CL:0000794","CD8-positive, alpha-beta cytotoxic T cell","CL:0000794","CD8-positive, alpha-beta cytotoxic T cell","active",NA
+"beta","beta","ols","2026-11-13","2026-11-13",11,"CL:0000810","CD4-positive, alpha-beta thymocyte","CL:0000810","CD4-positive, alpha-beta thymocyte","active",NA
+"beta","beta","ols","2026-11-13","2026-11-13",12,"CL:0000625","CD8-positive, alpha-beta T cell","CL:0000625","CD8-positive, alpha-beta T cell","active",NA
+"beta","beta","ols","2026-11-13","2026-11-13",13,"CL:0000795","CD8-positive, alpha-beta regulatory T cell","CL:0000795","CD8-positive, alpha-beta regulatory T cell","active",NA
+"beta","beta","ols","2026-11-13","2026-11-13",14,"CL:0000915","CD8-alpha-alpha-positive, alpha-beta intraepithelial T cell","CL:0000915","CD8-alpha-alpha-positive, alpha-beta intraepithelial T cell","active",NA
+"beta","beta","ols","2026-11-13","2026-11-13",15,"CL:4030005","kidney collecting duct beta-intercalated cell","CL:4030005","kidney collecting duct beta-intercalated cell","active",NA
+"beta","beta","ols","2026-11-13","2026-11-13",16,"CL:0000624","CD4-positive, alpha-beta T cell","CL:0000624","CD4-positive, alpha-beta T cell","active",NA
+"beta","beta","ols","2026-11-13","2026-11-13",17,"CL:0000919","CD8-positive, CD25-positive, alpha-beta regulatory T cell","CL:0000919","CD8-positive, CD25-positive, alpha-beta regulatory T cell","active",NA
+"beta","beta","ols","2026-11-13","2026-11-13",18,"CL:0001041","CD8-positive, CXCR3-positive, alpha-beta regulatory T cell","CL:0001041","CD8-positive, CXCR3-positive, alpha-beta regulatory T cell","active",NA
+"beta","beta","ols","2026-11-13","2026-11-13",19,"CL:0000789","alpha-beta T cell","CL:0000789","alpha-beta T cell","active",NA
+"beta","beta","ols","2026-11-13","2026-11-13",20,"CL:0000793","CD4-positive, alpha-beta intraepithelial T cell","CL:0000793","CD4-positive, alpha-beta intraepithelial T cell","active",NA
+"delta","delta","ols","2026-11-13","2026-11-13",1,"CL:0000802","CD8-alpha alpha positive, gamma-delta intraepithelial T cell","CL:0000802","CD8-alpha alpha positive, gamma-delta intraepithelial T cell","active",NA
+"delta","delta","ols","2026-11-13","2026-11-13",2,"CL:0000798","gamma-delta T cell","CL:0000798","gamma-delta T cell","active",NA
+"delta","delta","ols","2026-11-13","2026-11-13",3,"CL:0000801","gamma-delta intraepithelial T cell","CL:0000801","gamma-delta intraepithelial T cell","active",NA
+"delta","delta","ols","2026-11-13","2026-11-13",4,"CL:0000799","immature gamma-delta T cell","CL:0000799","immature gamma-delta T cell","active",NA
+"delta","delta","ols","2026-11-13","2026-11-13",5,"CL:0000800","mature gamma-delta T cell","CL:0000800","mature gamma-delta T cell","active",NA
+"delta","delta","ols","2026-11-13","2026-11-13",6,"CL:0000803","CD4-negative CD8-negative gamma-delta intraepithelial T cell","CL:0000803","CD4-negative CD8-negative gamma-delta intraepithelial T cell","active",NA
+"delta","delta","ols","2026-11-13","2026-11-13",7,"CL:0000963","Bm3-delta B cell","CL:0000963","Bm3-delta B cell","active",NA
+"delta","delta","ols","2026-11-13","2026-11-13",8,"CL:0020001","V1delta gamma-delta T cell","CL:0020001","V1delta gamma-delta T cell","active",NA
+"delta","delta","ols","2026-11-13","2026-11-13",9,"CL:4033072","cycling gamma-delta T cell","CL:4033072","cycling gamma-delta T cell","active",NA
+"delta","delta","ols","2026-11-13","2026-11-13",10,"CL:0002124","CD27-positive gamma-delta T cell","CL:0002124","CD27-positive gamma-delta T cell","active",NA
+"delta","delta","ols","2026-11-13","2026-11-13",11,"CL:0002125","CD27-negative gamma-delta T cell","CL:0002125","CD27-negative gamma-delta T cell","active",NA
+"delta","delta","ols","2026-11-13","2026-11-13",12,"CL:0002126","CD25-positive, CD27-positive immature gamma-delta T cell","CL:0002126","CD25-positive, CD27-positive immature gamma-delta T cell","active",NA
+"delta","delta","ols","2026-11-13","2026-11-13",13,"CL:0002405","gamma-delta thymocyte","CL:0002405","gamma-delta thymocyte","active",NA
+"delta","delta","ols","2026-11-13","2026-11-13",14,"CL:0002513","Vgamma5-positive CD8-alpha alpha positive gamma-delta intraepithelial T cell","CL:0002513","Vgamma5-positive CD8-alpha alpha positive gamma-delta intraepithelial T cell","active",NA
+"delta","delta","ols","2026-11-13","2026-11-13",15,"CL:0002514","Vgamma5-negative CD8-alpha alpha positive gamma-delta intraepithelial T cell","CL:0002514","Vgamma5-negative CD8-alpha alpha positive gamma-delta intraepithelial T cell","active",NA
+"delta","delta","ols","2026-11-13","2026-11-13",16,"CL:0000173","pancreatic D cell","CL:0000173","pancreatic D cell","active",NA
+"delta","delta","ols","2026-11-13","2026-11-13",17,"CL:0000437","gonadtroph","CL:0000437","gonadtroph","active",NA
+"delta","delta","ols","2026-11-13","2026-11-13",18,"CL:0002265","type D cell of colon","CL:0002265","type D cell of colon","active",NA
+"delta","delta","ols","2026-11-13","2026-11-13",19,"CL:0002266","type D cell of small intestine","CL:0002266","type D cell of small intestine","active",NA
+"delta","delta","ols","2026-11-13","2026-11-13",20,"CL:0002267","type D cell of stomach","CL:0002267","type D cell of stomach","active",NA
+"ductal","ductal","ols","2026-11-13","2026-11-13",1,"CL:0002079","pancreatic ductal cell","CL:0002079","pancreatic ductal cell","active",NA
+"ductal","ductal","ols","2026-11-13","2026-11-13",2,"CL:0002661","luminal cell of lactiferous terminal ductal lobular unit","CL:0002661","luminal cell of lactiferous terminal ductal lobular unit","active",NA
+"ductal","ductal","ols","2026-11-13","2026-11-13",3,"CL:0020061","periductal fibroblast of salivary gland","CL:0020061","periductal fibroblast of salivary gland","active",NA
+"ductal","ductal","ols","2026-11-13","2026-11-13",4,"CL:0020060","basal duct cell of salivary gland","CL:0020060","basal duct cell of salivary gland","active",NA
+"ductal","ductal","ols","2026-11-13","2026-11-13",5,"CL:0002326","luminal epithelial cell of mammary gland","CL:0002326","luminal epithelial cell of mammary gland","active",NA
+"ductal","ductal","ols","2026-11-13","2026-11-13",6,"CL:0020066","myoepithelial cell of salivary gland","CL:0020066","myoepithelial cell of salivary gland","active",NA
+"ductal","ductal","ols","2026-11-13","2026-11-13",7,"CL:0002232","epithelial cell of prostatic duct","CL:0002232","epithelial cell of prostatic duct","active",NA
+"ductal","ductal","ols","2026-11-13","2026-11-13",8,"CL:0002327","mammary gland epithelial cell","CL:0002327","mammary gland epithelial cell","active",NA
+"ductal","ductal","ols","2026-11-13","2026-11-13",9,"CL:0020065","ionocyte of salivary gland","CL:0020065","ionocyte of salivary gland","active",NA
+"ductal","ductal","ols","2026-11-13","2026-11-13",10,"CL:4052035","tuft cell of pancreatic duct","CL:4052035","tuft cell of pancreatic duct","active",NA
+"ductal","ductal","ols","2026-11-13","2026-11-13",11,"CL:0002324","basal-myoepithelial cell of mammary gland","CL:0002324","basal-myoepithelial cell of mammary gland","active",NA
+"ductal","ductal","ols","2026-11-13","2026-11-13",12,"CL:0002503","adventitial cell","CL:0002503","adventitial cell","active",NA
+"ductal","ductal","ols","2026-11-13","2026-11-13",13,"CL:0002555","fibroblast of mammary gland","CL:0002555","fibroblast of mammary gland","active",NA
+"ductal","ductal","ols","2026-11-13","2026-11-13",14,"CL:0009013","fetal hepatobiliary progenitor cell","CL:0009013","fetal hepatobiliary progenitor cell","active",NA
+"ductal","ductal","ols","2026-11-13","2026-11-13",15,"CL:0020063","tuft cell of parotid gland","CL:0020063","tuft cell of parotid gland","active",NA
+"ductal","ductal","ols","2026-11-13","2026-11-13",16,"CL:0020064","tuft cell of sublingual gland","CL:0020064","tuft cell of sublingual gland","active",NA
+"ductal","ductal","ols","2026-11-13","2026-11-13",17,"CL:1001433","epithelial cell of exocrine pancreas","CL:1001433","epithelial cell of exocrine pancreas","active",NA
+"ductal","ductal","ols","2026-11-13","2026-11-13",18,"CL:2000021","sebaceous gland cell","CL:2000021","sebaceous gland cell","active",NA
+"ductal","ductal","ols","2026-11-13","2026-11-13",19,"CL:4033058","luminal hormone-sensing cell of mammary gland","CL:4033058","luminal hormone-sensing cell of mammary gland","active",NA
+"ductal","ductal","ols","2026-11-13","2026-11-13",20,"CL:4052069","excretory duct cell of salivary gland","CL:4052069","excretory duct cell of salivary gland","active",NA
+"endothelial","endothelial","ols","2026-11-13","2026-11-13",1,"CL:0002139","endothelial cell of vascular tree","CL:0002139","endothelial cell of vascular tree","active",NA
+"endothelial","endothelial","ols","2026-11-13","2026-11-13",2,"CL:0000115","endothelial cell","CL:0000115","endothelial cell","active",NA
+"endothelial","endothelial","ols","2026-11-13","2026-11-13",3,"CL:0002671","endothelial stalk cell","CL:0002671","endothelial stalk cell","active",NA
+"endothelial","endothelial","ols","2026-11-13","2026-11-13",4,"CL:0002138","endothelial cell of lymphatic vessel","CL:0002138","endothelial cell of lymphatic vessel","active",NA
+"endothelial","endothelial","ols","2026-11-13","2026-11-13",5,"CL:1000413","endothelial cell of artery","CL:1000413","endothelial cell of artery","active",NA
+"endothelial","endothelial","ols","2026-11-13","2026-11-13",6,"CL:1000398","endothelial cell of hepatic sinusoid","CL:1000398","endothelial cell of hepatic sinusoid","active",NA
+"endothelial","endothelial","ols","2026-11-13","2026-11-13",7,"CL:0002652","endothelial cell of high endothelial venule","CL:0002652","endothelial cell of high endothelial venule","active",NA
+"endothelial","endothelial","ols","2026-11-13","2026-11-13",8,"CL:0009095","endothelial cell of uterus","CL:0009095","endothelial cell of uterus","active",NA
+"endothelial","endothelial","ols","2026-11-13","2026-11-13",9,"CL:0002262","endothelial cell of sinusoid","CL:0002262","endothelial cell of sinusoid","active",NA
+"endothelial","endothelial","ols","2026-11-13","2026-11-13",10,"CL:0000704","endothelial tip cell","CL:0000704","endothelial tip cell","active",NA
+"endothelial","endothelial","ols","2026-11-13","2026-11-13",11,"CL:0000071","blood vessel endothelial cell","CL:0000071","blood vessel endothelial cell","active",NA
+"endothelial","endothelial","ols","2026-11-13","2026-11-13",12,"CL:1001602","cerebral cortex endothelial cell","CL:1001602","cerebral cortex endothelial cell","active",NA
+"endothelial","endothelial","ols","2026-11-13","2026-11-13",13,"CL:0002543","vein endothelial cell","CL:0002543","vein endothelial cell","active",NA
+"endothelial","endothelial","ols","2026-11-13","2026-11-13",14,"CL:0000132","corneal endothelial cell","CL:0000132","corneal endothelial cell","active",NA
+"endothelial","endothelial","ols","2026-11-13","2026-11-13",15,"CL:2000041","dermis microvascular lymphatic vessel endothelial cell","CL:2000041","dermis microvascular lymphatic vessel endothelial cell","active",NA
+"endothelial","endothelial","ols","2026-11-13","2026-11-13",16,"CL:0010006","cardiac blood vessel endothelial cell","CL:0010006","cardiac blood vessel endothelial cell","active",NA
+"endothelial","endothelial","ols","2026-11-13","2026-11-13",17,"CL:1000892","kidney capillary endothelial cell","CL:1000892","kidney capillary endothelial cell","active",NA
+"endothelial","endothelial","ols","2026-11-13","2026-11-13",18,"CL:1001005","glomerular capillary endothelial cell","CL:1001005","glomerular capillary endothelial cell","active",NA
+"endothelial","endothelial","ols","2026-11-13","2026-11-13",19,"CL:4030033","valve endothelial cell","CL:4030033","valve endothelial cell","active",NA
+"endothelial","endothelial","ols","2026-11-13","2026-11-13",20,"CL:0000131","gut endothelial cell","CL:0000131","gut endothelial cell","active",NA
+"epsilon","epsilon","ols","2026-11-13","2026-11-13",1,"CL:0005019","pancreatic epsilon cell","CL:0005019","pancreatic epsilon cell","active",NA
+"epsilon","epsilon","ols","2026-11-13","2026-11-13",2,"CL:0002029","Fc-epsilon RIalpha-low mast cell progenitor","CL:0002029","Fc-epsilon RIalpha-low mast cell progenitor","active",NA
+"epsilon","epsilon","ols","2026-11-13","2026-11-13",3,"CL:0002030","Fc-epsilon RIalpha-high basophil progenitor cell","CL:0002030","Fc-epsilon RIalpha-high basophil progenitor cell","active",NA
+"epsilon","epsilon","ols","2026-11-13","2026-11-13",4,"CL:0002311","mammotroph","CL:0002311","mammotroph","active",NA
+"epsilon","epsilon","ols","2026-11-13","2026-11-13",5,"CL:0000611","eosinophil progenitor cell","CL:0000611","eosinophil progenitor cell","active",NA
+"epsilon","epsilon","ols","2026-11-13","2026-11-13",6,"CL:0002356","primitive reticulocyte","CL:0002356","primitive reticulocyte","active",NA
+"epsilon","epsilon","ols","2026-11-13","2026-11-13",7,"CL:0003025","retinal ganglion cell C3","CL:0003025","retinal ganglion cell C3","active",NA
+"epsilon","epsilon","ols","2026-11-13","2026-11-13",8,"CL:0000037","hematopoietic stem cell","CL:0000037","hematopoietic stem cell","active",NA
+"gamma","gamma","ols","2026-11-13","2026-11-13",1,"CL:0000798","gamma-delta T cell","CL:0000798","gamma-delta T cell","active",NA
+"gamma","gamma","ols","2026-11-13","2026-11-13",2,"CL:0000801","gamma-delta intraepithelial T cell","CL:0000801","gamma-delta intraepithelial T cell","active",NA
+"gamma","gamma","ols","2026-11-13","2026-11-13",3,"CL:0002405","gamma-delta thymocyte","CL:0002405","gamma-delta thymocyte","active",NA
+"gamma","gamma","ols","2026-11-13","2026-11-13",4,"CL:0008037","gamma motor neuron","CL:0008037","gamma motor neuron","active",NA
+"gamma","gamma","ols","2026-11-13","2026-11-13",5,"CL:0000802","CD8-alpha alpha positive, gamma-delta intraepithelial T cell","CL:0000802","CD8-alpha alpha positive, gamma-delta intraepithelial T cell","active",NA
+"gamma","gamma","ols","2026-11-13","2026-11-13",6,"CL:0000799","immature gamma-delta T cell","CL:0000799","immature gamma-delta T cell","active",NA
+"gamma","gamma","ols","2026-11-13","2026-11-13",7,"CL:0000800","mature gamma-delta T cell","CL:0000800","mature gamma-delta T cell","active",NA
+"gamma","gamma","ols","2026-11-13","2026-11-13",8,"CL:0000803","CD4-negative CD8-negative gamma-delta intraepithelial T cell","CL:0000803","CD4-negative CD8-negative gamma-delta intraepithelial T cell","active",NA
+"gamma","gamma","ols","2026-11-13","2026-11-13",9,"CL:0002124","CD27-positive gamma-delta T cell","CL:0002124","CD27-positive gamma-delta T cell","active",NA
+"gamma","gamma","ols","2026-11-13","2026-11-13",10,"CL:0020001","V1delta gamma-delta T cell","CL:0020001","V1delta gamma-delta T cell","active",NA
+"gamma","gamma","ols","2026-11-13","2026-11-13",11,"CL:0000926","CD4-positive type I NK T cell secreting interferon-gamma","CL:0000926","CD4-positive type I NK T cell secreting interferon-gamma","active",NA
+"gamma","gamma","ols","2026-11-13","2026-11-13",12,"CL:0000929","CD4-negative, CD8-negative type I NK T cell secreting interferon-gamma","CL:0000929","CD4-negative, CD8-negative type I NK T cell secreting interferon-gamma","active",NA
+"gamma","gamma","ols","2026-11-13","2026-11-13",13,"CL:0000932","type II NK T cell secreting interferon-gamma","CL:0000932","type II NK T cell secreting interferon-gamma","active",NA
+"gamma","gamma","ols","2026-11-13","2026-11-13",14,"CL:4033072","cycling gamma-delta T cell","CL:4033072","cycling gamma-delta T cell","active",NA
+"gamma","gamma","ols","2026-11-13","2026-11-13",15,"CL:0002125","CD27-negative gamma-delta T cell","CL:0002125","CD27-negative gamma-delta T cell","active",NA
+"gamma","gamma","ols","2026-11-13","2026-11-13",16,"CL:0002126","CD25-positive, CD27-positive immature gamma-delta T cell","CL:0002126","CD25-positive, CD27-positive immature gamma-delta T cell","active",NA
+"gamma","gamma","ols","2026-11-13","2026-11-13",17,"CL:0002513","Vgamma5-positive CD8-alpha alpha positive gamma-delta intraepithelial T cell","CL:0002513","Vgamma5-positive CD8-alpha alpha positive gamma-delta intraepithelial T cell","active",NA
+"gamma","gamma","ols","2026-11-13","2026-11-13",18,"CL:0002514","Vgamma5-negative CD8-alpha alpha positive gamma-delta intraepithelial T cell","CL:0002514","Vgamma5-negative CD8-alpha alpha positive gamma-delta intraepithelial T cell","active",NA
+"gamma","gamma","ols","2026-11-13","2026-11-13",19,"CL:4023020","dynamic gamma motor neuron","CL:4023020","dynamic gamma motor neuron","active",NA
+"gamma","gamma","ols","2026-11-13","2026-11-13",20,"CL:1001474","medium spiny neuron","CL:1001474","medium spiny neuron","active",NA
+"macrophage","macrophage","ols","2026-11-13","2026-11-13",1,"CL:0000235","macrophage","CL:0000235","macrophage","active",NA
+"macrophage","macrophage","ols","2026-11-13","2026-11-13",2,"CL:0009047","macrophage of medullary sinus of lymph node","CL:0009047","macrophage of medullary sinus of lymph node","active",NA
+"macrophage","macrophage","ols","2026-11-13","2026-11-13",3,"CL:0000861","elicited macrophage","CL:0000861","elicited macrophage","active",NA
+"macrophage","macrophage","ols","2026-11-13","2026-11-13",4,"CL:0000863","M1 macrophage","CL:0000863","M1 macrophage","active",NA
+"macrophage","macrophage","ols","2026-11-13","2026-11-13",5,"CL:0000890","M2 macrophage","CL:0000890","M2 macrophage","active",NA
+"macrophage","macrophage","ols","2026-11-13","2026-11-13",6,"CL:0000864","tissue-resident macrophage","CL:0000864","tissue-resident macrophage","active",NA
+"macrophage","macrophage","ols","2026-11-13","2026-11-13",7,"CL:0009038","colon macrophage","CL:0009038","colon macrophage","active",NA
+"macrophage","macrophage","ols","2026-11-13","2026-11-13",8,"CL:1001603","lung macrophage","CL:1001603","lung macrophage","active",NA
+"macrophage","macrophage","ols","2026-11-13","2026-11-13",9,"CL:0000878","central nervous system macrophage","CL:0000878","central nervous system macrophage","active",NA
+"macrophage","macrophage","ols","2026-11-13","2026-11-13",10,"CL:0000583","alveolar macrophage","CL:0000583","alveolar macrophage","active",NA
+"macrophage","macrophage","ols","2026-11-13","2026-11-13",11,"CL:0020017","M0 macrophage","CL:0020017","M0 macrophage","active",NA
+"macrophage","macrophage","ols","2026-11-13","2026-11-13",12,"CL:0020080","iron-recycling macrophage","CL:0020080","iron-recycling macrophage","active",NA
+"macrophage","macrophage","ols","2026-11-13","2026-11-13",13,"CL:1000698","kidney resident macrophage","CL:1000698","kidney resident macrophage","active",NA
+"macrophage","macrophage","ols","2026-11-13","2026-11-13",14,"CL:0000865","gastrointestinal tract (lamina propria) macrophage","CL:0000865","gastrointestinal tract (lamina propria) macrophage","active",NA
+"macrophage","macrophage","ols","2026-11-13","2026-11-13",15,"CL:0000879","meningeal macrophage","CL:0000879","meningeal macrophage","active",NA
+"macrophage","macrophage","ols","2026-11-13","2026-11-13",16,"CL:0009036","appendix macrophage","CL:0009036","appendix macrophage","active",NA
+"macrophage","macrophage","ols","2026-11-13","2026-11-13",17,"CL:4033088","decidual resident macrophage","CL:4033088","decidual resident macrophage","active",NA
+"macrophage","macrophage","ols","2026-11-13","2026-11-13",18,"CL:4033042","metallothionein-positive alveolar macrophage","CL:4033042","metallothionein-positive alveolar macrophage","active",NA
+"macrophage","macrophage","ols","2026-11-13","2026-11-13",19,"CL:0009007","gastrointestinal tract (lamina propria) macrophage of small intestine","CL:0009007","gastrointestinal tract (lamina propria) macrophage of small intestine","active",NA
+"macrophage","macrophage","ols","2026-11-13","2026-11-13",20,"CL:0009008","gastrointestinal tract (lamina propria) macrophage of large intestine","CL:0009008","gastrointestinal tract (lamina propria) macrophage of large intestine","active",NA
+"mast","mast","ols","2026-11-13","2026-11-13",1,"CL:0000097","mast cell","CL:0000097","mast cell","active",NA
+"mast","mast","ols","2026-11-13","2026-11-13",2,"CL:0000831","mast cell progenitor","CL:0000831","mast cell progenitor","active",NA
+"mast","mast","ols","2026-11-13","2026-11-13",3,"CL:0011023","CD25+ mast cell","CL:0011023","CD25+ mast cell","active",NA
+"mast","mast","ols","2026-11-13","2026-11-13",4,"CL:0000484","connective tissue type mast cell","CL:0000484","connective tissue type mast cell","active",NA
+"mast","mast","ols","2026-11-13","2026-11-13",5,"CL:0000485","mucosal type mast cell","CL:0000485","mucosal type mast cell","active",NA
+"mast","mast","ols","2026-11-13","2026-11-13",6,"CL:0002028","basophil mast progenitor cell","CL:0002028","basophil mast progenitor cell","active",NA
+"mast","mast","ols","2026-11-13","2026-11-13",7,"CL:0002029","Fc-epsilon RIalpha-low mast cell progenitor","CL:0002029","Fc-epsilon RIalpha-low mast cell progenitor","active",NA
+"mast","mast","ols","2026-11-13","2026-11-13",8,"CL:0002044","Kit-positive, integrin beta7-high basophil mast progenitor cell","CL:0002044","Kit-positive, integrin beta7-high basophil mast progenitor cell","active",NA
+"mast","mast","ols","2026-11-13","2026-11-13",9,"CL:0000546","T-helper 2 cell","CL:0000546","T-helper 2 cell","active",NA
+"mast","mast","ols","2026-11-13","2026-11-13",10,"CL:0000611","eosinophil progenitor cell","CL:0000611","eosinophil progenitor cell","active",NA
+"mast","mast","ols","2026-11-13","2026-11-13",11,"CL:0000613","basophil progenitor cell","CL:0000613","basophil progenitor cell","active",NA
+"mast","mast","ols","2026-11-13","2026-11-13",12,"CL:0000763","myeloid cell","CL:0000763","myeloid cell","active",NA
+"mast","mast","ols","2026-11-13","2026-11-13",13,"CL:0000766","myeloid leukocyte","CL:0000766","myeloid leukocyte","active",NA
+"mast","mast","ols","2026-11-13","2026-11-13",14,"CL:0000915","CD8-alpha-alpha-positive, alpha-beta intraepithelial T cell","CL:0000915","CD8-alpha-alpha-positive, alpha-beta intraepithelial T cell","active",NA
+"mast","mast","ols","2026-11-13","2026-11-13",15,"CL:0002191","granulocytopoietic cell","CL:0002191","granulocytopoietic cell","active",NA
+"mast","mast","ols","2026-11-13","2026-11-13",16,"CL:0002623","acinar cell of salivary gland","CL:0002623","acinar cell of salivary gland","active",NA
+"mast","mast","ols","2026-11-13","2026-11-13",17,"CL:0002673","tongue muscle cell","CL:0002673","tongue muscle cell","active",NA
+"quiescent_stellate","quiescent stellate","ols","2026-11-13","2026-11-13",1,"CL:0002410","pancreatic stellate cell","CL:0002410","pancreatic stellate cell","active",NA
+"schwann","schwann","ols","2026-11-13","2026-11-13",1,"CL:0002375","Schwann cell precursor","CL:0002375","Schwann cell precursor","active",NA
+"schwann","schwann","ols","2026-11-13","2026-11-13",2,"CL:0002573","Schwann cell","CL:0002573","Schwann cell","active",NA
+"schwann","schwann","ols","2026-11-13","2026-11-13",3,"CL:0002377","immature Schwann cell","CL:0002377","immature Schwann cell","active",NA
+"schwann","schwann","ols","2026-11-13","2026-11-13",4,"CL:0000692","terminal Schwann cell","CL:0000692","terminal Schwann cell","active",NA
+"schwann","schwann","ols","2026-11-13","2026-11-13",5,"CL:0002376","non-myelinating Schwann cell","CL:0002376","non-myelinating Schwann cell","active",NA
+"schwann","schwann","ols","2026-11-13","2026-11-13",6,"CL:0000218","myelinating Schwann cell","CL:0000218","myelinating Schwann cell","active",NA
+"schwann","schwann","ols","2026-11-13","2026-11-13",7,"CL:4023154","myelinating glial cell","CL:4023154","myelinating glial cell","active",NA
+"pancreatic acinar","pancreatic acinar","ols","2026-11-13","2026-11-13",1,"CL:0002064","pancreatic acinar cell","CL:0002064","pancreatic acinar cell","active",NA
+"pancreatic acinar","pancreatic acinar","ols","2026-11-13","2026-11-13",2,"CL:1001599","pancreas exocrine glandular cell","CL:1001599","pancreas exocrine glandular cell","active",NA
+"pancreatic acinar","pancreatic acinar","ols","2026-11-13","2026-11-13",3,"CL:0002080","pancreatic centro-acinar cell","CL:0002080","pancreatic centro-acinar cell","active",NA
+"pancreatic acinar","pancreatic acinar","ols","2026-11-13","2026-11-13",4,"CL:1001433","epithelial cell of exocrine pancreas","CL:1001433","epithelial cell of exocrine pancreas","active",NA
+"pancreatic acinar","pancreatic acinar","ols","2026-11-13","2026-11-13",5,"CL:4052035","tuft cell of pancreatic duct","CL:4052035","tuft cell of pancreatic duct","active",NA
+"pancreatic acinar","pancreatic acinar","ols","2026-11-13","2026-11-13",6,"CL:0002079","pancreatic ductal cell","CL:0002079","pancreatic ductal cell","active",NA
+"pancreatic acinar","pancreatic acinar","ols","2026-11-13","2026-11-13",7,"CL:0000622","acinar cell","CL:0000622","acinar cell","active",NA
+"pancreatic alpha","pancreatic alpha","ols","2026-11-13","2026-11-13",1,"CL:0000171","pancreatic A cell","CL:0000171","pancreatic A cell","active",NA
+"pancreatic alpha","pancreatic alpha","ols","2026-11-13","2026-11-13",2,"CL:0002351","progenitor cell of endocrine pancreas","CL:0002351","progenitor cell of endocrine pancreas","active",NA
+"pancreatic alpha","pancreatic alpha","ols","2026-11-13","2026-11-13",3,"CL:0002067","type A enteroendocrine cell","CL:0002067","type A enteroendocrine cell","active",NA
+"pancreatic beta","pancreatic beta","ols","2026-11-13","2026-11-13",1,"CL:0000169","type B pancreatic cell","CL:0000169","type B pancreatic cell","active",NA
+"pancreatic beta","pancreatic beta","ols","2026-11-13","2026-11-13",2,"CL:0000171","pancreatic A cell","CL:0000171","pancreatic A cell","active",NA
+"pancreatic beta","pancreatic beta","ols","2026-11-13","2026-11-13",3,"CL:0002067","type A enteroendocrine cell","CL:0002067","type A enteroendocrine cell","active",NA
+"pancreatic beta","pancreatic beta","ols","2026-11-13","2026-11-13",4,"CL:0002351","progenitor cell of endocrine pancreas","CL:0002351","progenitor cell of endocrine pancreas","active",NA
+"pancreatic beta","pancreatic beta","ols","2026-11-13","2026-11-13",5,"CL:0000502","type D enteroendocrine cell","CL:0000502","type D enteroendocrine cell","active",NA
+"pancreatic delta","pancreatic delta","ols","2026-11-13","2026-11-13",1,"CL:0000173","pancreatic D cell","CL:0000173","pancreatic D cell","active",NA
+"pancreatic delta","pancreatic delta","ols","2026-11-13","2026-11-13",2,"CL:0002351","progenitor cell of endocrine pancreas","CL:0002351","progenitor cell of endocrine pancreas","active",NA
+"pancreatic delta","pancreatic delta","ols","2026-11-13","2026-11-13",3,"CL:0000502","type D enteroendocrine cell","CL:0000502","type D enteroendocrine cell","active",NA
+"pancreatic gamma","pancreatic gamma","ols","2026-11-13","2026-11-13",1,"CL:0002275","pancreatic PP cell","CL:0002275","pancreatic PP cell","active",NA
+"pancreatic gamma","pancreatic gamma","ols","2026-11-13","2026-11-13",2,"CL:0000696","PP cell","CL:0000696","PP cell","active",NA

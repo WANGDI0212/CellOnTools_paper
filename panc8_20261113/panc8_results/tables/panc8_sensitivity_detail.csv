@@ -1,0 +1,339 @@
+"top_n","background","seurat_label","n_cells","cl_id","cl_term","p.adjust","cl_depth","standardized_id","standardized_label","lin_to_standardized","relationship","same_lineage","method","input_genes","mapped_genes","changed_vs_main"
+10,"database","acinar",1864,"CL:1001433","epithelial cell of exocrine pancreas",1.40398539413783e-24,5,"CL:0002064","pancreatic acinar cell",0.891840652679476,"ancestor",TRUE,"exploratory",10,9,FALSE
+10,"database","activated_stellate",474,"CL:0008019","mesenchymal cell",2.42892501027143e-10,2,"CL:0002410","pancreatic stellate cell",0.203275551592754,"other",FALSE,"exploratory",10,9,TRUE
+10,"database","alpha",4615,"CL:0000171","pancreatic A cell",1.01199416791514e-11,13,"CL:0000171","pancreatic A cell",1,"exact",TRUE,"exploratory",10,9,FALSE
+10,"database","beta",3679,"CL:0000169","type B pancreatic cell",1.140405737363e-09,13,"CL:0000169","type B pancreatic cell",1,"exact",TRUE,"exploratory",10,9,FALSE
+10,"database","delta",1013,"CL:0000173","pancreatic D cell",1.33099077074464e-13,23,"CL:0000173","pancreatic D cell",1,"exact",TRUE,"exploratory",10,10,FALSE
+10,"database","ductal",1954,"CL:0002079","pancreatic ductal cell",1.19035065018375e-07,8,"CL:0002079","pancreatic ductal cell",1,"exact",TRUE,"exploratory",10,10,FALSE
+10,"database","endothelial",296,"CL:0000071","blood vessel endothelial cell",1.09328661798862e-09,4,"CL:0000115","endothelial cell",0.969538166390811,"descendant",TRUE,"exploratory",10,10,TRUE
+10,"database","epsilon",30,"CL:0005019","pancreatic epsilon cell",3.98662820578405e-19,12,"CL:0005019","pancreatic epsilon cell",1,"exact",TRUE,"exploratory",10,9,FALSE
+10,"database","gamma",625,"CL:0002275","pancreatic PP cell",1.05434948362876e-13,12,"CL:0002275","pancreatic PP cell",1,"exact",TRUE,"exploratory",10,9,FALSE
+10,"database","macrophage",79,"CL:0000113","mononuclear phagocyte",7.40196903159075e-15,11,"CL:0000235","macrophage",0.916072262625992,"ancestor",TRUE,"exploratory",10,10,FALSE
+10,"database","mast",56,"CL:0000097","mast cell",1.40126894806603e-13,11,"CL:0000097","mast cell",1,"exact",TRUE,"exploratory",10,10,FALSE
+10,"database","quiescent_stellate",180,"CL:0000669","pericyte",4.99297423611514e-06,7,"CL:0002410","pancreatic stellate cell",0.509192614684563,"other",FALSE,"exploratory",10,9,TRUE
+10,"database","schwann",25,"CL:0002573","Schwann cell",2.50501056418882e-13,5,"CL:0002573","Schwann cell",1,"exact",TRUE,"exploratory",10,9,FALSE
+10,"database","acinar",1864,"CL:1001433","epithelial cell of exocrine pancreas",1.40398539413783e-24,5,"CL:0002064","pancreatic acinar cell",0.891840652679476,"ancestor",TRUE,"pure_significance",10,9,FALSE
+10,"database","activated_stellate",474,"CL:0008019","mesenchymal cell",2.42892501027143e-10,2,"CL:0002410","pancreatic stellate cell",0.203275551592754,"other",FALSE,"pure_significance",10,9,TRUE
+10,"database","alpha",4615,"CL:0000171","pancreatic A cell",1.01199416791514e-11,13,"CL:0000171","pancreatic A cell",1,"exact",TRUE,"pure_significance",10,9,FALSE
+10,"database","beta",3679,"CL:0000169","type B pancreatic cell",1.140405737363e-09,13,"CL:0000169","type B pancreatic cell",1,"exact",TRUE,"pure_significance",10,9,FALSE
+10,"database","delta",1013,"CL:0000173","pancreatic D cell",1.33099077074464e-13,23,"CL:0000173","pancreatic D cell",1,"exact",TRUE,"pure_significance",10,10,FALSE
+10,"database","ductal",1954,"CL:0002079","pancreatic ductal cell",1.19035065018375e-07,8,"CL:0002079","pancreatic ductal cell",1,"exact",TRUE,"pure_significance",10,10,FALSE
+10,"database","endothelial",296,"CL:0000071","blood vessel endothelial cell",1.09328661798862e-09,4,"CL:0000115","endothelial cell",0.969538166390811,"descendant",TRUE,"pure_significance",10,10,TRUE
+10,"database","epsilon",30,"CL:0005019","pancreatic epsilon cell",3.98662820578405e-19,12,"CL:0005019","pancreatic epsilon cell",1,"exact",TRUE,"pure_significance",10,9,FALSE
+10,"database","gamma",625,"CL:0002275","pancreatic PP cell",1.05434948362876e-13,12,"CL:0002275","pancreatic PP cell",1,"exact",TRUE,"pure_significance",10,9,FALSE
+10,"database","macrophage",79,"CL:0000113","mononuclear phagocyte",7.40196903159075e-15,11,"CL:0000235","macrophage",0.916072262625992,"ancestor",TRUE,"pure_significance",10,10,FALSE
+10,"database","mast",56,"CL:0000097","mast cell",1.40126894806603e-13,11,"CL:0000097","mast cell",1,"exact",TRUE,"pure_significance",10,10,FALSE
+10,"database","quiescent_stellate",180,"CL:0000669","pericyte",4.99297423611514e-06,7,"CL:0002410","pancreatic stellate cell",0.509192614684563,"other",FALSE,"pure_significance",10,9,TRUE
+10,"database","schwann",25,"CL:0002573","Schwann cell",2.50501056418882e-13,5,"CL:0002573","Schwann cell",1,"exact",TRUE,"pure_significance",10,9,FALSE
+25,"database","acinar",1864,"CL:1001433","epithelial cell of exocrine pancreas",2.09230478762277e-52,5,"CL:0002064","pancreatic acinar cell",0.891840652679476,"ancestor",TRUE,"exploratory",25,24,FALSE
+25,"database","activated_stellate",474,"CL:0000134","mesenchymal stem cell",6.78042664305783e-25,6,"CL:0002410","pancreatic stellate cell",0.528091291869571,"other",FALSE,"exploratory",25,24,FALSE
+25,"database","alpha",4615,"CL:0000171","pancreatic A cell",1.43647973515423e-23,13,"CL:0000171","pancreatic A cell",1,"exact",TRUE,"exploratory",25,21,FALSE
+25,"database","beta",3679,"CL:0000169","type B pancreatic cell",9.59443070343612e-25,13,"CL:0000169","type B pancreatic cell",1,"exact",TRUE,"exploratory",25,24,FALSE
+25,"database","delta",1013,"CL:0000173","pancreatic D cell",1.3304968302539e-39,23,"CL:0000173","pancreatic D cell",1,"exact",TRUE,"exploratory",25,25,FALSE
+25,"database","ductal",1954,"CL:0002079","pancreatic ductal cell",4.02754756823731e-19,8,"CL:0002079","pancreatic ductal cell",1,"exact",TRUE,"exploratory",25,25,FALSE
+25,"database","endothelial",296,"CL:1001602","cerebral cortex endothelial cell",1.30060867025884e-22,4,"CL:0000115","endothelial cell",0.691500128094302,"descendant",TRUE,"exploratory",25,25,FALSE
+25,"database","epsilon",30,"CL:0005019","pancreatic epsilon cell",1.26069271502537e-40,12,"CL:0005019","pancreatic epsilon cell",1,"exact",TRUE,"exploratory",25,23,FALSE
+25,"database","gamma",625,"CL:0002275","pancreatic PP cell",1.59036431069412e-31,12,"CL:0002275","pancreatic PP cell",1,"exact",TRUE,"exploratory",25,24,FALSE
+25,"database","macrophage",79,"CL:0000113","mononuclear phagocyte",5.84881918480184e-26,11,"CL:0000235","macrophage",0.916072262625992,"ancestor",TRUE,"exploratory",25,25,FALSE
+25,"database","mast",56,"CL:0000097","mast cell",3.59154579540443e-23,11,"CL:0000097","mast cell",1,"exact",TRUE,"exploratory",25,25,FALSE
+25,"database","quiescent_stellate",180,"CL:0002410","pancreatic stellate cell",4.93058919929046e-19,6,"CL:0002410","pancreatic stellate cell",1,"exact",TRUE,"exploratory",25,24,FALSE
+25,"database","schwann",25,"CL:0002573","Schwann cell",2.43360893864494e-22,5,"CL:0002573","Schwann cell",1,"exact",TRUE,"exploratory",25,23,FALSE
+25,"database","acinar",1864,"CL:1001433","epithelial cell of exocrine pancreas",2.09230478762277e-52,5,"CL:0002064","pancreatic acinar cell",0.891840652679476,"ancestor",TRUE,"pure_significance",25,24,FALSE
+25,"database","activated_stellate",474,"CL:0000134","mesenchymal stem cell",6.78042664305783e-25,6,"CL:0002410","pancreatic stellate cell",0.528091291869571,"other",FALSE,"pure_significance",25,24,FALSE
+25,"database","alpha",4615,"CL:0000171","pancreatic A cell",1.43647973515423e-23,13,"CL:0000171","pancreatic A cell",1,"exact",TRUE,"pure_significance",25,21,FALSE
+25,"database","beta",3679,"CL:0000169","type B pancreatic cell",9.59443070343612e-25,13,"CL:0000169","type B pancreatic cell",1,"exact",TRUE,"pure_significance",25,24,FALSE
+25,"database","delta",1013,"CL:0000173","pancreatic D cell",1.3304968302539e-39,23,"CL:0000173","pancreatic D cell",1,"exact",TRUE,"pure_significance",25,25,FALSE
+25,"database","ductal",1954,"CL:0002079","pancreatic ductal cell",4.02754756823731e-19,8,"CL:0002079","pancreatic ductal cell",1,"exact",TRUE,"pure_significance",25,25,FALSE
+25,"database","endothelial",296,"CL:1001602","cerebral cortex endothelial cell",1.30060867025884e-22,4,"CL:0000115","endothelial cell",0.691500128094302,"descendant",TRUE,"pure_significance",25,25,FALSE
+25,"database","epsilon",30,"CL:0005019","pancreatic epsilon cell",1.26069271502537e-40,12,"CL:0005019","pancreatic epsilon cell",1,"exact",TRUE,"pure_significance",25,23,FALSE
+25,"database","gamma",625,"CL:0002275","pancreatic PP cell",1.59036431069412e-31,12,"CL:0002275","pancreatic PP cell",1,"exact",TRUE,"pure_significance",25,24,FALSE
+25,"database","macrophage",79,"CL:0000113","mononuclear phagocyte",5.84881918480184e-26,11,"CL:0000235","macrophage",0.916072262625992,"ancestor",TRUE,"pure_significance",25,25,FALSE
+25,"database","mast",56,"CL:0000097","mast cell",3.59154579540443e-23,11,"CL:0000097","mast cell",1,"exact",TRUE,"pure_significance",25,25,FALSE
+25,"database","quiescent_stellate",180,"CL:0002410","pancreatic stellate cell",4.93058919929046e-19,6,"CL:0002410","pancreatic stellate cell",1,"exact",TRUE,"pure_significance",25,24,FALSE
+25,"database","schwann",25,"CL:0002573","Schwann cell",2.43360893864494e-22,5,"CL:0002573","Schwann cell",1,"exact",TRUE,"pure_significance",25,23,FALSE
+50,"database","acinar",1864,"CL:1001433","epithelial cell of exocrine pancreas",4.21504205832915e-58,5,"CL:0002064","pancreatic acinar cell",0.891840652679476,"ancestor",TRUE,"exploratory",50,48,FALSE
+50,"database","activated_stellate",474,"CL:0000134","mesenchymal stem cell",8.81490848865259e-44,6,"CL:0002410","pancreatic stellate cell",0.528091291869571,"other",FALSE,"exploratory",50,49,FALSE
+50,"database","alpha",4615,"CL:0000171","pancreatic A cell",3.48449997533277e-53,13,"CL:0000171","pancreatic A cell",1,"exact",TRUE,"exploratory",50,44,FALSE
+50,"database","beta",3679,"CL:0000169","type B pancreatic cell",2.83188745859484e-54,13,"CL:0000169","type B pancreatic cell",1,"exact",TRUE,"exploratory",50,49,FALSE
+50,"database","delta",1013,"CL:0000173","pancreatic D cell",2.77643180526035e-81,23,"CL:0000173","pancreatic D cell",1,"exact",TRUE,"exploratory",50,50,FALSE
+50,"database","ductal",1954,"CL:0002079","pancreatic ductal cell",4.80204695663244e-40,8,"CL:0002079","pancreatic ductal cell",1,"exact",TRUE,"exploratory",50,49,FALSE
+50,"database","endothelial",296,"CL:1001602","cerebral cortex endothelial cell",8.2404990027229e-37,4,"CL:0000115","endothelial cell",0.691500128094302,"descendant",TRUE,"exploratory",50,50,FALSE
+50,"database","epsilon",30,"CL:0005019","pancreatic epsilon cell",2.30383210378835e-55,12,"CL:0005019","pancreatic epsilon cell",1,"exact",TRUE,"exploratory",50,45,FALSE
+50,"database","gamma",625,"CL:0002275","pancreatic PP cell",1.18908445604262e-64,12,"CL:0002275","pancreatic PP cell",1,"exact",TRUE,"exploratory",50,48,FALSE
+50,"database","macrophage",79,"CL:0000113","mononuclear phagocyte",6.37108097897108e-45,11,"CL:0000235","macrophage",0.916072262625992,"ancestor",TRUE,"exploratory",50,49,FALSE
+50,"database","mast",56,"CL:0000097","mast cell",3.52353516687621e-34,11,"CL:0000097","mast cell",1,"exact",TRUE,"exploratory",50,50,FALSE
+50,"database","quiescent_stellate",180,"CL:0000669","pericyte",1.22038497822851e-31,7,"CL:0002410","pancreatic stellate cell",0.509192614684563,"other",FALSE,"exploratory",50,46,TRUE
+50,"database","schwann",25,"CL:0002573","Schwann cell",5.01617791856874e-27,5,"CL:0002573","Schwann cell",1,"exact",TRUE,"exploratory",50,48,FALSE
+50,"database","acinar",1864,"CL:1001433","epithelial cell of exocrine pancreas",4.21504205832915e-58,5,"CL:0002064","pancreatic acinar cell",0.891840652679476,"ancestor",TRUE,"pure_significance",50,48,FALSE
+50,"database","activated_stellate",474,"CL:0000134","mesenchymal stem cell",8.81490848865259e-44,6,"CL:0002410","pancreatic stellate cell",0.528091291869571,"other",FALSE,"pure_significance",50,49,FALSE
+50,"database","alpha",4615,"CL:0000171","pancreatic A cell",3.48449997533277e-53,13,"CL:0000171","pancreatic A cell",1,"exact",TRUE,"pure_significance",50,44,FALSE
+50,"database","beta",3679,"CL:0000169","type B pancreatic cell",2.83188745859484e-54,13,"CL:0000169","type B pancreatic cell",1,"exact",TRUE,"pure_significance",50,49,FALSE
+50,"database","delta",1013,"CL:0000173","pancreatic D cell",2.77643180526035e-81,23,"CL:0000173","pancreatic D cell",1,"exact",TRUE,"pure_significance",50,50,FALSE
+50,"database","ductal",1954,"CL:0002079","pancreatic ductal cell",4.80204695663244e-40,8,"CL:0002079","pancreatic ductal cell",1,"exact",TRUE,"pure_significance",50,49,FALSE
+50,"database","endothelial",296,"CL:1001602","cerebral cortex endothelial cell",8.2404990027229e-37,4,"CL:0000115","endothelial cell",0.691500128094302,"descendant",TRUE,"pure_significance",50,50,FALSE
+50,"database","epsilon",30,"CL:0005019","pancreatic epsilon cell",2.30383210378835e-55,12,"CL:0005019","pancreatic epsilon cell",1,"exact",TRUE,"pure_significance",50,45,FALSE
+50,"database","gamma",625,"CL:0002275","pancreatic PP cell",1.18908445604262e-64,12,"CL:0002275","pancreatic PP cell",1,"exact",TRUE,"pure_significance",50,48,FALSE
+50,"database","macrophage",79,"CL:0000113","mononuclear phagocyte",6.37108097897108e-45,11,"CL:0000235","macrophage",0.916072262625992,"ancestor",TRUE,"pure_significance",50,49,FALSE
+50,"database","mast",56,"CL:0000097","mast cell",3.52353516687621e-34,11,"CL:0000097","mast cell",1,"exact",TRUE,"pure_significance",50,50,FALSE
+50,"database","quiescent_stellate",180,"CL:0000669","pericyte",1.22038497822851e-31,7,"CL:0002410","pancreatic stellate cell",0.509192614684563,"other",FALSE,"pure_significance",50,46,TRUE
+50,"database","schwann",25,"CL:0002573","Schwann cell",5.01617791856874e-27,5,"CL:0002573","Schwann cell",1,"exact",TRUE,"pure_significance",50,48,FALSE
+100,"database","acinar",1864,"CL:0002064","pancreatic acinar cell",1.92757725989279e-98,13,"CL:0002064","pancreatic acinar cell",1,"exact",TRUE,"exploratory",100,94,TRUE
+100,"database","activated_stellate",474,"CL:0000134","mesenchymal stem cell",1.87632831331438e-86,6,"CL:0002410","pancreatic stellate cell",0.528091291869571,"other",FALSE,"exploratory",100,99,FALSE
+100,"database","alpha",4615,"CL:0000171","pancreatic A cell",2.59246298175012e-117,13,"CL:0000171","pancreatic A cell",1,"exact",TRUE,"exploratory",100,94,FALSE
+100,"database","beta",3679,"CL:0000169","type B pancreatic cell",1.71369469387753e-90,13,"CL:0000169","type B pancreatic cell",1,"exact",TRUE,"exploratory",100,97,FALSE
+100,"database","delta",1013,"CL:0000173","pancreatic D cell",4.84857472617003e-146,23,"CL:0000173","pancreatic D cell",1,"exact",TRUE,"exploratory",100,98,FALSE
+100,"database","ductal",1954,"CL:0002079","pancreatic ductal cell",4.50906313499582e-72,8,"CL:0002079","pancreatic ductal cell",1,"exact",TRUE,"exploratory",100,98,FALSE
+100,"database","endothelial",296,"CL:0000115","endothelial cell",1.10243618263949e-74,2,"CL:0000115","endothelial cell",1,"exact",TRUE,"exploratory",100,96,TRUE
+100,"database","epsilon",30,"CL:0005019","pancreatic epsilon cell",2.83648149931316e-91,12,"CL:0005019","pancreatic epsilon cell",1,"exact",TRUE,"exploratory",100,93,FALSE
+100,"database","gamma",625,"CL:0002275","pancreatic PP cell",8.34538968840813e-120,12,"CL:0002275","pancreatic PP cell",1,"exact",TRUE,"exploratory",100,94,FALSE
+100,"database","macrophage",79,"CL:0000113","mononuclear phagocyte",1.99254507916046e-59,11,"CL:0000235","macrophage",0.916072262625992,"ancestor",TRUE,"exploratory",100,98,FALSE
+100,"database","mast",56,"CL:0000097","mast cell",1.28320751382848e-50,11,"CL:0000097","mast cell",1,"exact",TRUE,"exploratory",100,98,FALSE
+100,"database","quiescent_stellate",180,"CL:0000669","pericyte",7.66750197685644e-61,7,"CL:0002410","pancreatic stellate cell",0.509192614684563,"other",FALSE,"exploratory",100,96,TRUE
+100,"database","schwann",25,"CL:0002573","Schwann cell",7.24138474131453e-30,5,"CL:0002573","Schwann cell",1,"exact",TRUE,"exploratory",100,95,FALSE
+100,"database","acinar",1864,"CL:0002064","pancreatic acinar cell",1.92757725989279e-98,13,"CL:0002064","pancreatic acinar cell",1,"exact",TRUE,"pure_significance",100,94,TRUE
+100,"database","activated_stellate",474,"CL:0000134","mesenchymal stem cell",1.87632831331438e-86,6,"CL:0002410","pancreatic stellate cell",0.528091291869571,"other",FALSE,"pure_significance",100,99,FALSE
+100,"database","alpha",4615,"CL:0000171","pancreatic A cell",2.59246298175012e-117,13,"CL:0000171","pancreatic A cell",1,"exact",TRUE,"pure_significance",100,94,FALSE
+100,"database","beta",3679,"CL:0000169","type B pancreatic cell",1.71369469387753e-90,13,"CL:0000169","type B pancreatic cell",1,"exact",TRUE,"pure_significance",100,97,FALSE
+100,"database","delta",1013,"CL:0000173","pancreatic D cell",4.84857472617003e-146,23,"CL:0000173","pancreatic D cell",1,"exact",TRUE,"pure_significance",100,98,FALSE
+100,"database","ductal",1954,"CL:0002079","pancreatic ductal cell",4.50906313499582e-72,8,"CL:0002079","pancreatic ductal cell",1,"exact",TRUE,"pure_significance",100,98,FALSE
+100,"database","endothelial",296,"CL:0000115","endothelial cell",1.10243618263949e-74,2,"CL:0000115","endothelial cell",1,"exact",TRUE,"pure_significance",100,96,TRUE
+100,"database","epsilon",30,"CL:0005019","pancreatic epsilon cell",2.83648149931316e-91,12,"CL:0005019","pancreatic epsilon cell",1,"exact",TRUE,"pure_significance",100,93,FALSE
+100,"database","gamma",625,"CL:0002275","pancreatic PP cell",8.34538968840813e-120,12,"CL:0002275","pancreatic PP cell",1,"exact",TRUE,"pure_significance",100,94,FALSE
+100,"database","macrophage",79,"CL:0000113","mononuclear phagocyte",1.99254507916046e-59,11,"CL:0000235","macrophage",0.916072262625992,"ancestor",TRUE,"pure_significance",100,98,FALSE
+100,"database","mast",56,"CL:0000097","mast cell",1.28320751382848e-50,11,"CL:0000097","mast cell",1,"exact",TRUE,"pure_significance",100,98,FALSE
+100,"database","quiescent_stellate",180,"CL:0000669","pericyte",7.66750197685644e-61,7,"CL:0002410","pancreatic stellate cell",0.509192614684563,"other",FALSE,"pure_significance",100,96,TRUE
+100,"database","schwann",25,"CL:0002573","Schwann cell",7.24138474131453e-30,5,"CL:0002573","Schwann cell",1,"exact",TRUE,"pure_significance",100,95,FALSE
+10,"detected","acinar",1864,"CL:1001433","epithelial cell of exocrine pancreas",2.61832967113977e-24,5,"CL:0002064","pancreatic acinar cell",0.891840652679476,"ancestor",TRUE,"exploratory",10,9,FALSE
+10,"detected","activated_stellate",474,"CL:0008019","mesenchymal cell",3.55776021420984e-10,2,"CL:0002410","pancreatic stellate cell",0.203275551592754,"other",FALSE,"exploratory",10,9,TRUE
+10,"detected","alpha",4615,"CL:0000171","pancreatic A cell",1.49324985038493e-11,13,"CL:0000171","pancreatic A cell",1,"exact",TRUE,"exploratory",10,9,FALSE
+10,"detected","beta",3679,"CL:0000169","type B pancreatic cell",1.82150702837071e-09,13,"CL:0000169","type B pancreatic cell",1,"exact",TRUE,"exploratory",10,9,FALSE
+10,"detected","delta",1013,"CL:0000173","pancreatic D cell",2.09613117718646e-13,23,"CL:0000173","pancreatic D cell",1,"exact",TRUE,"exploratory",10,10,FALSE
+10,"detected","ductal",1954,"CL:0002079","pancreatic ductal cell",1.90667416922038e-07,8,"CL:0002079","pancreatic ductal cell",1,"exact",TRUE,"exploratory",10,10,FALSE
+10,"detected","endothelial",296,"CL:0000071","blood vessel endothelial cell",1.56901472087547e-09,4,"CL:0000115","endothelial cell",0.969538166390811,"descendant",TRUE,"exploratory",10,10,TRUE
+10,"detected","epsilon",30,"CL:0005019","pancreatic epsilon cell",6.73775929924075e-19,12,"CL:0005019","pancreatic epsilon cell",1,"exact",TRUE,"exploratory",10,9,FALSE
+10,"detected","gamma",625,"CL:0002275","pancreatic PP cell",1.44328315837235e-13,12,"CL:0002275","pancreatic PP cell",1,"exact",TRUE,"exploratory",10,9,FALSE
+10,"detected","macrophage",79,"CL:0000113","mononuclear phagocyte",1.17659278639191e-14,11,"CL:0000235","macrophage",0.916072262625992,"ancestor",TRUE,"exploratory",10,10,FALSE
+10,"detected","mast",56,"CL:0000097","mast cell",1.69769062993085e-13,11,"CL:0000097","mast cell",1,"exact",TRUE,"exploratory",10,10,FALSE
+10,"detected","quiescent_stellate",180,"CL:0000669","pericyte",6.70152781081365e-06,7,"CL:0002410","pancreatic stellate cell",0.509192614684563,"other",FALSE,"exploratory",10,9,TRUE
+10,"detected","schwann",25,"CL:0002573","Schwann cell",3.427209145078e-13,5,"CL:0002573","Schwann cell",1,"exact",TRUE,"exploratory",10,9,FALSE
+10,"detected","acinar",1864,"CL:1001433","epithelial cell of exocrine pancreas",2.61832967113977e-24,5,"CL:0002064","pancreatic acinar cell",0.891840652679476,"ancestor",TRUE,"pure_significance",10,9,FALSE
+10,"detected","activated_stellate",474,"CL:0008019","mesenchymal cell",3.55776021420984e-10,2,"CL:0002410","pancreatic stellate cell",0.203275551592754,"other",FALSE,"pure_significance",10,9,TRUE
+10,"detected","alpha",4615,"CL:0000171","pancreatic A cell",1.49324985038493e-11,13,"CL:0000171","pancreatic A cell",1,"exact",TRUE,"pure_significance",10,9,FALSE
+10,"detected","beta",3679,"CL:0000169","type B pancreatic cell",1.82150702837071e-09,13,"CL:0000169","type B pancreatic cell",1,"exact",TRUE,"pure_significance",10,9,FALSE
+10,"detected","delta",1013,"CL:0000173","pancreatic D cell",2.09613117718646e-13,23,"CL:0000173","pancreatic D cell",1,"exact",TRUE,"pure_significance",10,10,FALSE
+10,"detected","ductal",1954,"CL:0002079","pancreatic ductal cell",1.90667416922038e-07,8,"CL:0002079","pancreatic ductal cell",1,"exact",TRUE,"pure_significance",10,10,FALSE
+10,"detected","endothelial",296,"CL:0000071","blood vessel endothelial cell",1.56901472087547e-09,4,"CL:0000115","endothelial cell",0.969538166390811,"descendant",TRUE,"pure_significance",10,10,TRUE
+10,"detected","epsilon",30,"CL:0005019","pancreatic epsilon cell",6.73775929924075e-19,12,"CL:0005019","pancreatic epsilon cell",1,"exact",TRUE,"pure_significance",10,9,FALSE
+10,"detected","gamma",625,"CL:0002275","pancreatic PP cell",1.44328315837235e-13,12,"CL:0002275","pancreatic PP cell",1,"exact",TRUE,"pure_significance",10,9,FALSE
+10,"detected","macrophage",79,"CL:0000113","mononuclear phagocyte",1.17659278639191e-14,11,"CL:0000235","macrophage",0.916072262625992,"ancestor",TRUE,"pure_significance",10,10,FALSE
+10,"detected","mast",56,"CL:0000097","mast cell",1.69769062993085e-13,11,"CL:0000097","mast cell",1,"exact",TRUE,"pure_significance",10,10,FALSE
+10,"detected","quiescent_stellate",180,"CL:0000669","pericyte",6.70152781081365e-06,7,"CL:0002410","pancreatic stellate cell",0.509192614684563,"other",FALSE,"pure_significance",10,9,TRUE
+10,"detected","schwann",25,"CL:0002573","Schwann cell",3.427209145078e-13,5,"CL:0002573","Schwann cell",1,"exact",TRUE,"pure_significance",10,9,FALSE
+25,"detected","acinar",1864,"CL:1001433","epithelial cell of exocrine pancreas",8.3603554754154e-52,5,"CL:0002064","pancreatic acinar cell",0.891840652679476,"ancestor",TRUE,"exploratory",25,24,FALSE
+25,"detected","activated_stellate",474,"CL:0000134","mesenchymal stem cell",1.40368816027147e-24,6,"CL:0002410","pancreatic stellate cell",0.528091291869571,"other",FALSE,"exploratory",25,24,FALSE
+25,"detected","alpha",4615,"CL:0000171","pancreatic A cell",3.24270228010402e-23,13,"CL:0000171","pancreatic A cell",1,"exact",TRUE,"exploratory",25,21,FALSE
+25,"detected","beta",3679,"CL:0000169","type B pancreatic cell",3.15750969098419e-24,13,"CL:0000169","type B pancreatic cell",1,"exact",TRUE,"exploratory",25,24,FALSE
+25,"detected","delta",1013,"CL:0000173","pancreatic D cell",4.41777677376874e-39,23,"CL:0000173","pancreatic D cell",1,"exact",TRUE,"exploratory",25,25,FALSE
+25,"detected","ductal",1954,"CL:0002079","pancreatic ductal cell",1.26848999381131e-18,8,"CL:0002079","pancreatic ductal cell",1,"exact",TRUE,"exploratory",25,25,FALSE
+25,"detected","endothelial",296,"CL:1001602","cerebral cortex endothelial cell",3.8602726694257e-22,4,"CL:0000115","endothelial cell",0.691500128094302,"descendant",TRUE,"exploratory",25,25,FALSE
+25,"detected","epsilon",30,"CL:0005019","pancreatic epsilon cell",3.98556584776121e-40,12,"CL:0005019","pancreatic epsilon cell",1,"exact",TRUE,"exploratory",25,23,FALSE
+25,"detected","gamma",625,"CL:0002275","pancreatic PP cell",3.28499662490729e-31,12,"CL:0002275","pancreatic PP cell",1,"exact",TRUE,"exploratory",25,24,FALSE
+25,"detected","macrophage",79,"CL:0000113","mononuclear phagocyte",1.46147848187754e-25,11,"CL:0000235","macrophage",0.916072262625992,"ancestor",TRUE,"exploratory",25,25,FALSE
+25,"detected","mast",56,"CL:0000097","mast cell",5.20725931599589e-23,11,"CL:0000097","mast cell",1,"exact",TRUE,"exploratory",25,25,FALSE
+25,"detected","quiescent_stellate",180,"CL:0002410","pancreatic stellate cell",7.00975629298953e-19,6,"CL:0002410","pancreatic stellate cell",1,"exact",TRUE,"exploratory",25,24,FALSE
+25,"detected","schwann",25,"CL:0002573","Schwann cell",4.29720331428971e-22,5,"CL:0002573","Schwann cell",1,"exact",TRUE,"exploratory",25,23,FALSE
+25,"detected","acinar",1864,"CL:1001433","epithelial cell of exocrine pancreas",8.3603554754154e-52,5,"CL:0002064","pancreatic acinar cell",0.891840652679476,"ancestor",TRUE,"pure_significance",25,24,FALSE
+25,"detected","activated_stellate",474,"CL:0000134","mesenchymal stem cell",1.40368816027147e-24,6,"CL:0002410","pancreatic stellate cell",0.528091291869571,"other",FALSE,"pure_significance",25,24,FALSE
+25,"detected","alpha",4615,"CL:0000171","pancreatic A cell",3.24270228010402e-23,13,"CL:0000171","pancreatic A cell",1,"exact",TRUE,"pure_significance",25,21,FALSE
+25,"detected","beta",3679,"CL:0000169","type B pancreatic cell",3.15750969098419e-24,13,"CL:0000169","type B pancreatic cell",1,"exact",TRUE,"pure_significance",25,24,FALSE
+25,"detected","delta",1013,"CL:0000173","pancreatic D cell",4.41777677376874e-39,23,"CL:0000173","pancreatic D cell",1,"exact",TRUE,"pure_significance",25,25,FALSE
+25,"detected","ductal",1954,"CL:0002079","pancreatic ductal cell",1.26848999381131e-18,8,"CL:0002079","pancreatic ductal cell",1,"exact",TRUE,"pure_significance",25,25,FALSE
+25,"detected","endothelial",296,"CL:1001602","cerebral cortex endothelial cell",3.8602726694257e-22,4,"CL:0000115","endothelial cell",0.691500128094302,"descendant",TRUE,"pure_significance",25,25,FALSE
+25,"detected","epsilon",30,"CL:0005019","pancreatic epsilon cell",3.98556584776121e-40,12,"CL:0005019","pancreatic epsilon cell",1,"exact",TRUE,"pure_significance",25,23,FALSE
+25,"detected","gamma",625,"CL:0002275","pancreatic PP cell",3.28499662490729e-31,12,"CL:0002275","pancreatic PP cell",1,"exact",TRUE,"pure_significance",25,24,FALSE
+25,"detected","macrophage",79,"CL:0000113","mononuclear phagocyte",1.46147848187754e-25,11,"CL:0000235","macrophage",0.916072262625992,"ancestor",TRUE,"pure_significance",25,25,FALSE
+25,"detected","mast",56,"CL:0000097","mast cell",5.20725931599589e-23,11,"CL:0000097","mast cell",1,"exact",TRUE,"pure_significance",25,25,FALSE
+25,"detected","quiescent_stellate",180,"CL:0002410","pancreatic stellate cell",7.00975629298953e-19,6,"CL:0002410","pancreatic stellate cell",1,"exact",TRUE,"pure_significance",25,24,FALSE
+25,"detected","schwann",25,"CL:0002573","Schwann cell",4.29720331428971e-22,5,"CL:0002573","Schwann cell",1,"exact",TRUE,"pure_significance",25,23,FALSE
+50,"detected","acinar",1864,"CL:1001433","epithelial cell of exocrine pancreas",2.38083856084578e-57,5,"CL:0002064","pancreatic acinar cell",0.891840652679476,"ancestor",TRUE,"exploratory",50,48,FALSE
+50,"detected","activated_stellate",474,"CL:0000134","mesenchymal stem cell",3.33988996079827e-43,6,"CL:0002410","pancreatic stellate cell",0.528091291869571,"other",FALSE,"exploratory",50,49,FALSE
+50,"detected","alpha",4615,"CL:0000171","pancreatic A cell",1.98485030105762e-52,13,"CL:0000171","pancreatic A cell",1,"exact",TRUE,"exploratory",50,44,FALSE
+50,"detected","beta",3679,"CL:0000169","type B pancreatic cell",3.38712862413836e-53,13,"CL:0000169","type B pancreatic cell",1,"exact",TRUE,"exploratory",50,49,FALSE
+50,"detected","delta",1013,"CL:0000173","pancreatic D cell",2.92870566583948e-80,23,"CL:0000173","pancreatic D cell",1,"exact",TRUE,"exploratory",50,50,FALSE
+50,"detected","ductal",1954,"CL:0002079","pancreatic ductal cell",4.76546246369944e-39,8,"CL:0002079","pancreatic ductal cell",1,"exact",TRUE,"exploratory",50,49,FALSE
+50,"detected","endothelial",296,"CL:1001602","cerebral cortex endothelial cell",6.70695773389873e-36,4,"CL:0000115","endothelial cell",0.691500128094302,"descendant",TRUE,"exploratory",50,50,FALSE
+50,"detected","epsilon",30,"CL:0005019","pancreatic epsilon cell",1.26199768671682e-54,12,"CL:0005019","pancreatic epsilon cell",1,"exact",TRUE,"exploratory",50,45,FALSE
+50,"detected","gamma",625,"CL:0002275","pancreatic PP cell",4.70050517117837e-64,12,"CL:0002275","pancreatic PP cell",1,"exact",TRUE,"exploratory",50,48,FALSE
+50,"detected","macrophage",79,"CL:0000113","mononuclear phagocyte",3.24472647269898e-44,11,"CL:0000235","macrophage",0.916072262625992,"ancestor",TRUE,"exploratory",50,49,FALSE
+50,"detected","mast",56,"CL:0000097","mast cell",6.34254381086468e-34,11,"CL:0000097","mast cell",1,"exact",TRUE,"exploratory",50,50,FALSE
+50,"detected","quiescent_stellate",180,"CL:0000669","pericyte",5.22865829154718e-31,7,"CL:0002410","pancreatic stellate cell",0.509192614684563,"other",FALSE,"exploratory",50,46,TRUE
+50,"detected","schwann",25,"CL:0002573","Schwann cell",1.08224623975841e-26,5,"CL:0002573","Schwann cell",1,"exact",TRUE,"exploratory",50,48,FALSE
+50,"detected","acinar",1864,"CL:1001433","epithelial cell of exocrine pancreas",2.38083856084578e-57,5,"CL:0002064","pancreatic acinar cell",0.891840652679476,"ancestor",TRUE,"pure_significance",50,48,FALSE
+50,"detected","activated_stellate",474,"CL:0000134","mesenchymal stem cell",3.33988996079827e-43,6,"CL:0002410","pancreatic stellate cell",0.528091291869571,"other",FALSE,"pure_significance",50,49,FALSE
+50,"detected","alpha",4615,"CL:0000171","pancreatic A cell",1.98485030105762e-52,13,"CL:0000171","pancreatic A cell",1,"exact",TRUE,"pure_significance",50,44,FALSE
+50,"detected","beta",3679,"CL:0000169","type B pancreatic cell",3.38712862413836e-53,13,"CL:0000169","type B pancreatic cell",1,"exact",TRUE,"pure_significance",50,49,FALSE
+50,"detected","delta",1013,"CL:0000173","pancreatic D cell",2.92870566583948e-80,23,"CL:0000173","pancreatic D cell",1,"exact",TRUE,"pure_significance",50,50,FALSE
+50,"detected","ductal",1954,"CL:0002079","pancreatic ductal cell",4.76546246369944e-39,8,"CL:0002079","pancreatic ductal cell",1,"exact",TRUE,"pure_significance",50,49,FALSE
+50,"detected","endothelial",296,"CL:1001602","cerebral cortex endothelial cell",6.70695773389873e-36,4,"CL:0000115","endothelial cell",0.691500128094302,"descendant",TRUE,"pure_significance",50,50,FALSE
+50,"detected","epsilon",30,"CL:0005019","pancreatic epsilon cell",1.26199768671682e-54,12,"CL:0005019","pancreatic epsilon cell",1,"exact",TRUE,"pure_significance",50,45,FALSE
+50,"detected","gamma",625,"CL:0002275","pancreatic PP cell",4.70050517117837e-64,12,"CL:0002275","pancreatic PP cell",1,"exact",TRUE,"pure_significance",50,48,FALSE
+50,"detected","macrophage",79,"CL:0000113","mononuclear phagocyte",3.24472647269898e-44,11,"CL:0000235","macrophage",0.916072262625992,"ancestor",TRUE,"pure_significance",50,49,FALSE
+50,"detected","mast",56,"CL:0000097","mast cell",6.34254381086468e-34,11,"CL:0000097","mast cell",1,"exact",TRUE,"pure_significance",50,50,FALSE
+50,"detected","quiescent_stellate",180,"CL:0000669","pericyte",5.22865829154718e-31,7,"CL:0002410","pancreatic stellate cell",0.509192614684563,"other",FALSE,"pure_significance",50,46,TRUE
+50,"detected","schwann",25,"CL:0002573","Schwann cell",1.08224623975841e-26,5,"CL:0002573","Schwann cell",1,"exact",TRUE,"pure_significance",50,48,FALSE
+100,"detected","acinar",1864,"CL:0002064","pancreatic acinar cell",1.49471552450114e-96,13,"CL:0002064","pancreatic acinar cell",1,"exact",TRUE,"exploratory",100,94,TRUE
+100,"detected","activated_stellate",474,"CL:0000134","mesenchymal stem cell",2.41266429073413e-85,6,"CL:0002410","pancreatic stellate cell",0.528091291869571,"other",FALSE,"exploratory",100,99,FALSE
+100,"detected","alpha",4615,"CL:0000171","pancreatic A cell",9.85682792643133e-116,13,"CL:0000171","pancreatic A cell",1,"exact",TRUE,"exploratory",100,94,FALSE
+100,"detected","beta",3679,"CL:0000169","type B pancreatic cell",1.4633483473356e-88,13,"CL:0000169","type B pancreatic cell",1,"exact",TRUE,"exploratory",100,97,FALSE
+100,"detected","delta",1013,"CL:0000173","pancreatic D cell",3.07637899626015e-144,23,"CL:0000173","pancreatic D cell",1,"exact",TRUE,"exploratory",100,98,FALSE
+100,"detected","ductal",1954,"CL:0002079","pancreatic ductal cell",3.29184192247691e-70,8,"CL:0002079","pancreatic ductal cell",1,"exact",TRUE,"exploratory",100,98,FALSE
+100,"detected","endothelial",296,"CL:0000115","endothelial cell",8.03399926212583e-73,2,"CL:0000115","endothelial cell",1,"exact",TRUE,"exploratory",100,96,TRUE
+100,"detected","epsilon",30,"CL:0005019","pancreatic epsilon cell",4.54050563932853e-90,12,"CL:0005019","pancreatic epsilon cell",1,"exact",TRUE,"exploratory",100,93,FALSE
+100,"detected","gamma",625,"CL:0002275","pancreatic PP cell",7.69137086238908e-119,12,"CL:0002275","pancreatic PP cell",1,"exact",TRUE,"exploratory",100,94,FALSE
+100,"detected","macrophage",79,"CL:0000113","mononuclear phagocyte",2.2696945695786e-58,11,"CL:0000235","macrophage",0.916072262625992,"ancestor",TRUE,"exploratory",100,98,FALSE
+100,"detected","mast",56,"CL:0000097","mast cell",3.15425583636571e-50,11,"CL:0000097","mast cell",1,"exact",TRUE,"exploratory",100,98,FALSE
+100,"detected","quiescent_stellate",180,"CL:0000669","pericyte",1.29491090447538e-59,7,"CL:0002410","pancreatic stellate cell",0.509192614684563,"other",FALSE,"exploratory",100,96,TRUE
+100,"detected","schwann",25,"CL:0002573","Schwann cell",1.88360725765926e-29,5,"CL:0002573","Schwann cell",1,"exact",TRUE,"exploratory",100,95,FALSE
+100,"detected","acinar",1864,"CL:0002064","pancreatic acinar cell",1.49471552450114e-96,13,"CL:0002064","pancreatic acinar cell",1,"exact",TRUE,"pure_significance",100,94,TRUE
+100,"detected","activated_stellate",474,"CL:0000134","mesenchymal stem cell",2.41266429073413e-85,6,"CL:0002410","pancreatic stellate cell",0.528091291869571,"other",FALSE,"pure_significance",100,99,FALSE
+100,"detected","alpha",4615,"CL:0000171","pancreatic A cell",9.85682792643133e-116,13,"CL:0000171","pancreatic A cell",1,"exact",TRUE,"pure_significance",100,94,FALSE
+100,"detected","beta",3679,"CL:0000169","type B pancreatic cell",1.4633483473356e-88,13,"CL:0000169","type B pancreatic cell",1,"exact",TRUE,"pure_significance",100,97,FALSE
+100,"detected","delta",1013,"CL:0000173","pancreatic D cell",3.07637899626015e-144,23,"CL:0000173","pancreatic D cell",1,"exact",TRUE,"pure_significance",100,98,FALSE
+100,"detected","ductal",1954,"CL:0002079","pancreatic ductal cell",3.29184192247691e-70,8,"CL:0002079","pancreatic ductal cell",1,"exact",TRUE,"pure_significance",100,98,FALSE
+100,"detected","endothelial",296,"CL:0000115","endothelial cell",8.03399926212583e-73,2,"CL:0000115","endothelial cell",1,"exact",TRUE,"pure_significance",100,96,TRUE
+100,"detected","epsilon",30,"CL:0005019","pancreatic epsilon cell",4.54050563932853e-90,12,"CL:0005019","pancreatic epsilon cell",1,"exact",TRUE,"pure_significance",100,93,FALSE
+100,"detected","gamma",625,"CL:0002275","pancreatic PP cell",7.69137086238908e-119,12,"CL:0002275","pancreatic PP cell",1,"exact",TRUE,"pure_significance",100,94,FALSE
+100,"detected","macrophage",79,"CL:0000113","mononuclear phagocyte",2.2696945695786e-58,11,"CL:0000235","macrophage",0.916072262625992,"ancestor",TRUE,"pure_significance",100,98,FALSE
+100,"detected","mast",56,"CL:0000097","mast cell",3.15425583636571e-50,11,"CL:0000097","mast cell",1,"exact",TRUE,"pure_significance",100,98,FALSE
+100,"detected","quiescent_stellate",180,"CL:0000669","pericyte",1.29491090447538e-59,7,"CL:0002410","pancreatic stellate cell",0.509192614684563,"other",FALSE,"pure_significance",100,96,TRUE
+100,"detected","schwann",25,"CL:0002573","Schwann cell",1.88360725765926e-29,5,"CL:0002573","Schwann cell",1,"exact",TRUE,"pure_significance",100,95,FALSE
+10,"eligible","acinar",1864,"CL:1001433","epithelial cell of exocrine pancreas",7.63569793816044e-15,5,"CL:0002064","pancreatic acinar cell",0.891840652679476,"ancestor",TRUE,"exploratory",10,9,FALSE
+10,"eligible","activated_stellate",474,"CL:0008019","mesenchymal cell",7.62226232880327e-07,2,"CL:0002410","pancreatic stellate cell",0.203275551592754,"other",FALSE,"exploratory",10,9,TRUE
+10,"eligible","alpha",4615,"CL:4023015","sncg GABAergic interneuron",0.00801158580442263,24,"CL:0000171","pancreatic A cell",0.322453776349443,"other",FALSE,"exploratory",10,9,TRUE
+10,"eligible","beta",3679,"CL:0000169","type B pancreatic cell",0.00632406451165586,13,"CL:0000169","type B pancreatic cell",1,"exact",TRUE,"exploratory",10,9,FALSE
+10,"eligible","delta",1013,"CL:0000173","pancreatic D cell",0.00288505129738072,23,"CL:0000173","pancreatic D cell",1,"exact",TRUE,"exploratory",10,10,FALSE
+10,"eligible","ductal",1954,"CL:0000874","splenic red pulp macrophage",0.0296245797208542,20,"CL:0002079","pancreatic ductal cell",0.180999709057491,"other",FALSE,"exploratory",10,10,TRUE
+10,"eligible","endothelial",296,"CL:1000398","endothelial cell of hepatic sinusoid",6.42173619373881e-06,7,"CL:0000115","endothelial cell",0.745234229691583,"descendant",TRUE,"exploratory",10,10,TRUE
+10,"eligible","epsilon",30,"CL:0005019","pancreatic epsilon cell",3.11976305929971e-13,12,"CL:0005019","pancreatic epsilon cell",1,"exact",TRUE,"exploratory",10,9,FALSE
+10,"eligible","gamma",625,"CL:0002275","pancreatic PP cell",5.36476978216099e-08,12,"CL:0002275","pancreatic PP cell",1,"exact",TRUE,"exploratory",10,9,FALSE
+10,"eligible","macrophage",79,"CL:0000113","mononuclear phagocyte",4.06238161684176e-09,11,"CL:0000235","macrophage",0.916072262625992,"ancestor",TRUE,"exploratory",10,10,FALSE
+10,"eligible","mast",56,"CL:0000097","mast cell",4.93196967591283e-09,11,"CL:0000097","mast cell",1,"exact",TRUE,"exploratory",10,10,FALSE
+10,"eligible","quiescent_stellate",180,"CL:0000669","pericyte",0.00210496050767645,7,"CL:0002410","pancreatic stellate cell",0.509192614684563,"other",FALSE,"exploratory",10,9,TRUE
+10,"eligible","schwann",25,"CL:0002573","Schwann cell",1.43362604329048e-10,5,"CL:0002573","Schwann cell",1,"exact",TRUE,"exploratory",10,9,FALSE
+10,"eligible","acinar",1864,"CL:1001433","epithelial cell of exocrine pancreas",7.63569793816044e-15,5,"CL:0002064","pancreatic acinar cell",0.891840652679476,"ancestor",TRUE,"pure_significance",10,9,FALSE
+10,"eligible","activated_stellate",474,"CL:0008019","mesenchymal cell",7.62226232880327e-07,2,"CL:0002410","pancreatic stellate cell",0.203275551592754,"other",FALSE,"pure_significance",10,9,TRUE
+10,"eligible","alpha",4615,"CL:0000171","pancreatic A cell",0.00213654864817595,13,"CL:0000171","pancreatic A cell",1,"exact",TRUE,"pure_significance",10,9,FALSE
+10,"eligible","beta",3679,"CL:0000138","chondrocyte",0.00183463640649088,10,"CL:0000169","type B pancreatic cell",0.36401631853657,"other",FALSE,"pure_significance",10,9,TRUE
+10,"eligible","delta",1013,"CL:0000173","pancreatic D cell",0.00288505129738072,23,"CL:0000173","pancreatic D cell",1,"exact",TRUE,"pure_significance",10,10,FALSE
+10,"eligible","ductal",1954,"CL:0000146","simple columnar epithelial cell",0.00504738826818381,4,"CL:0002079","pancreatic ductal cell",0.365555377925402,"other",FALSE,"pure_significance",10,10,TRUE
+10,"eligible","endothelial",296,"CL:0000071","blood vessel endothelial cell",2.51446050069681e-06,4,"CL:0000115","endothelial cell",0.969538166390811,"descendant",TRUE,"pure_significance",10,10,TRUE
+10,"eligible","epsilon",30,"CL:0005019","pancreatic epsilon cell",3.11976305929971e-13,12,"CL:0005019","pancreatic epsilon cell",1,"exact",TRUE,"pure_significance",10,9,FALSE
+10,"eligible","gamma",625,"CL:0002275","pancreatic PP cell",5.36476978216099e-08,12,"CL:0002275","pancreatic PP cell",1,"exact",TRUE,"pure_significance",10,9,FALSE
+10,"eligible","macrophage",79,"CL:0000113","mononuclear phagocyte",4.06238161684176e-09,11,"CL:0000235","macrophage",0.916072262625992,"ancestor",TRUE,"pure_significance",10,10,FALSE
+10,"eligible","mast",56,"CL:0000097","mast cell",4.93196967591283e-09,11,"CL:0000097","mast cell",1,"exact",TRUE,"pure_significance",10,10,FALSE
+10,"eligible","quiescent_stellate",180,"CL:0000669","pericyte",0.00210496050767645,7,"CL:0002410","pancreatic stellate cell",0.509192614684563,"other",FALSE,"pure_significance",10,9,TRUE
+10,"eligible","schwann",25,"CL:0002573","Schwann cell",1.43362604329048e-10,5,"CL:0002573","Schwann cell",1,"exact",TRUE,"pure_significance",10,9,FALSE
+25,"eligible","acinar",1864,"CL:1001433","epithelial cell of exocrine pancreas",7.83969625278203e-32,5,"CL:0002064","pancreatic acinar cell",0.891840652679476,"ancestor",TRUE,"exploratory",25,24,FALSE
+25,"eligible","activated_stellate",474,"CL:0000499","stromal cell",7.58787848034729e-15,3,"CL:0002410","pancreatic stellate cell",0.653552667977849,"ancestor",TRUE,"exploratory",25,24,TRUE
+25,"eligible","alpha",4615,"CL:0000171","pancreatic A cell",2.94256507937644e-06,13,"CL:0000171","pancreatic A cell",1,"exact",TRUE,"exploratory",25,21,FALSE
+25,"eligible","beta",3679,"CL:0000169","type B pancreatic cell",8.76786966184591e-06,13,"CL:0000169","type B pancreatic cell",1,"exact",TRUE,"exploratory",25,24,FALSE
+25,"eligible","delta",1013,"CL:0000173","pancreatic D cell",7.01023828462933e-12,23,"CL:0000173","pancreatic D cell",1,"exact",TRUE,"exploratory",25,25,FALSE
+25,"eligible","ductal",1954,"CL:0002079","pancreatic ductal cell",9.36728741105105e-07,8,"CL:0002079","pancreatic ductal cell",1,"exact",TRUE,"exploratory",25,25,FALSE
+25,"eligible","endothelial",296,"CL:1001602","cerebral cortex endothelial cell",6.58164979344078e-13,4,"CL:0000115","endothelial cell",0.691500128094302,"descendant",TRUE,"exploratory",25,25,FALSE
+25,"eligible","epsilon",30,"CL:0005019","pancreatic epsilon cell",1.08651818484665e-27,12,"CL:0005019","pancreatic epsilon cell",1,"exact",TRUE,"exploratory",25,23,FALSE
+25,"eligible","gamma",625,"CL:0002275","pancreatic PP cell",4.40516008211049e-18,12,"CL:0002275","pancreatic PP cell",1,"exact",TRUE,"exploratory",25,24,FALSE
+25,"eligible","macrophage",79,"CL:0000113","mononuclear phagocyte",1.01526387250175e-14,11,"CL:0000235","macrophage",0.916072262625992,"ancestor",TRUE,"exploratory",25,25,FALSE
+25,"eligible","mast",56,"CL:0000097","mast cell",2.39076880836712e-14,11,"CL:0000097","mast cell",1,"exact",TRUE,"exploratory",25,25,FALSE
+25,"eligible","quiescent_stellate",180,"CL:0002410","pancreatic stellate cell",3.30311453202753e-12,6,"CL:0002410","pancreatic stellate cell",1,"exact",TRUE,"exploratory",25,24,FALSE
+25,"eligible","schwann",25,"CL:0002573","Schwann cell",1.82990474005105e-17,5,"CL:0002573","Schwann cell",1,"exact",TRUE,"exploratory",25,23,FALSE
+25,"eligible","acinar",1864,"CL:1001433","epithelial cell of exocrine pancreas",7.83969625278203e-32,5,"CL:0002064","pancreatic acinar cell",0.891840652679476,"ancestor",TRUE,"pure_significance",25,24,FALSE
+25,"eligible","activated_stellate",474,"CL:0000499","stromal cell",7.58787848034729e-15,3,"CL:0002410","pancreatic stellate cell",0.653552667977849,"ancestor",TRUE,"pure_significance",25,24,TRUE
+25,"eligible","alpha",4615,"CL:0000171","pancreatic A cell",2.94256507937644e-06,13,"CL:0000171","pancreatic A cell",1,"exact",TRUE,"pure_significance",25,21,FALSE
+25,"eligible","beta",3679,"CL:0000169","type B pancreatic cell",8.76786966184591e-06,13,"CL:0000169","type B pancreatic cell",1,"exact",TRUE,"pure_significance",25,24,FALSE
+25,"eligible","delta",1013,"CL:0000173","pancreatic D cell",7.01023828462933e-12,23,"CL:0000173","pancreatic D cell",1,"exact",TRUE,"pure_significance",25,25,FALSE
+25,"eligible","ductal",1954,"CL:0002079","pancreatic ductal cell",9.36728741105105e-07,8,"CL:0002079","pancreatic ductal cell",1,"exact",TRUE,"pure_significance",25,25,FALSE
+25,"eligible","endothelial",296,"CL:0000076","squamous epithelial cell",6.13126839014722e-13,3,"CL:0000115","endothelial cell",0.31111347046248,"other",FALSE,"pure_significance",25,25,TRUE
+25,"eligible","epsilon",30,"CL:0005019","pancreatic epsilon cell",1.08651818484665e-27,12,"CL:0005019","pancreatic epsilon cell",1,"exact",TRUE,"pure_significance",25,23,FALSE
+25,"eligible","gamma",625,"CL:0002275","pancreatic PP cell",4.40516008211049e-18,12,"CL:0002275","pancreatic PP cell",1,"exact",TRUE,"pure_significance",25,24,FALSE
+25,"eligible","macrophage",79,"CL:0000113","mononuclear phagocyte",1.01526387250175e-14,11,"CL:0000235","macrophage",0.916072262625992,"ancestor",TRUE,"pure_significance",25,25,FALSE
+25,"eligible","mast",56,"CL:0000097","mast cell",2.39076880836712e-14,11,"CL:0000097","mast cell",1,"exact",TRUE,"pure_significance",25,25,FALSE
+25,"eligible","quiescent_stellate",180,"CL:0002410","pancreatic stellate cell",3.30311453202753e-12,6,"CL:0002410","pancreatic stellate cell",1,"exact",TRUE,"pure_significance",25,24,FALSE
+25,"eligible","schwann",25,"CL:0002573","Schwann cell",1.82990474005105e-17,5,"CL:0002573","Schwann cell",1,"exact",TRUE,"pure_significance",25,23,FALSE
+50,"eligible","acinar",1864,"CL:1001433","epithelial cell of exocrine pancreas",2.45994488170361e-34,5,"CL:0002064","pancreatic acinar cell",0.891840652679476,"ancestor",TRUE,"exploratory",50,48,FALSE
+50,"eligible","activated_stellate",474,"CL:0000499","stromal cell",3.54265986074179e-20,3,"CL:0002410","pancreatic stellate cell",0.653552667977849,"ancestor",TRUE,"exploratory",50,49,TRUE
+50,"eligible","alpha",4615,"CL:0000171","pancreatic A cell",1.34314209436946e-15,13,"CL:0000171","pancreatic A cell",1,"exact",TRUE,"exploratory",50,44,FALSE
+50,"eligible","beta",3679,"CL:0000169","type B pancreatic cell",1.85048462507414e-14,13,"CL:0000169","type B pancreatic cell",1,"exact",TRUE,"exploratory",50,49,FALSE
+50,"eligible","delta",1013,"CL:0000173","pancreatic D cell",6.77055014598796e-26,23,"CL:0000173","pancreatic D cell",1,"exact",TRUE,"exploratory",50,50,FALSE
+50,"eligible","ductal",1954,"CL:0002079","pancreatic ductal cell",3.48059273895328e-15,8,"CL:0002079","pancreatic ductal cell",1,"exact",TRUE,"exploratory",50,49,FALSE
+50,"eligible","endothelial",296,"CL:1001602","cerebral cortex endothelial cell",1.30173431275743e-19,4,"CL:0000115","endothelial cell",0.691500128094302,"descendant",TRUE,"exploratory",50,50,FALSE
+50,"eligible","epsilon",30,"CL:0005019","pancreatic epsilon cell",2.95515302064887e-36,12,"CL:0005019","pancreatic epsilon cell",1,"exact",TRUE,"exploratory",50,45,FALSE
+50,"eligible","gamma",625,"CL:0002275","pancreatic PP cell",5.11705382244158e-38,12,"CL:0002275","pancreatic PP cell",1,"exact",TRUE,"exploratory",50,48,FALSE
+50,"eligible","macrophage",79,"CL:0000113","mononuclear phagocyte",4.4142291271453e-25,11,"CL:0000235","macrophage",0.916072262625992,"ancestor",TRUE,"exploratory",50,49,FALSE
+50,"eligible","mast",56,"CL:0000988","hematopoietic cell",4.49404097890484e-24,1,"CL:0000097","mast cell",0.55260872878404,"ancestor",TRUE,"exploratory",50,50,TRUE
+50,"eligible","quiescent_stellate",180,"CL:0000669","pericyte",5.52871215528631e-19,7,"CL:0002410","pancreatic stellate cell",0.509192614684563,"other",FALSE,"exploratory",50,46,TRUE
+50,"eligible","schwann",25,"CL:0002573","Schwann cell",1.30180481943366e-20,5,"CL:0002573","Schwann cell",1,"exact",TRUE,"exploratory",50,48,FALSE
+50,"eligible","acinar",1864,"CL:1001433","epithelial cell of exocrine pancreas",2.45994488170361e-34,5,"CL:0002064","pancreatic acinar cell",0.891840652679476,"ancestor",TRUE,"pure_significance",50,48,FALSE
+50,"eligible","activated_stellate",474,"CL:0000499","stromal cell",3.54265986074179e-20,3,"CL:0002410","pancreatic stellate cell",0.653552667977849,"ancestor",TRUE,"pure_significance",50,49,TRUE
+50,"eligible","alpha",4615,"CL:0000171","pancreatic A cell",1.34314209436946e-15,13,"CL:0000171","pancreatic A cell",1,"exact",TRUE,"pure_significance",50,44,FALSE
+50,"eligible","beta",3679,"CL:0000169","type B pancreatic cell",1.85048462507414e-14,13,"CL:0000169","type B pancreatic cell",1,"exact",TRUE,"pure_significance",50,49,FALSE
+50,"eligible","delta",1013,"CL:0000173","pancreatic D cell",6.77055014598796e-26,23,"CL:0000173","pancreatic D cell",1,"exact",TRUE,"pure_significance",50,50,FALSE
+50,"eligible","ductal",1954,"CL:0002079","pancreatic ductal cell",3.48059273895328e-15,8,"CL:0002079","pancreatic ductal cell",1,"exact",TRUE,"pure_significance",50,49,FALSE
+50,"eligible","endothelial",296,"CL:0000115","endothelial cell",1.30173431275743e-19,2,"CL:0000115","endothelial cell",1,"exact",TRUE,"pure_significance",50,50,TRUE
+50,"eligible","epsilon",30,"CL:0005019","pancreatic epsilon cell",2.95515302064887e-36,12,"CL:0005019","pancreatic epsilon cell",1,"exact",TRUE,"pure_significance",50,45,FALSE
+50,"eligible","gamma",625,"CL:0002275","pancreatic PP cell",5.11705382244158e-38,12,"CL:0002275","pancreatic PP cell",1,"exact",TRUE,"pure_significance",50,48,FALSE
+50,"eligible","macrophage",79,"CL:0000113","mononuclear phagocyte",4.4142291271453e-25,11,"CL:0000235","macrophage",0.916072262625992,"ancestor",TRUE,"pure_significance",50,49,FALSE
+50,"eligible","mast",56,"CL:0000988","hematopoietic cell",4.49404097890484e-24,1,"CL:0000097","mast cell",0.55260872878404,"ancestor",TRUE,"pure_significance",50,50,TRUE
+50,"eligible","quiescent_stellate",180,"CL:0000669","pericyte",5.52871215528631e-19,7,"CL:0002410","pancreatic stellate cell",0.509192614684563,"other",FALSE,"pure_significance",50,46,TRUE
+50,"eligible","schwann",25,"CL:0002573","Schwann cell",1.30180481943366e-20,5,"CL:0002573","Schwann cell",1,"exact",TRUE,"pure_significance",50,48,FALSE
+100,"eligible","acinar",1864,"CL:1001433","epithelial cell of exocrine pancreas",6.55628043413344e-25,5,"CL:0002064","pancreatic acinar cell",0.891840652679476,"ancestor",TRUE,"exploratory",100,94,FALSE
+100,"eligible","activated_stellate",474,"CL:0000499","stromal cell",8.04076387838203e-37,3,"CL:0002410","pancreatic stellate cell",0.653552667977849,"ancestor",TRUE,"exploratory",100,99,TRUE
+100,"eligible","alpha",4615,"CL:0000171","pancreatic A cell",2.52928577738382e-36,13,"CL:0000171","pancreatic A cell",1,"exact",TRUE,"exploratory",100,94,FALSE
+100,"eligible","beta",3679,"CL:0000169","type B pancreatic cell",6.97619751054947e-20,13,"CL:0000169","type B pancreatic cell",1,"exact",TRUE,"exploratory",100,97,FALSE
+100,"eligible","delta",1013,"CL:0000173","pancreatic D cell",2.14865384758702e-45,23,"CL:0000173","pancreatic D cell",1,"exact",TRUE,"exploratory",100,98,FALSE
+100,"eligible","ductal",1954,"CL:0002079","pancreatic ductal cell",9.18631798356354e-26,8,"CL:0002079","pancreatic ductal cell",1,"exact",TRUE,"exploratory",100,98,FALSE
+100,"eligible","endothelial",296,"CL:0000115","endothelial cell",1.57571158314304e-41,2,"CL:0000115","endothelial cell",1,"exact",TRUE,"exploratory",100,96,TRUE
+100,"eligible","epsilon",30,"CL:0005019","pancreatic epsilon cell",4.30540316164435e-60,12,"CL:0005019","pancreatic epsilon cell",1,"exact",TRUE,"exploratory",100,93,FALSE
+100,"eligible","gamma",625,"CL:0002275","pancreatic PP cell",6.10286268192683e-72,12,"CL:0002275","pancreatic PP cell",1,"exact",TRUE,"exploratory",100,94,FALSE
+100,"eligible","macrophage",79,"CL:0000113","mononuclear phagocyte",3.26330766298544e-30,11,"CL:0000235","macrophage",0.916072262625992,"ancestor",TRUE,"exploratory",100,98,FALSE
+100,"eligible","mast",56,"CL:0000097","mast cell",4.02744415167408e-29,11,"CL:0000097","mast cell",1,"exact",TRUE,"exploratory",100,98,FALSE
+100,"eligible","quiescent_stellate",180,"CL:0000669","pericyte",4.13068855812608e-37,7,"CL:0002410","pancreatic stellate cell",0.509192614684563,"other",FALSE,"exploratory",100,96,TRUE
+100,"eligible","schwann",25,"CL:0002573","Schwann cell",3.59533616401096e-22,5,"CL:0002573","Schwann cell",1,"exact",TRUE,"exploratory",100,95,FALSE
+100,"eligible","acinar",1864,"CL:1001433","epithelial cell of exocrine pancreas",6.55628043413344e-25,5,"CL:0002064","pancreatic acinar cell",0.891840652679476,"ancestor",TRUE,"pure_significance",100,94,FALSE
+100,"eligible","activated_stellate",474,"CL:0000499","stromal cell",8.04076387838203e-37,3,"CL:0002410","pancreatic stellate cell",0.653552667977849,"ancestor",TRUE,"pure_significance",100,99,TRUE
+100,"eligible","alpha",4615,"CL:0000171","pancreatic A cell",2.52928577738382e-36,13,"CL:0000171","pancreatic A cell",1,"exact",TRUE,"pure_significance",100,94,FALSE
+100,"eligible","beta",3679,"CL:0000169","type B pancreatic cell",6.97619751054947e-20,13,"CL:0000169","type B pancreatic cell",1,"exact",TRUE,"pure_significance",100,97,FALSE
+100,"eligible","delta",1013,"CL:0000173","pancreatic D cell",2.14865384758702e-45,23,"CL:0000173","pancreatic D cell",1,"exact",TRUE,"pure_significance",100,98,FALSE
+100,"eligible","ductal",1954,"CL:0002079","pancreatic ductal cell",9.18631798356354e-26,8,"CL:0002079","pancreatic ductal cell",1,"exact",TRUE,"pure_significance",100,98,FALSE
+100,"eligible","endothelial",296,"CL:0000115","endothelial cell",1.57571158314304e-41,2,"CL:0000115","endothelial cell",1,"exact",TRUE,"pure_significance",100,96,TRUE
+100,"eligible","epsilon",30,"CL:0005019","pancreatic epsilon cell",4.30540316164435e-60,12,"CL:0005019","pancreatic epsilon cell",1,"exact",TRUE,"pure_significance",100,93,FALSE
+100,"eligible","gamma",625,"CL:0002275","pancreatic PP cell",6.10286268192683e-72,12,"CL:0002275","pancreatic PP cell",1,"exact",TRUE,"pure_significance",100,94,FALSE
+100,"eligible","macrophage",79,"CL:0000113","mononuclear phagocyte",3.26330766298544e-30,11,"CL:0000235","macrophage",0.916072262625992,"ancestor",TRUE,"pure_significance",100,98,FALSE
+100,"eligible","mast",56,"CL:0000988","hematopoietic cell",4.02744415167408e-29,1,"CL:0000097","mast cell",0.55260872878404,"ancestor",TRUE,"pure_significance",100,98,TRUE
+100,"eligible","quiescent_stellate",180,"CL:0000669","pericyte",4.13068855812608e-37,7,"CL:0002410","pancreatic stellate cell",0.509192614684563,"other",FALSE,"pure_significance",100,96,TRUE
+100,"eligible","schwann",25,"CL:0002573","Schwann cell",3.59533616401096e-22,5,"CL:0002573","Schwann cell",1,"exact",TRUE,"pure_significance",100,95,FALSE
+25,"assay","acinar",1864,"CL:1001433","epithelial cell of exocrine pancreas",6.56052230328829e-52,5,"CL:0002064","pancreatic acinar cell",0.891840652679476,"ancestor",TRUE,"exploratory",25,24,FALSE
+25,"assay","activated_stellate",474,"CL:0000134","mesenchymal stem cell",1.07636068006045e-24,6,"CL:0002410","pancreatic stellate cell",0.528091291869571,"other",FALSE,"exploratory",25,24,FALSE
+25,"assay","alpha",4615,"CL:0000171","pancreatic A cell",2.57791956789987e-23,13,"CL:0000171","pancreatic A cell",1,"exact",TRUE,"exploratory",25,21,FALSE
+25,"assay","beta",3679,"CL:0000169","type B pancreatic cell",2.39106132641513e-24,13,"CL:0000169","type B pancreatic cell",1,"exact",TRUE,"exploratory",25,24,FALSE
+25,"assay","delta",1013,"CL:0000173","pancreatic D cell",3.30300851741074e-39,23,"CL:0000173","pancreatic D cell",1,"exact",TRUE,"exploratory",25,25,FALSE
+25,"assay","ductal",1954,"CL:0002079","pancreatic ductal cell",9.74691049291678e-19,8,"CL:0002079","pancreatic ductal cell",1,"exact",TRUE,"exploratory",25,25,FALSE
+25,"assay","endothelial",296,"CL:1001602","cerebral cortex endothelial cell",3.11579715583526e-22,4,"CL:0000115","endothelial cell",0.691500128094302,"descendant",TRUE,"exploratory",25,25,FALSE
+25,"assay","epsilon",30,"CL:0005019","pancreatic epsilon cell",3.12798934872203e-40,12,"CL:0005019","pancreatic epsilon cell",1,"exact",TRUE,"exploratory",25,23,FALSE
+25,"assay","gamma",625,"CL:0002275","pancreatic PP cell",2.61071927676094e-31,12,"CL:0002275","pancreatic PP cell",1,"exact",TRUE,"exploratory",25,24,FALSE
+25,"assay","macrophage",79,"CL:0000113","mononuclear phagocyte",1.20956781005668e-25,11,"CL:0000235","macrophage",0.916072262625992,"ancestor",TRUE,"exploratory",25,25,FALSE
+25,"assay","mast",56,"CL:0000097","mast cell",4.09433828667572e-23,11,"CL:0000097","mast cell",1,"exact",TRUE,"exploratory",25,25,FALSE
+25,"assay","quiescent_stellate",180,"CL:0002410","pancreatic stellate cell",6.13773504479929e-19,6,"CL:0002410","pancreatic stellate cell",1,"exact",TRUE,"exploratory",25,24,FALSE
+25,"assay","schwann",25,"CL:0002573","Schwann cell",3.67278832127644e-22,5,"CL:0002573","Schwann cell",1,"exact",TRUE,"exploratory",25,23,FALSE
+25,"assay","acinar",1864,"CL:1001433","epithelial cell of exocrine pancreas",6.56052230328829e-52,5,"CL:0002064","pancreatic acinar cell",0.891840652679476,"ancestor",TRUE,"pure_significance",25,24,FALSE
+25,"assay","activated_stellate",474,"CL:0000134","mesenchymal stem cell",1.07636068006045e-24,6,"CL:0002410","pancreatic stellate cell",0.528091291869571,"other",FALSE,"pure_significance",25,24,FALSE
+25,"assay","alpha",4615,"CL:0000171","pancreatic A cell",2.57791956789987e-23,13,"CL:0000171","pancreatic A cell",1,"exact",TRUE,"pure_significance",25,21,FALSE
+25,"assay","beta",3679,"CL:0000169","type B pancreatic cell",2.39106132641513e-24,13,"CL:0000169","type B pancreatic cell",1,"exact",TRUE,"pure_significance",25,24,FALSE
+25,"assay","delta",1013,"CL:0000173","pancreatic D cell",3.30300851741074e-39,23,"CL:0000173","pancreatic D cell",1,"exact",TRUE,"pure_significance",25,25,FALSE
+25,"assay","ductal",1954,"CL:0002079","pancreatic ductal cell",9.74691049291678e-19,8,"CL:0002079","pancreatic ductal cell",1,"exact",TRUE,"pure_significance",25,25,FALSE
+25,"assay","endothelial",296,"CL:1001602","cerebral cortex endothelial cell",3.11579715583526e-22,4,"CL:0000115","endothelial cell",0.691500128094302,"descendant",TRUE,"pure_significance",25,25,FALSE
+25,"assay","epsilon",30,"CL:0005019","pancreatic epsilon cell",3.12798934872203e-40,12,"CL:0005019","pancreatic epsilon cell",1,"exact",TRUE,"pure_significance",25,23,FALSE
+25,"assay","gamma",625,"CL:0002275","pancreatic PP cell",2.61071927676094e-31,12,"CL:0002275","pancreatic PP cell",1,"exact",TRUE,"pure_significance",25,24,FALSE
+25,"assay","macrophage",79,"CL:0000113","mononuclear phagocyte",1.20956781005668e-25,11,"CL:0000235","macrophage",0.916072262625992,"ancestor",TRUE,"pure_significance",25,25,FALSE
+25,"assay","mast",56,"CL:0000097","mast cell",4.09433828667572e-23,11,"CL:0000097","mast cell",1,"exact",TRUE,"pure_significance",25,25,FALSE
+25,"assay","quiescent_stellate",180,"CL:0002410","pancreatic stellate cell",6.13773504479929e-19,6,"CL:0002410","pancreatic stellate cell",1,"exact",TRUE,"pure_significance",25,24,FALSE
+25,"assay","schwann",25,"CL:0002573","Schwann cell",3.67278832127644e-22,5,"CL:0002573","Schwann cell",1,"exact",TRUE,"pure_significance",25,23,FALSE

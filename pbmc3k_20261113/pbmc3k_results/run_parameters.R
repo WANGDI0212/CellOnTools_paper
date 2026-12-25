@@ -1,0 +1,26 @@
+list(seed = 42L, input = "SeuratData::LoadData, pbmc3k for QC and pbmc3k.final for downstream analysis", 
+    filtering = "tutorial QC on raw: 200 < nFeature_RNA < 2500 and percent.mt < 5", 
+    embedding = "unchanged tutorial UMAP", preserved_separately = "Platelet", 
+    marker_assay = "RNA", marker_slot = "data", marker_group_by = "seurat_annotations", 
+    marker_test = "wilcox", only_pos = TRUE, min_pct = 0.25, 
+    logfc_threshold = 0.25, top_markers_per_group = 25L, marker_order = "p_val_adj ascending, fold change descending (Seurat output order for residual ties)", 
+    enrichment_universe = "all genes in bundled human marker database (universe = NULL)", 
+    pvalue_cutoff = 0.05, qvalue_cutoff = 0.2, p_adjust_method = "BH", 
+    rollup_labels = c("B", "CD14+ Mono", "CD8 T", "DC", "FCGR3A+ Mono", 
+    "Memory CD4 T", "Naive CD4 T", "NK"), rollup_min_group_size = 2L, 
+    rollup_max_candidate_ancestor_count = 8L, ranking_rules = c("ascending adjusted P, raw P, source row", 
+    "within 10x minimum adjusted P then decreasing ancestor count, increasing adjusted P, raw P, source row"
+    ), zero_minimum = "Only exact zeros enter the tenfold window", 
+    marker_return_threshold = 0.01, sensitivity = structure(list(
+        top_n = c(10L, 25L, 50L, 100L, 10L, 25L, 50L, 100L, 10L, 
+        25L, 50L, 100L, 25L), background = c("database", "database", 
+        "database", "database", "detected", "detected", "detected", 
+        "detected", "eligible", "eligible", "eligible", "eligible", 
+        "assay")), row.names = c(NA, -13L), class = "data.frame"), 
+    detected = "positive RNA counts in at least one cell", eligible = "per group: max(pct.1, pct.2) >= 0.25 and positive log2FC >= 0.25 before P filtering", 
+    review = "Fixed dictionary, OLS candidates retained as separate evidence", 
+    rollup_grid = structure(list(min_group_size = c(1L, 2L, 3L, 
+    1L, 2L, 3L, 1L, 2L, 3L, 1L, 2L, 3L, 1L, 2L, 3L, 1L, 2L, 3L
+    ), max_candidate_ancestor_count = c(6L, 6L, 6L, 7L, 7L, 7L, 
+    8L, 8L, 8L, 9L, 9L, 9L, 10L, 10L, 10L, 11L, 11L, 11L)), class = "data.frame", row.names = c(NA, 
+    -18L)), rollup_order_tests = "original, reversed, 20 permutations x 6 caps x 3 minimum sizes x 2 scopes")

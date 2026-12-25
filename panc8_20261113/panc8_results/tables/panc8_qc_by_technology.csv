@@ -1,0 +1,16 @@
+"tech","metric","n_cells","median","q25","q75","removed"
+"celseq","% mitochondrial",1004,0,0,0,0
+"celseq2","% mitochondrial",2285,0,0,0,0
+"fluidigmc1","% mitochondrial",638,9.2713504821275,5.06518511847395,14.3815255425346,0
+"indrop","% mitochondrial",8569,0,0,0,0
+"smartseq2","% mitochondrial",2394,0,0,0,0
+"celseq","Detected genes",1004,3225,2523.25,4159,0
+"celseq2","Detected genes",2285,5210,4221,6185,0
+"fluidigmc1","Detected genes",638,8144.5,7439,8858.25,0
+"indrop","Detected genes",8569,1847,1437,2259,0
+"smartseq2","Detected genes",2394,6437.5,4829,7519,0
+"celseq","RNA total (platform-dependent)",1004,8845.37535135156,6305.65607038599,13290.1594678197,0
+"celseq2","RNA total (platform-dependent)",2285,19125.535637786,13049.5538989157,28277.6843478228,0
+"fluidigmc1","RNA total (platform-dependent)",638,1493360.48,1185180.66250001,1934121.835,0
+"indrop","RNA total (platform-dependent)",8569,5075,3636,7011,0
+"smartseq2","RNA total (platform-dependent)",2394,295352.5,156523.5,581365.25,0

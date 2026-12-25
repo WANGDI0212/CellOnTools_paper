@@ -1,0 +1,14 @@
+"seurat_label","n_cells","original_id","original_label","rolled_id","rolled_label","was_rolled"
+"acinar",1864,"CL:0002064","pancreatic acinar cell","CL:1001433","epithelial cell of exocrine pancreas",TRUE
+"activated_stellate",474,"CL:0002410","pancreatic stellate cell","CL:0002410","pancreatic stellate cell",FALSE
+"alpha",4615,"CL:0000171","pancreatic A cell","CL:0008024","pancreatic endocrine cell",TRUE
+"beta",3679,"CL:0000169","type B pancreatic cell","CL:0008024","pancreatic endocrine cell",TRUE
+"delta",1013,"CL:0000173","pancreatic D cell","CL:0008024","pancreatic endocrine cell",TRUE
+"ductal",1954,"CL:0002079","pancreatic ductal cell","CL:1001433","epithelial cell of exocrine pancreas",TRUE
+"endothelial",296,"CL:0000115","endothelial cell","CL:0000115","endothelial cell",FALSE
+"epsilon",30,"CL:0005019","pancreatic epsilon cell","CL:0008024","pancreatic endocrine cell",TRUE
+"gamma",625,"CL:0002275","pancreatic PP cell","CL:0008024","pancreatic endocrine cell",TRUE
+"macrophage",79,"CL:0000235","macrophage","CL:0000235","macrophage",FALSE
+"mast",56,"CL:0000097","mast cell","CL:0000097","mast cell",FALSE
+"quiescent_stellate",180,"CL:0002410","pancreatic stellate cell","CL:0002410","pancreatic stellate cell",FALSE
+"schwann",25,"CL:0002573","Schwann cell","CL:0002573","Schwann cell",FALSE

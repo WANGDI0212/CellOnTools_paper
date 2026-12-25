@@ -1,0 +1,43 @@
+"original_id","original_label","rolled_id","rolled_label","was_rolled","min_group_size","max_candidate_ancestor_count"
+"CL:0002064","pancreatic acinar cell","CL:1001599","pancreas exocrine glandular cell",TRUE,1,10
+"CL:0000171","pancreatic A cell","CL:0002067","type A enteroendocrine cell",TRUE,1,10
+"CL:0000169","type B pancreatic cell","CL:0008024","pancreatic endocrine cell",TRUE,1,10
+"CL:0000173","pancreatic D cell","CL:0008024","pancreatic endocrine cell",TRUE,1,10
+"CL:0002079","pancreatic ductal cell","CL:0002079","pancreatic ductal cell",FALSE,1,10
+"CL:0005019","pancreatic epsilon cell","CL:0008024","pancreatic endocrine cell",TRUE,1,10
+"CL:0002275","pancreatic PP cell","CL:0008024","pancreatic endocrine cell",TRUE,1,10
+"CL:0002064","pancreatic acinar cell","CL:1001433","epithelial cell of exocrine pancreas",TRUE,2,8
+"CL:0000171","pancreatic A cell","CL:0000164","enteroendocrine cell",TRUE,2,8
+"CL:0000169","type B pancreatic cell","CL:0000164","enteroendocrine cell",TRUE,2,8
+"CL:0000173","pancreatic D cell","CL:0000164","enteroendocrine cell",TRUE,2,8
+"CL:0002079","pancreatic ductal cell","CL:1001433","epithelial cell of exocrine pancreas",TRUE,2,8
+"CL:0005019","pancreatic epsilon cell","CL:0000164","enteroendocrine cell",TRUE,2,8
+"CL:0002275","pancreatic PP cell","CL:0000164","enteroendocrine cell",TRUE,2,8
+"CL:0002064","pancreatic acinar cell","CL:1001433","epithelial cell of exocrine pancreas",TRUE,2,9
+"CL:0000171","pancreatic A cell","CL:0008024","pancreatic endocrine cell",TRUE,2,9
+"CL:0000169","type B pancreatic cell","CL:0008024","pancreatic endocrine cell",TRUE,2,9
+"CL:0000173","pancreatic D cell","CL:0008024","pancreatic endocrine cell",TRUE,2,9
+"CL:0002079","pancreatic ductal cell","CL:1001433","epithelial cell of exocrine pancreas",TRUE,2,9
+"CL:0005019","pancreatic epsilon cell","CL:0008024","pancreatic endocrine cell",TRUE,2,9
+"CL:0002275","pancreatic PP cell","CL:0008024","pancreatic endocrine cell",TRUE,2,9
+"CL:0002064","pancreatic acinar cell","CL:1001433","epithelial cell of exocrine pancreas",TRUE,2,10
+"CL:0000171","pancreatic A cell","CL:0008024","pancreatic endocrine cell",TRUE,2,10
+"CL:0000169","type B pancreatic cell","CL:0008024","pancreatic endocrine cell",TRUE,2,10
+"CL:0000173","pancreatic D cell","CL:0008024","pancreatic endocrine cell",TRUE,2,10
+"CL:0002079","pancreatic ductal cell","CL:1001433","epithelial cell of exocrine pancreas",TRUE,2,10
+"CL:0005019","pancreatic epsilon cell","CL:0008024","pancreatic endocrine cell",TRUE,2,10
+"CL:0002275","pancreatic PP cell","CL:0008024","pancreatic endocrine cell",TRUE,2,10
+"CL:0002064","pancreatic acinar cell","CL:1001433","epithelial cell of exocrine pancreas",TRUE,2,11
+"CL:0000171","pancreatic A cell","CL:0008024","pancreatic endocrine cell",TRUE,2,11
+"CL:0000169","type B pancreatic cell","CL:0008024","pancreatic endocrine cell",TRUE,2,11
+"CL:0000173","pancreatic D cell","CL:0008024","pancreatic endocrine cell",TRUE,2,11
+"CL:0002079","pancreatic ductal cell","CL:1001433","epithelial cell of exocrine pancreas",TRUE,2,11
+"CL:0005019","pancreatic epsilon cell","CL:0008024","pancreatic endocrine cell",TRUE,2,11
+"CL:0002275","pancreatic PP cell","CL:0008024","pancreatic endocrine cell",TRUE,2,11
+"CL:0002064","pancreatic acinar cell","CL:1001433","epithelial cell of exocrine pancreas",TRUE,2,12
+"CL:0000171","pancreatic A cell","CL:0008024","pancreatic endocrine cell",TRUE,2,12
+"CL:0000169","type B pancreatic cell","CL:0008024","pancreatic endocrine cell",TRUE,2,12
+"CL:0000173","pancreatic D cell","CL:0008024","pancreatic endocrine cell",TRUE,2,12
+"CL:0002079","pancreatic ductal cell","CL:1001433","epithelial cell of exocrine pancreas",TRUE,2,12
+"CL:0005019","pancreatic epsilon cell","CL:0008024","pancreatic endocrine cell",TRUE,2,12
+"CL:0002275","pancreatic PP cell","CL:0008024","pancreatic endocrine cell",TRUE,2,12

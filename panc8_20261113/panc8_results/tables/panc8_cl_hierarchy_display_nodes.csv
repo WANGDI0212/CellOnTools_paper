@@ -1,0 +1,64 @@
+"id","label","is_query","ancestor_count","plot_label","node_class"
+"CL:0002064","pancreatic acinar cell",TRUE,13,"pancreatic acinar cell
+CL:0002064","Reviewed panc8 terms"
+"CL:0002410","pancreatic stellate cell",TRUE,6,"pancreatic stellate cell
+CL:0002410","Reviewed panc8 terms"
+"CL:0000171","pancreatic A cell",TRUE,13,"pancreatic A cell
+CL:0000171","Reviewed panc8 terms"
+"CL:0000169","type B pancreatic cell",TRUE,13,"type B pancreatic cell
+CL:0000169","Reviewed panc8 terms"
+"CL:0000173","pancreatic D cell",TRUE,23,"pancreatic D cell
+CL:0000173","Reviewed panc8 terms"
+"CL:0002079","pancreatic ductal cell",TRUE,8,"pancreatic ductal cell
+CL:0002079","Reviewed panc8 terms"
+"CL:0000115","endothelial cell",TRUE,2,"endothelial cell
+CL:0000115","Reviewed panc8 terms"
+"CL:0005019","pancreatic epsilon cell",TRUE,12,"pancreatic epsilon cell
+CL:0005019","Reviewed panc8 terms"
+"CL:0002275","pancreatic PP cell",TRUE,12,"pancreatic PP cell
+CL:0002275","Reviewed panc8 terms"
+"CL:0000235","macrophage",TRUE,15,"macrophage
+CL:0000235","Reviewed panc8 terms"
+"CL:0000097","mast cell",TRUE,11,"mast cell
+CL:0000097","Reviewed panc8 terms"
+"CL:0002573","Schwann cell",TRUE,5,"Schwann cell
+CL:0002573","Reviewed panc8 terms"
+"CL:0000622","acinar cell",FALSE,7,"acinar cell","Ontology ancestors"
+"CL:1001599","pancreas exocrine glandular cell",FALSE,10,"pancreas exocrine
+glandular cell","Ontology ancestors"
+"CL:0000154","protein secreting cell",FALSE,2,"protein secreting cell","Ontology ancestors"
+"CL:1001433","epithelial cell of exocrine pancreas",FALSE,5,"epithelial cell of
+exocrine pancreas","Ontology ancestors"
+"CL:1100001","secretory epithelial cell",FALSE,4,"secretory epithelial
+cell","Ontology ancestors"
+"CL:0000151","secretory cell",FALSE,1,"secretory cell","Ontology ancestors"
+"CL:0000255","eukaryotic cell",FALSE,1,"eukaryotic cell","Ontology ancestors"
+"CL:0000083","epithelial cell of pancreas",FALSE,4,"epithelial cell of
+pancreas","Ontology ancestors"
+"CL:0000066","epithelial cell",FALSE,2,"epithelial cell","Ontology ancestors"
+"CL:0000000","cell",FALSE,0,"cell","Ontology ancestors"
+"CL:0002076","endo-epithelial cell",FALSE,3,"endo-epithelial cell","Ontology ancestors"
+"CL:0000057","fibroblast",FALSE,4,"fibroblast","Ontology ancestors"
+"CL:0000499","stromal cell",FALSE,3,"stromal cell","Ontology ancestors"
+"CL:0002320","connective tissue cell",FALSE,2,"connective tissue cell","Ontology ancestors"
+"CL:0002067","type A enteroendocrine cell",FALSE,9,"type A enteroendocrine
+cell","Ontology ancestors"
+"CL:0008024","pancreatic endocrine cell",FALSE,9,"pancreatic endocrine
+cell","Ontology ancestors"
+"CL:0000164","enteroendocrine cell",FALSE,6,"enteroendocrine cell","Ontology ancestors"
+"CL:0000167","peptide hormone secreting cell",FALSE,2,"peptide hormone
+secreting cell","Ontology ancestors"
+"CL:0000168","insulin secreting cell",FALSE,5,"insulin secreting cell","Ontology ancestors"
+"CL:0002319","neural cell",FALSE,2,"neural cell","Ontology ancestors"
+"CL:0000069","branched duct epithelial cell",FALSE,4,"branched duct epithelial
+cell","Ontology ancestors"
+"CL:0000068","duct epithelial cell",FALSE,3,"duct epithelial cell","Ontology ancestors"
+"CL:0005018","ghrelin secreting cell",FALSE,3,"ghrelin secreting cell","Ontology ancestors"
+"CL:0000696","PP cell",FALSE,8,"PP cell","Ontology ancestors"
+"CL:0000113","mononuclear phagocyte",FALSE,11,"mononuclear phagocyte","Ontology ancestors"
+"CL:0000766","myeloid leukocyte",FALSE,7,"myeloid leukocyte","Ontology ancestors"
+"CL:0000518","phagocyte (sensu Vertebrata)",FALSE,5,"phagocyte (sensu
+Vertebrata)","Ontology ancestors"
+"CL:0000738","leukocyte",FALSE,5,"leukocyte","Ontology ancestors"
+"CL:0000125","glial cell",FALSE,4,"glial cell","Ontology ancestors"
+"CL:0000095","neuron associated cell",FALSE,3,"neuron associated cell","Ontology ancestors"

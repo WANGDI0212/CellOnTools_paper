@@ -1,0 +1,35 @@
+"test","passed"
+"Package, target CL snapshot and hash integrity",TRUE
+"Valid object, all cells, RNA genes, platforms and replicate labels",TRUE
+"Original metadata, including factor levels and grouping",TRUE
+"Exact RNA count matrix after matching cells and genes",TRUE
+"Mitochondrial percentages and platform-specific QC",TRUE
+"Both UMAP coordinate exports and PCA",TRUE
+"Provenance embedded in final RDS",TRUE
+"Detected and complete RNA backgrounds",TRUE
+"Thirteen source labels, twelve active IDs and exact per-cell dictionary",TRUE
+"Exact lookup and explicit state handling",TRUE
+"Pinned CL target, OLS release, query coverage, audit and acinar context",TRUE
+"Hierarchy with direct parent edges and valid figure subset",TRUE
+"All 144 Lin entries, symmetry, bounds, diagonal and alpha/beta common ancestor",TRUE
+"Reviewed 7-to-2 epithelial scope, 5 unchanged identities and 14,890 cells",TRUE
+"All order tests compare aligned ID mappings at both scopes and five caps",TRUE
+"All positive Seurat results and the top 25 genes per group",TRUE
+"Independent RNA eligibility and log2 fold changes",TRUE
+"Annotation snapshot, active terms, background intersections and denominators",TRUE
+"All enrichment rows, beta single-group replication and top beta identity",TRUE
+"Thirteen background/length settings, two rules, 13 retained groups",TRUE
+"Independent hypergeometric probabilities, BH, filtering and reported counts for 169 comparisons",TRUE
+"Independent representative ranking, relationship and Lin for 338 rows",TRUE
+"Every sensitivity summary",TRUE
+"Main concordance, both rules",TRUE
+"Historical versus current versions with shared inputs",TRUE
+"Default and assay enrichment exports agree with sensitivity tables",TRUE
+"Only five original labels receive a pancreatic prefix",TRUE
+"Retrieval counts match archived ranks for original and tissue-informed queries",TRUE
+"Reviewed terms in the top two with endothelial and schwann ranked second",TRUE
+"Run summary and sample cross-tabulations",TRUE
+"Previous downstream validation versus new end-to-end results",TRUE
+"All 14 one-page PDF figures render with text and non-blank pixels",TRUE
+"Embedded fonts and correct labels for both pre-integration plots",TRUE
+"Marker sensitivity heatmap matches all 48 archived counts in position",TRUE
